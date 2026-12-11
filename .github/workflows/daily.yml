@@ -30,6 +30,9 @@ jobs:
           cache: pip
           cache-dependency-path: requirements-translation.txt
       - name: Install Korean translation and public caption readers
+        env:
+          CMAKE_BUILD_PARALLEL_LEVEL: '4'
+          CMAKE_ARGS: '-DGGML_NATIVE=OFF -DGGML_CUDA=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF -DLLAMA_BUILD_SERVER=OFF'
         run: python -m pip install -r requirements-translation.txt playwright==1.55.0
       - uses: actions/cache@v4
         with:

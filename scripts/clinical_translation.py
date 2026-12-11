@@ -22,10 +22,11 @@ BASE = f"https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF/resolve/{REVISION}/"
 SHA256 = "dc5f44fcf1fa496ee7ad725982c0c8c553a4de00259b53af84c4b89fb0c06699"
 MODEL_DIR = Path.home() / ".cache" / "onul-clinic" / REVISION
 NOTE_TYPE = "초록 발췌 · 자동번역"
-FIELDS = ("title_ko", "title_type", "reading_note", "note_type", "evidence", "translation_key")
+FIELDS = ("title_ko", "title_type", "reading_note", "note_type", "evidence", "translation_key", "translation_checked")
 GLOSSARY = {
     "melasma": "기미", "photoaging": "광노화", "wrinkle": "주름", "rosacea": "주사",
     "nasolabial fold": "팔자주름", "skin laxity": "피부 이완", "midface": "중안면",
+    "nasolabial fold augmentation": "팔자주름 부위 볼륨 보충", "midface augmentation": "중안면 볼륨 보충",
     "radiofrequency": "고주파", "microneedling": "마이크로니들링", "fractional": "프랙셔널",
     "atrophic": "위축성", "hypertrophic": "비후성", "keloid": "켈로이드",
     "intense pulsed light": "고강도 펄스광", "picosecond": "피코초",
@@ -37,6 +38,10 @@ GLOSSARY = {
     "significantly": "통계적으로 유의하게", "noninferiority": "비열등성", "nonablative": "비박피성",
     "hyaluronic acid": "히알루론산", "poly-l-lactic acid": "폴리엘락틱산", "biostimulator": "생체 자극제",
 }
+CORE_TERMS = {"photoaging": "광노화", "melasma": "기미|멜라스마", "rosacea": "주사",
+              "picosecond": "피코", "microneedling": "니들|침",
+              "diffractive": "회절", "nasolabial fold": "팔자|비순", "randomized": "무작위",
+              "noninferiority": "비열등", "placebo": "위약|플라세보"}
 
 
 def prepare_model():
@@ -71,9 +76,11 @@ class KoreanTranslator:
 
     def translate(self, english):
         lowered = english.casefold()
-        terms = [f"{en} translates to {ko}." for en, ko in GLOSSARY.items() if en in lowered]
+        matched = [en for en in GLOSSARY if en in lowered]
+        terms = [f"{en} translates to {GLOSSARY[en]}." for en in matched
+                 if not any(en != other and en in other for other in matched)]
         glossary = ("Reference the following translations:\n" + "\n".join(terms) + "\n\n") if terms else ""
-        prompt = glossary + "Translate the following text into Korean. Output only the translation:\n\n" + english
+        prompt = glossary + "Translate the following medical research text into Korean. Output only the translation:\n\n" + english
         # Only program-supplied role markers are recognized as special tokens.
         tokens = self.model.tokenize("<｜hy_User｜>".encode(), add_bos=True, special=True)
         tokens += self.model.tokenize(prompt.encode(), add_bos=False, special=False)
@@ -106,8 +113,23 @@ def acceptable(source, translated):
         return False
     if numbers(source) != numbers(translated):
         return False
-    if re.search(r"\b(?:no|not|without|neither|failed to)\b", source, re.I):
+    if re.search(r"(?:주름|흉터|통증)\s*(?:증진|향상)을 위한", translated):
+        return False
+    for term, equivalents in CORE_TERMS.items():
+        if term in source.casefold() and not re.search(equivalents, translated):
+            return False
+    # Preserve inequalities on measured values, such as P < .05 or a score ≥ 2.
+    comparisons = r"(?:[<>]=?|[≤≥])\s*\.?\d+(?:\.\d+)?"
+    canonical = lambda text: re.sub(r"\s", "", text).replace("≤", "<=").replace("≥", ">=")
+    if [canonical(v) for v in re.findall(comparisons, source)] != [canonical(v) for v in re.findall(comparisons, translated)]:
+        return False
+    if re.search(r"\b(?:no|not|without|neither|failed to|lack(?:ed|ing)?)\b", source, re.I):
         if not re.search(r"없|않|못|아닌|아니|실패|부재|없이", translated):
+            return False
+    elif re.search(r"지 않|전혀 없|보고되지 않", translated):
+        return False
+    if re.search(r"\b(?:might|may|possibly|potentially|preliminary)\b", source, re.I):
+        if not re.search(r"수 있|가능|시사|경향|추정|잠재|예비|탐색|초기", translated):
             return False
     for english, korean in [(r"\b(?:decreas|reduc|lower)", "감소|줄|낮|떨어|완화|개선|적었|작았"),
                              (r"\b(?:increas|higher)", "증가|높|늘|상승|향상|커졌|많았")]:
@@ -142,7 +164,7 @@ def excerpts(xml):
                 continue
             if "LIMITATION" in label or LIMIT.search(sentence) and label in {"CONCLUSIONS", "CONCLUSION", ""}:
                 kind = "한계"
-            elif label in {"RESULTS", "FINDINGS", "MAIN RESULTS"} and RESULT.search(sentence):
+            elif label in {"RESULTS", "FINDINGS", "MAIN RESULTS"} and (RESULT.search(sentence) or re.search(r"\d", sentence)):
                 kind = "연구 결과"
             elif label in {"METHODS", "PARTICIPANTS", "MATERIALS AND METHODS", "", "METHOD"} and STUDY.search(sentence) and re.search(r"\d", sentence):
                 kind = "연구 대상"
@@ -166,11 +188,11 @@ def excerpts(xml):
 
 def translate_item(item, xml, previous=None, *, enabled=False, translator=None):
     selected = excerpts(xml)
-    source = json.dumps([REVISION, 1, item["title"], selected], ensure_ascii=False)
+    source = json.dumps([REVISION, 2, item["title"], selected], ensure_ascii=False)
     key = hashlib.sha256(source.encode("utf-8")).hexdigest()
     if previous and previous.get("translation_key") == key:
         item.update({f: previous[f] for f in FIELDS if f in previous})
-        if item.get("evidence") and item.get("title_type") == "자동번역":
+        if item.get("translation_checked"):
             return
     if not enabled:
         return
@@ -189,6 +211,9 @@ def translate_item(item, xml, previous=None, *, enabled=False, translator=None):
         if evidence:
             item.update(evidence=evidence, reading_note=" ".join(e["text"] for e in evidence),
                         note_type=NOTE_TYPE, translation_key=key)
+        # Rejected text stays withheld until the source or validation rules change.
+        # Model loading or inference failures leave this flag unset for the next run.
+        item.update(translation_key=key, translation_checked=True)
     except (OSError, ValueError, RuntimeError) as error:
         logging.warning("Korean translation unavailable for PMID %s: %s", item["id"], error)
 

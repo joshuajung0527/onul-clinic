@@ -1,4 +1,4 @@
-# Prebuilt CPU wheels from the binding's upstream release. GitHub Actions uses
-# CPython 3.13 on Linux x86_64. Building llama.cpp from source is unnecessary.
-llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.19/llama_cpp_python-0.3.19-cp313-cp313-linux_x86_64.whl#sha256=cde49290dfc6e40238f4b544a7ebd067fbc98bd8879dec564f6c6a1046789902 ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.13"
+# On Linux, build the upstream source against the runner's native C library.
+# The upstream v0.3.19 Linux wheel targets musl. Windows uses its native wheel.
+llama-cpp-python @ https://files.pythonhosted.org/packages/d7/0f/b26ceec20294f5d592ac137ccc2f10e91fa1f35bb8555906b5718a625ac1/llama_cpp_python-0.3.19.tar.gz#sha256=6816e4a0a74ae9a356e7a0546e13147543f01f695c86a28d940e4b86519acf13 ; sys_platform == "linux"
 llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.19/llama_cpp_python-0.3.19-cp313-cp313-win_amd64.whl#sha256=a7ff33fd7f76f4d747f13e032c66747c3c8b05b4ea185609c6b133032ec7249a ; sys_platform == "win32" and python_version == "3.13" and platform_machine == "AMD64"
