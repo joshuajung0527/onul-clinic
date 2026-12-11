@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T10:33:55+09:00",
+  "checked_at": "2026-12-11T10:39:34+09:00",
   "articles": [
     {
       "id": "43165021",
@@ -407,7 +407,7 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-11T01:33:55+00:00",
+      "verified_at": "2026-12-11T01:39:34+00:00",
       "videos": [
         {
           "title": "스트레스 받으면 왜 장이 나빠질까?",
@@ -569,7 +569,7 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-11T01:33:55+00:00",
+      "verified_at": "2026-12-11T01:39:34+00:00",
       "videos": [
         {
           "title": "아구통 맞을 각오로 폭로합니다! 마운자로·오젬픽의 치명적 모순 (이영훈, 닥터조 3부)",
@@ -745,7 +745,7 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-11T01:33:55+00:00",
+      "verified_at": "2026-12-11T01:39:34+00:00",
       "videos": [
         {
           "title": "세상에 나쁜 콜레스테롤은 없다",
@@ -929,15 +929,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-11T10:33:55+09:00"
+      "verified_at": "2026-12-11T10:39:34+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-11T01:33:55+00:00"
+      "verified_at": "2026-12-11T01:39:34+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-11T10:33:55+09:00"
+      "verified_at": "2026-12-11T10:39:34+09:00"
     }
   }
 }
