@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#112934">
+  <meta name="theme-color" content="#064e49">
   <meta name="description" content="미용 시술과 레이저 치료 연구, 건강관리 자료와 관심 유튜브 채널을 매일 읽는 진료실 브리핑.">
   <title>오늘의 진료실</title>
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=2">
-  <script src="app.js?v=2" defer></script>
+  <link rel="icon" href="assets/mark.svg?v=3" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="app.js?v=3" defer></script>
 </head>
-<body>
+<body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.5c3.4-.8 6.1-.1 9 1.9 3-2 5.6-2.7 9-1.9v13c-3.4-.8-6-.1-9 1.8-2.9-1.9-5.6-2.6-9-1.8zM12 7.5v12"/></symbol>
     <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="15" rx="2.5"/><path d="M7.5 3v5m9-5v5M4 10.5h16"/></symbol>
@@ -25,10 +25,10 @@
     <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
   </svg>
   <a class="skip" href="#clinical">임상 문헌으로 건너뛰기</a>
-  <header class="masthead" id="top">
+  <header class="masthead">
     <div class="shell masthead-inner">
       <a class="brand" href="#top" aria-label="오늘의 진료실 처음으로">
-        <img src="assets/mark.svg" width="40" height="40" alt="">
+        <img src="assets/mark.svg?v=3" width="40" height="40" alt="">
         <span class="brand-type">오늘의 진료실</span>
       </a>
       <nav class="main-nav" aria-label="주 메뉴">
@@ -48,10 +48,14 @@
     <section class="cover" id="brief" aria-labelledby="cover-title">
       <div class="cover-copy">
         <div class="issue-data" id="issue-date"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span>임상 브리핑</span></div>
-        <h1 id="cover-title">오늘의<br>임상 브리핑<span class="title-period">.</span></h1>
-        <p>미용 시술과 레이저 치료 연구부터<br class="cover-break"> 일상에서 실천하는 건강관리까지.</p>
+        <h1 id="cover-title">오늘의<br> <span>임상 브리핑</span></h1>
+        <p>미용 시술·레이저 치료 연구와<br class="cover-break"> 건강 영상의 핵심을 한국어로 읽어보세요.</p>
+        <div class="cover-actions">
+          <a class="cover-primary" href="#clinical"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>임상 문헌 읽기</a>
+          <a class="cover-secondary" href="#channels"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>영상 핵심 보기</a>
+        </div>
       </div>
-      <div class="cover-art" aria-hidden="true"></div>
+      <img class="cover-art" src="assets/journal-light.webp" srcset="assets/journal-light-small.webp 564w, assets/journal-light.webp 1080w" sizes="(max-width: 600px) 100vw, (max-width: 1280px) 51vw, 640px" width="1080" height="720" alt="" fetchpriority="high">
     </section>
 
     <div id="load-message" class="error-panel" role="status" hidden></div>
@@ -73,6 +77,7 @@
           <h2 id="health-heading"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg>건강관리</h2>
         </div>
         <div class="health-card">
+          <img class="health-art" src="assets/health-still-life.webp" width="720" height="288" alt="" loading="lazy">
           <div class="health-details" id="tip-content" aria-live="polite"><p>건강관리 자료를 불러오는 중입니다.</p></div>
           <div class="tip-controls" id="tip-controls" hidden>
             <span class="tip-counter" id="tip-counter"></span>
@@ -99,7 +104,7 @@
   </main>
   <footer class="page-footer">
     <div class="shell footer-inner">
-      <a class="footer-brand" href="#top"><img src="assets/mark.svg" width="27" height="27" alt="">오늘의 진료실</a>
+      <a class="footer-brand" href="#top"><img src="assets/mark.svg?v=3" width="27" height="27" alt="">오늘의 진료실</a>
       <span id="last-check"></span>
       <a href="https://github.com/joshuajung0527/onul-clinic/actions/workflows/daily.yml" target="_blank" rel="noopener noreferrer">업데이트 기록</a>
       <a href="https://github.com/joshuajung0527/onul-clinic" target="_blank" rel="noopener noreferrer">소스 코드</a>
