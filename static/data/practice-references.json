@@ -1,0 +1,74 @@
+[
+  {
+    "title": "눈 주위 필러의 효과는 얼마나 유지됐을까?",
+    "source": "대한안과학회지 · 분당차병원",
+    "year": 2025,
+    "language": "한국어",
+    "url": "https://www.jkos.org/upload/pdf/jkos-2025-66-3-145.pdf",
+    "note": "한 병원이 환자 125명의 시술 177건을 돌아본 결과, 평균 유지 기간은 46.3주였습니다. 눈꺼풀뒤당김과 안구함몰 교정도 포함돼 있어 미용 목적의 눈물고랑 시술에 그대로 적용하기는 어렵습니다.",
+    "topic": "필러"
+  },
+  {
+    "title": "기미 레이저 토닝 후 재발과 색소 변화는?",
+    "source": "Medicina · 국내 피부과 연구진",
+    "year": 2022,
+    "language": "영어",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35888655&rettype=abstract&retmode=text",
+    "note": "저출력 큐스위치 Nd:YAG 레이저를 다룬 42편의 체계적 고찰입니다. 기미가 옅어진 사례와 함께 얼룩덜룩한 저색소침착이 지속된 사례도 있었습니다. 치료 종료 후 재발을 장기간 추적한 연구는 드물었습니다.",
+    "topic": "색소 레이저"
+  },
+  {
+    "title": "미세집속초음파 후 환자가 체감한 변화는?",
+    "source": "IJERPH · 체계적 문헌고찰",
+    "year": 2023,
+    "language": "영어",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36674277&rettype=abstract&retmode=text",
+    "note": "얼굴 피부 탄력을 살핀 16편의 체계적 고찰에서 환자들이 직접 평가한 개선 정도는 대체로 경미했습니다. 연구 대상이 모두 여성이었고 1년을 넘긴 추적 자료가 없어 장기 효과를 설명할 때 이 한계를 함께 볼 수 있습니다.",
+    "topic": "집속초음파"
+  },
+  {
+    "title": "고주파 미세침 시술 뒤 보고된 중대한 이상사례",
+    "source": "미국 식품의약국 · MedWatch",
+    "year": 2025,
+    "language": "영어",
+    "url": "https://content.govdelivery.com/accounts/USFDA/bulletins/3f48263",
+    "note": "미국 FDA에는 고주파 미세침을 일부 미용 목적으로 사용한 뒤 화상, 흉터, 지방 소실, 신경 손상이 보고됐습니다. 시술 전 설명에 참고할 안전성 공지이며, 이 보고만으로 발생 빈도를 계산할 수는 없습니다.",
+    "topic": "고주파·안전성"
+  },
+  {
+    "title": "켈로이드·비후성 흉터에 레이저 효과는 얼마나 확실할까?",
+    "source": "코크란 · 한국어 근거 요약",
+    "year": 2022,
+    "language": "한국어",
+    "url": "https://www.cochrane.org/ko/evidence/CD011642_laser-therapy-hypertrophic-and-keloid-scars",
+    "note": "무작위시험 15건, 604명을 검토했습니다. 연구마다 레이저 종류와 비교 치료가 달랐고 표본이 작아, 다른 치료에 비해 흉터가 얼마나 좋아지는지와 부작용 빈도를 확정하기 어려웠습니다.",
+    "topic": "흉터 레이저"
+  },
+  {
+    "title": "여드름 흉터 치료의 근거는 어느 정도일까?",
+    "source": "코크란 · 한국어 근거 요약",
+    "year": 2024,
+    "language": "한국어",
+    "url": "https://www.cochrane.org/ko/evidence/CD014918_topical-light-based-and-complementary-interventions-which-works-better-treat-acne-and-its",
+    "note": "여드름과 후유증 치료를 다룬 고찰 6편을 종합했고, 그중 흉터 환자 자료는 37개 시험 1,316명이었습니다. 치료법과 평가 방식이 달라 효과에 대한 확실성이 낮았으며, 근거 검색은 2021년 12월까지입니다.",
+    "topic": "여드름 흉터"
+  },
+  {
+    "title": "화학 박피 전 어떤 피부 특성을 확인할까?",
+    "source": "대한피부과학회 · 피부과적 치료법",
+    "year": 2015,
+    "language": "한국어",
+    "url": "https://www.derma.or.kr/new/general/treatment.php?mod=document&uid=3347",
+    "note": "박피 깊이를 세 단계로 나누고, 중층·심층 박피 전 피부형과 광노화 정도, 아토피피부염 등 염증 병변을 살피는 이유를 설명합니다. 색소침착과 오래 남을 수 있는 합병증을 설명할 때 참고할 학회 교육자료입니다.",
+    "topic": "화학 박피"
+  },
+  {
+    "title": "잡티를 레이저로 없애기 전에 무엇을 확인할까?",
+    "source": "세브란스병원 피부과 · 메디컬 리포트",
+    "year": 2026,
+    "language": "한국어",
+    "url": "https://medicine.yonsei.ac.kr/news/press/medical-report.do?articleNo=131211&mode=view",
+    "note": "색소 병변을 진단 없이 제거하면 피부암 발견이 늦어질 수 있다는 점을 환자에게 설명하는 자료입니다. 시술 전 알레르기·광과민성 등 확인할 병력과 시술 후 보습·자외선 차단도 한국어로 정리돼 있습니다.",
+    "topic": "시술 전 상담"
+  }
+]

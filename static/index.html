@@ -7,8 +7,8 @@
   <meta name="description" content="미용 시술과 레이저 치료 연구, 건강관리 자료와 관심 유튜브 채널을 매일 읽는 진료실 브리핑.">
   <title>오늘의 진료실</title>
   <link rel="icon" href="assets/mark.svg?v=3" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="app.js?v=4" defer></script>
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="app.js?v=5" defer></script>
 </head>
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -32,10 +32,11 @@
         <span class="brand-type">오늘의 진료실</span>
       </a>
       <nav class="main-nav" aria-label="주 메뉴">
-        <a href="#brief" aria-current="location">오늘의 브리핑</a>
+        <a href="#brief" aria-current="location">브리핑</a>
         <a href="#clinical">임상 문헌</a>
+        <a href="#practice" id="practice-nav" hidden>진료 참고</a>
         <a href="#health">건강관리</a>
-        <a href="#channels">건강 유튜브</a>
+        <a href="#channels" aria-label="건강 유튜브">유튜브</a>
       </nav>
       <button class="library-button" id="open-library" type="button" aria-haspopup="dialog">
         <svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>
@@ -65,11 +66,23 @@
       <section id="clinical" class="clinical-section" aria-labelledby="clinical-heading">
         <div class="section-heading">
           <h2 id="clinical-heading"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>임상 문헌</h2>
-          <span class="section-meta" id="article-count"></span>
+          <span class="section-meta" id="article-count" role="status"></span>
         </div>
-        <div id="article-filters" class="filters" role="group" aria-label="논문 주제 선택"></div>
+        <div class="paper-tools" id="paper-tools" hidden>
+          <div class="paper-inputs">
+            <label class="paper-search" for="article-search">문헌 검색
+              <input id="article-search" type="search" placeholder="기미, 여드름 흉터, melasma" autocomplete="off">
+            </label>
+            <label class="procedure-picker" id="procedure-picker" for="procedure-filter" hidden>시술 종류
+              <select id="procedure-filter"><option value="">모든 시술</option></select>
+            </label>
+          </div>
+          <div id="article-filters" class="filters" role="group" aria-label="논문 주제 선택"></div>
+          <button id="clear-search" class="clear-search" type="button" hidden>검색 조건 초기화</button>
+        </div>
+        <a class="practice-shortcut" id="practice-shortcut" href="#practice" hidden>시술별 진료 참고자료 보기</a>
         <p class="notice" id="clinical-notice" hidden></p>
-        <div id="articles" aria-live="polite"><p class="empty">문헌을 불러오는 중입니다.</p></div>
+        <div id="articles"><p class="empty">문헌을 불러오는 중입니다.</p></div>
         <button type="button" id="more-articles" class="more-button" hidden><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>문헌 더 보기</span></button>
       </section>
       <aside id="health" class="health-section" aria-labelledby="health-heading">
@@ -88,12 +101,20 @@
           </div>
         </div>
         <div id="health-readings" class="health-readings" hidden>
-          <h3>최근 건강자료</h3>
+          <h3>환자 설명용 건강자료</h3>
+          <p class="health-source">질병관리청 국가건강정보포털</p>
           <p class="notice" id="health-readings-notice" hidden></p>
           <ul id="health-reading-list"></ul>
         </div>
       </aside>
     </div>
+
+    <section id="practice" class="practice-section" aria-labelledby="practice-heading" hidden>
+      <div class="section-heading"><h2 id="practice-heading"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>진료 참고자료</h2>
+        <span class="section-meta" id="practice-count"></span>
+      </div>
+      <div id="practice-list" class="practice-list"></div>
+    </section>
 
     <section id="channels" class="channels-section" aria-labelledby="channels-heading">
       <div class="section-heading"><h2 id="channels-heading"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>건강 유튜브</h2></div>

@@ -20,7 +20,7 @@ def check_edition(page, url):
 
 
 def check_navigation(page):
-    for link in page.locator(".main-nav a, .cover-actions a, .brand, .footer-brand").all():
+    for link in page.locator(".main-nav a:visible, .cover-actions a, #practice-shortcut:visible, .brand, .footer-brand").all():
         target = link.get_attribute("href")
         assert target and target.startswith("#") and page.locator(target).count() == 1
         link.click()
@@ -42,6 +42,31 @@ def check_articles(page, articles):
             expect(page.locator("#article-count")).to_have_text(f"{len(expected)}편")
             expect(button).to_have_attribute("aria-pressed", "true")
         filters.first.click()
+    search = page.locator("#article-search")
+    picker = page.locator("#procedure-filter")
+    if articles:
+        for group in sorted({a["procedure_group"] for a in articles if a.get("procedure_group")}):
+            picker.select_option(group)
+            matches = [a for a in articles if a.get("procedure_group") == group]
+            expect(page.locator("#article-count")).to_have_text(f"{len(matches)}편")
+            sample = matches[0]
+            search.fill(group)
+            expect(page.locator("#article-count")).to_have_text(f"{len(matches)}편")
+            search.fill(sample["id"])
+            expect(rows).to_have_count(1)
+            expect(rows.first).to_have_attribute("data-paper", sample["id"])
+            search.fill("")
+        page.locator("#article-search").fill("__no_matching_paper__")
+        expect(rows).to_have_count(0)
+        page.locator("#clear-search").click()
+        expect(search).to_be_focused()
+        expect(page.locator("#article-count")).to_have_text(f"{len(articles)}편")
+        # English and Korean titles should both find the same paper.
+        for key in ["title", "title_ko"]:
+            if articles[0].get(key):
+                search.fill(articles[0][key])
+                expect(rows.first).to_have_attribute("data-paper", articles[0]["id"])
+        page.locator("#clear-search").click()
     more = page.locator("#more-articles")
     while more.is_visible():
         before = rows.count()
@@ -142,6 +167,12 @@ def run(url):
         check_tips(page, edition["tips"], links)
         news = page.locator("#health-reading-list a").evaluate_all("xs => xs.map(a => a.getAttribute('href'))")
         assert news == [item["url"] for item in edition.get("health_readings", [])], "Health reading link mismatch"
+        references = edition.get("practice_references", [])
+        practice = page.locator("#practice-list .practice-card")
+        expect(practice).to_have_count(len(references))
+        for card, ref in zip(practice.all(), references):
+            expect(card.locator("h3 a")).to_have_attribute("href", ref["url"])
+            expect(card.locator(".practice-note")).to_have_text(ref["note"])
         check_channels(page, edition["channels"])
         # Include collapsed disclosures and all expanded paper cards before reloading for bookmarks.
         anchors = page.locator('a[href]:not([href^="#"])')

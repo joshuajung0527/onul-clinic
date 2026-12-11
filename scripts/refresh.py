@@ -82,6 +82,7 @@ def main():
         "articles": articles,
         "tips": health.get_tips(day),
         "health_readings": readings,
+        "practice_references": json.loads((DATA / "practice-references.json").read_text(encoding="utf-8")),
         "channels": [channel_view(c) for c in channels],
         "status": {"clinical": clinical_status, "videos": video_status, "health_readings": health_status},
     }
@@ -89,7 +90,8 @@ def main():
     write_json(DATA / "channels.json", channels)
     write_json(DATA / "digest.json", digest)
     report = [f"Edition {day} (Asia/Seoul)", f"PubMed: {clinical_status['state']} ({len(articles)})",
-              f"KDCA: {health_status['state']} ({len(readings)})"]
+              f"KDCA: {health_status['state']} ({len(readings)})",
+              f"진료 참고자료: {len(digest['practice_references'])}편"]
     for channel in channels:
         count = sum(bool((row.get("summary") or {}).get("points")) for row in channel["videos"])
         report.append(f"{channel['name']}: {channel['status']} · 핵심 내용 {count}/{len(channel['videos'])}편")

@@ -15,6 +15,7 @@ const kstTime = new Intl.DateTimeFormat("ko-KR", {
 
 let digest = { articles: [], tips: [], channels: [] };
 let activeTopic = "";
+let activeProcedure = "";
 let articleLimit = batchSize;
 let tipIndex = 0;
 let saved = readSaved();
@@ -155,7 +156,7 @@ function articleCard(article) {
   const card = element("article", "article");
   card.dataset.paper = article.id;
   const kicker = element("div", "article-kicker");
-  if (article.topic) kicker.append(element("span", "topic", article.topic));
+  if (article.procedure_group || article.topic) kicker.append(element("span", "topic", article.procedure_group || article.topic));
   if (article.study_type) kicker.append(element("span", "study-type", article.study_type));
   if (article.title_type === "자동번역") kicker.append(element("span", "translation-label", "제목 자동번역"));
 
@@ -211,6 +212,7 @@ function renderLibrary() {
 
 function renderFilters() {
   const topics = [...new Set(digest.articles.map((a) => a.topic).filter(Boolean))];
+  $("paper-tools").hidden = !digest.articles.length;
   $("article-filters").replaceChildren(...["", ...topics].map((topic) => {
     const button = element("button", "filter", topic || "전체");
     button.type = "button";
@@ -221,20 +223,75 @@ function renderFilters() {
       for (const sibling of $("article-filters").children) {
         sibling.setAttribute("aria-pressed", String(sibling === button));
       }
+      renderProcedureOptions();
       renderArticles();
     });
     return button;
   }));
   $("article-filters").hidden = topics.length < 2;
+  renderProcedureOptions();
+}
+
+function renderProcedureOptions() {
+  const groups = new Map();
+  for (const article of digest.articles) {
+    if (article.procedure_group && (!activeTopic || article.topic === activeTopic)) {
+      groups.set(article.procedure_group, 1 + (groups.get(article.procedure_group) || 0));
+    }
+  }
+  if (!groups.has(activeProcedure)) activeProcedure = "";
+  const options = [new Option("모든 시술", "")];
+  for (const group of [...groups.keys()].sort((a, b) => a.localeCompare(b, "ko"))) {
+    options.push(new Option(group + " (" + groups.get(group) + "편)", group));
+  }
+  $("procedure-filter").replaceChildren(...options);
+  $("procedure-filter").value = activeProcedure;
+  $("procedure-picker").hidden = groups.size === 0;
+}
+
+function searchText(value) {
+  return value.normalize("NFKC").toLowerCase().replaceAll("보톡스", "보툴리눔");
 }
 
 function renderArticles() {
-  const filtered = digest.articles.filter((a) => !activeTopic || a.topic === activeTopic);
+  const query = searchText($("article-search").value).trim();
+  const terms = query.split(/\s+/).filter(Boolean);
+  const filtered = digest.articles.filter(a => {
+    if ((activeTopic && a.topic !== activeTopic) || (activeProcedure && a.procedure_group !== activeProcedure)) return false;
+    if (!terms.length) return true;
+    if (query === searchText(a.procedure_group || "")) return true;
+    let text = searchText([a.title_ko, a.title, a.id, a.topic, a.study_type, a.journal,
+      a.reading_note, ...(a.evidence || []).map(row => row.text)].join(" "));
+    if (/radiofrequency|고주파/.test(text)) text += " rf";
+    if (/high.intensity focused ultrasound|고강도 집속초음파/.test(text)) text += " hifu";
+    if (/intense pulsed light|강한 펄스광/.test(text)) text += " ipl";
+    return terms.every(term => ["rf", "ipl", "hifu"].includes(term)
+      ? text.split(/[^a-z0-9]+/).includes(term) : text.includes(term));
+  });
   $("article-count").textContent = filtered.length + "편";
+  $("clear-search").hidden = !activeTopic && !activeProcedure && !query;
   $("articles").replaceChildren(...filtered.slice(0, articleLimit).map(articleCard));
-  if (!filtered.length) $("articles").append(element("p", "empty", "현재 표시할 임상 문헌이 없습니다."));
+  if (!filtered.length) {
+    const message = digest.articles.length ? "조건에 맞는 문헌이 없습니다. 다른 검색어나 시술을 선택해 보세요." : "현재 표시할 임상 문헌이 없습니다.";
+    $("articles").append(element("p", "empty", message));
+  }
   $("more-articles").hidden = filtered.length <= articleLimit;
   $("more-articles").querySelector("span").textContent = "문헌 더 보기 · " + Math.min(articleLimit, filtered.length) + " / " + filtered.length;
+}
+
+function renderPractice() {
+  const items = digest.practice_references || [];
+  for (const id of ["practice", "practice-nav", "practice-shortcut"]) $(id).hidden = !items.length;
+  $("practice-count").textContent = items.length + "편";
+  $("practice-list").replaceChildren(...items.map(item => {
+    const card = element("article", "practice-card");
+    const meta = element("div", "practice-meta");
+    meta.append(element("span", "practice-topic", item.topic), element("span", "", item.year + "년"), element("span", "", item.language + "로 읽기"));
+    const heading = element("h3");
+    heading.append(sourceLink(item.url, item.title));
+    card.append(meta, heading, element("p", "practice-source", item.source), element("p", "practice-note", item.note));
+    return card;
+  }));
 }
 
 function renderTip() {
@@ -319,7 +376,7 @@ function renderHealthReadings() {
     const entry = element("li");
     entry.append(sourceLink(item.url, item.title));
     const meta = element("div", "meta");
-    if (item.source) meta.append(element("span", "", item.source));
+    if (item.source && item.source !== "질병관리청 국가건강정보포털") meta.append(element("span", "", item.source));
     if (item.published) meta.append(timeNode(item.published));
     entry.append(meta);
     return entry;
@@ -396,6 +453,7 @@ function renderDigest() {
   showEditionAge();
   renderFilters();
   renderArticles();
+  renderPractice();
   renderTip();
   renderHealthReadings();
   $("channel-list").replaceChildren(...digest.channels.map(channelCard));
@@ -421,10 +479,12 @@ async function loadDigest() {
     const openPapers = new Set([...document.querySelectorAll("#articles .article-original[open]")].map(d => d.closest(".article").dataset.paper));
     const openChannels = new Set([...document.querySelectorAll(".additional-videos[open]")].map(d => d.closest(".channel-card").dataset.channel));
     const currentTip = tipIndex > 0 ? digest.tips[tipIndex]?.id : null;
+    const openPracticeOnLoad = !digest.checked_at && location.hash === "#practice";
     digest = data;
     if (activeTopic && !digest.articles.some(a => a.topic === activeTopic)) activeTopic = "";
     tipIndex = currentTip ? Math.max(0, digest.tips.findIndex(t => t.id === currentTip)) : 0;
     renderDigest();
+    if (openPracticeOnLoad && !$("practice").hidden) $("practice").scrollIntoView({behavior: "instant"});
     for (const details of document.querySelectorAll("#articles .article-original")) {
       details.open = openPapers.has(details.closest(".article").dataset.paper);
     }
@@ -463,9 +523,27 @@ $("open-library").addEventListener("click", () => {
   $("close-library").focus();
 });
 $("close-library").addEventListener("click", () => $("library").close());
+$("article-search").addEventListener("input", () => {
+  articleLimit = batchSize;
+  renderArticles();
+});
+$("procedure-filter").addEventListener("change", event => {
+  activeProcedure = event.target.value;
+  articleLimit = batchSize;
+  renderArticles();
+});
+$("clear-search").addEventListener("click", () => {
+  activeTopic = "";
+  activeProcedure = "";
+  $("article-search").value = "";
+  articleLimit = batchSize;
+  renderFilters();
+  renderArticles();
+  $("article-search").focus();
+});
 $("more-articles").addEventListener("click", () => {
   const previous = articleLimit;
-  articleLimit += batchSize;
+  articleLimit += 9;
   renderArticles();
   $("articles").children[previous]?.querySelector("h3 a")?.focus({preventScroll: true});
 });
