@@ -17,7 +17,7 @@ permissions: {}
 jobs:
   edition:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     permissions:
       contents: write
     steps:
@@ -27,9 +27,26 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements-translation.txt
+      - name: Install Korean translation and public caption readers
+        run: python -m pip install -r requirements-translation.txt playwright==1.55.0
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/onul-clinic
+          key: korean-reading-${{ runner.os }}-${{ hashFiles('scripts/clinical_translation.py', 'requirements-translation.txt') }}
       - name: Check the feed readers
         run: python -m unittest discover -s tests
+      - name: Verify the free Korean translation model
+        continue-on-error: true
+        run: python -m scripts.clinical_translation --smoke-test
+      - name: Check public captions on code updates
+        if: github.event_name != 'schedule'
+        continue-on-error: true
+        run: python -m scripts.video_notes 65goOLQcTNY '세상에 나쁜 콜레스테롤은 없다'
       - name: Refresh the reading list
+        env:
+          ONUL_TRANSLATE: '1'
         run: python -m scripts.refresh
       - name: Save the edition to GitHub
         run: |

@@ -5,6 +5,7 @@ import logging
 import os
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from functools import partial
 from pathlib import Path
 from urllib.error import URLError
 from xml.etree.ElementTree import ParseError
@@ -50,7 +51,7 @@ def channel_view(channel):
         "verified_at": channel["lastSuccessAt"],
         "videos": [
             {"title": row["title"], "url": row["url"], "published": row["publishedAt"],
-             "thumbnail": row["thumbnail"], "id": row["id"]}
+             "thumbnail": row["thumbnail"], "id": row["id"], "summary": row.get("summary")}
             for row in channel["videos"]
         ],
     }
@@ -65,7 +66,8 @@ def main():
         channel_task = pool.submit(videos.refresh_channels)
         health_task = pool.submit(refresh_section, health_news.fetch_health_readings,
                                   "health_readings", "health_readings", day, now, previous)
-        articles, clinical_status = refresh_section(clinical.fetch_articles, "articles", "clinical", day, now, previous)
+        fetch_articles = partial(clinical.fetch_articles, previous_articles=previous.get("articles", []))
+        articles, clinical_status = refresh_section(fetch_articles, "articles", "clinical", day, now, previous)
         readings, health_status = health_task.result()
         channels = channel_task.result()
     video_state = "ok" if all(c["status"] == "ok" for c in channels) else "stale"
@@ -87,8 +89,10 @@ def main():
     write_json(DATA / "channels.json", channels)
     write_json(DATA / "digest.json", digest)
     report = [f"Edition {day} (Asia/Seoul)", f"PubMed: {clinical_status['state']} ({len(articles)})",
-              f"KDCA: {health_status['state']} ({len(readings)})",
-              *[f"{c['name']}: {c['status']} ({len(c['videos'])})" for c in channels]]
+              f"KDCA: {health_status['state']} ({len(readings)})"]
+    for channel in channels:
+        count = sum(bool((row.get("summary") or {}).get("points")) for row in channel["videos"])
+        report.append(f"{channel['name']}: {channel['status']} · 핵심 내용 {count}/{len(channel['videos'])}편")
     print("\n".join(report))
     if summary := os.getenv("GITHUB_STEP_SUMMARY"):
         with open(summary, "a", encoding="utf-8") as output:

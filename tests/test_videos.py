@@ -21,7 +21,9 @@ class ChannelFeedTests(unittest.TestCase):
                 return [{"id": "fresh"}]
             raise TimeoutError("offline")
 
-        with patch.object(videos, "_fetch_videos", side_effect=simulate_fetch), patch.object(videos.time, "sleep"):
+        with (patch.object(videos, "_fetch_videos", side_effect=simulate_fetch),
+              patch.object(videos.video_notes, "add_notes"),
+              patch.object(videos.time, "sleep")):
             with self.assertLogs(level="WARNING"):
                 rows = {row["channelId"]: row for row in videos.refresh_channels(previous)}
         self.assertEqual((rows[first]["status"], rows[first]["videos"]), ("stale", [{"id": "old"}]))

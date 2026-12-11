@@ -103,10 +103,14 @@ function updateSavedCount() {
 function styleBookmark(button, article) {
   const selected = isSaved(article.id);
   button.setAttribute("aria-pressed", String(selected));
-  const name = article.title_ko || article.title;
+  const name = koreanHeadline(article);
   const action = selected ? "보관함에서 삭제" : "보관함에 저장";
   button.title = action;
   button.setAttribute("aria-label", name + " " + action);
+}
+
+function koreanHeadline(article) {
+  return article.title_ko || (/[가-힣]/.test(article.title) ? article.title : (article.topic || "임상") + " 관련 연구");
 }
 
 function toggleBookmark(article) {
@@ -143,6 +147,7 @@ function articleCard(article) {
   const kicker = element("div", "article-kicker");
   if (article.topic) kicker.append(element("span", "topic", article.topic));
   if (article.study_type) kicker.append(element("span", "study-type", article.study_type));
+  if (article.title_type === "자동번역") kicker.append(element("span", "translation-label", "제목 자동번역"));
 
   const save = element("button", "icon-button save-button");
   save.type = "button";
@@ -152,30 +157,45 @@ function articleCard(article) {
   save.addEventListener("click", () => toggleBookmark(article));
 
   const title = element("h3");
-  title.append(external(article.url, article.title_ko || article.title));
+  title.append(external(article.url, koreanHeadline(article)));
   card.append(kicker, save, title);
-  if (article.title_ko && article.title_ko !== article.title) {
-    card.append(element("p", "original-title", article.title));
-  }
-
-  const metadata = element("div", "meta");
-  if (article.journal) metadata.append(element("span", "", article.journal));
+  const metadata = element("div", "meta article-meta");
+  metadata.append(element("span", "", "펍메드 수록"));
   if (article.published) metadata.append(timeNode(article.published));
   card.append(metadata);
-  if (article.reading_note) {
+  const evidence = Array.isArray(article.evidence) ? article.evidence.filter((row) => row?.label && row.text) : [];
+  if (evidence.length) {
+    const notes = element("div", "article-evidence");
+    const findings = element("dl");
+    for (const row of evidence) {
+      findings.append(element("dt", "", row.label), element("dd", "", row.text));
+    }
+    notes.append(element("strong", "note-type", article.note_type || "초록 요약"), findings);
+    card.append(notes);
+  } else if (article.reading_note) {
     const note = element("p", "article-note");
     note.append(element("strong", "note-type", article.note_type || "읽을 때 확인할 점"), document.createTextNode(" " + article.reading_note));
     card.append(note);
   }
   const links = element("div", "article-links");
-  links.append(sourceLink(article.url, "PubMed에서 읽기"));
+  links.append(sourceLink(article.url, "논문 출처 보기"));
   card.append(links);
+  if (article.title && article.title !== koreanHeadline(article)) {
+    const original = element("details", "article-original");
+    original.append(element("summary", "", "영문 원제 보기"));
+    const originalTitle = element("p", "original-title", article.title);
+    originalTitle.lang = "en";
+    original.append(originalTitle);
+    if (article.journal) original.append(element("p", "original-journal", "게재 학술지 · " + article.journal));
+    card.append(original);
+  }
   return card;
 }
 
 function renderLibrary() {
   const list = $("library-list");
-  list.replaceChildren(...saved.map(articleCard));
+  const current = new Map(digest.articles.map((a) => [a.id, a]));
+  list.replaceChildren(...saved.map((a) => articleCard(current.get(a.id) || a)));
   if (!saved.length) list.append(element("p", "empty", "아직 보관한 문헌이 없습니다. 논문 제목 옆의 북마크를 누르면 여기에 저장됩니다."));
 }
 
@@ -239,7 +259,47 @@ function videoItem(video, withThumbnail) {
   }
   item.append(external(video.url, video.title, "video-title"));
   if (video.published) item.append(timeNode(video.published));
+  item.append(videoSummary(video));
   return item;
+}
+
+function videoSummary(video) {
+  const section = element("div", "video-summary");
+  const summary = video.summary;
+  if (!Array.isArray(summary?.points) || !summary.points.some((p) => typeof p === "string" && p.trim())) {
+    section.append(element("p", "no-summary", "한국어로 요약할 수 있는 영상 자료를 아직 확인하지 못했습니다."));
+    return section;
+  }
+  section.append(element("h4", "", "영상 핵심"));
+  const points = element("ul", "video-points");
+  summary.points.forEach((point, index) => {
+    if (typeof point !== "string" || !point.trim()) return;
+    const li = element("li", "", point.trim());
+    const seconds = summary.start_seconds?.[index];
+    const href = safeUrl(video.url);
+    if (Number.isSafeInteger(seconds) && seconds >= 0 && href) {
+      const url = new URL(href);
+      url.searchParams.set("t", String(seconds));
+      const minutes = Math.floor(seconds / 60);
+      const offset = minutes + ":" + String(seconds % 60).padStart(2, "0");
+      const segment = external(url.href, offset, "video-segment");
+      segment.setAttribute("aria-label", minutes + "분 " + seconds % 60 + "초부터 영상 재생");
+      li.append(document.createTextNode(" "), segment);
+    }
+    points.append(li);
+  });
+  section.append(points);
+  if (summary.basis) {
+    const basis = element("p", "summary-basis");
+    basis.append(document.createTextNode("요약 출처 · "), sourceLink(summary.source_url || video.url, summary.basis));
+    section.append(basis);
+  }
+  if (summary.context && safeUrl(summary.context_url)) {
+    const context = element("div", "video-context");
+    context.append(sourceLink(summary.context_url, "근거 확인"), element("p", "", summary.context));
+    section.append(context);
+  }
+  return section;
 }
 
 function renderHealthReadings() {
@@ -275,7 +335,7 @@ function channelCard(channel) {
   }
   const videos = channel.videos || [];
   if (!videos.length) {
-    card.append(element("p", "empty", "채널 이름을 누르면 YouTube에서 영상을 확인할 수 있습니다."));
+    card.append(element("p", "empty", "채널 이름을 누르면 유튜브에서 영상을 확인할 수 있습니다."));
     return card;
   }
   card.append(videoItem(videos[0], true));

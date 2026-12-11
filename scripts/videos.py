@@ -12,6 +12,11 @@ from urllib.error import URLError
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
+if __package__:
+    from . import video_notes
+else:
+    import video_notes
+
 
 CHANNELS = (
     ("dr-cho", "닥터조", "닥터조의 건강이야기", "@drjoshuacho", "UCvJweEBlMAB4DrcxJYZHXAA"),
@@ -51,6 +56,7 @@ def _fetch_videos(channel_id):
             "url": "https://www.youtube.com/watch?v=" + video_id,
             "publishedAt": published.astimezone(timezone.utc).isoformat(timespec="seconds"),
             "thumbnail": f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg",
+            "_description": entry.findtext("{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}description") or "",
         }
     if not videos:
         raise ValueError("No usable videos in channel feed")
@@ -62,6 +68,7 @@ def refresh_channels(previous=None):
     if previous is None:
         previous = json.loads(SNAPSHOT.read_text(encoding="utf-8")) if SNAPSHOT.is_file() else []
     cached = {row["channelId"]: row for row in previous}
+    reviewed = video_notes.load_reviewed_notes()
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
     def refresh(channel):
@@ -71,17 +78,20 @@ def refresh_channels(previous=None):
             "handle": handle, "url": "https://www.youtube.com/channel/" + channel_id,
             "checkedAt": now,
         }
+        old = cached.get(channel_id, {})
         for attempt in range(2):
             try:
                 videos = _fetch_videos(channel_id)
-                return {**record, "status": "ok", "lastSuccessAt": now, "videos": videos}
             except (OSError, HTTPException, URLError, ElementTree.ParseError, ValueError) as exc:
                 if attempt == 0:
                     time.sleep(1)
                 else:
                     logging.warning("YouTube %s: %s", handle, exc)
-        old = cached.get(channel_id, {})
+            else:
+                video_notes.add_notes(videos, reviewed, old.get("videos", []))
+                return {**record, "status": "ok", "lastSuccessAt": now, "videos": videos}
         videos = old.get("videos", [])
+        video_notes.add_notes(videos, reviewed, videos, fresh=False)
         return {
             **record, "status": "stale" if videos else "unavailable",
             "lastSuccessAt": old.get("lastSuccessAt"), "videos": videos,

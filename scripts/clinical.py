@@ -1,6 +1,7 @@
 """Public PubMed metadata for a daily cosmetic dermatology reading list."""
 
 import json
+import os
 import re
 import time
 from datetime import date, timedelta
@@ -9,6 +10,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
+
+from scripts.clinical_translation import translate_item
 
 
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
@@ -248,7 +251,7 @@ def _article(xml: ET.Element, topic: str, as_of: date) -> dict[str, str] | None:
     }
 
 
-def fetch_articles(as_of: date) -> list[dict[str, str]]:
+def fetch_articles(as_of: date, previous_articles=()) -> list[dict]:
     """Return recent papers, in publication order, with space for each topic."""
     topics: dict[str, str] = {}
     for topic in PROCEDURES:
@@ -261,6 +264,7 @@ def fetch_articles(as_of: date) -> list[dict[str, str]]:
     notes_file = Path(__file__).with_name("clinical_notes.json")
     notes = json.loads(notes_file.read_text(encoding="utf-8"))
     papers = []
+    abstracts = {}
     for xml in root.findall("PubmedArticle"):
         topic = topics.get(xml.findtext("MedlineCitation/PMID", ""))
         if topic:
@@ -269,6 +273,10 @@ def fetch_articles(as_of: date) -> list[dict[str, str]]:
                 note = notes.get(item["id"])
                 if note:
                     item.update(note)
+                    item["title_type"] = "편집 제목"
+                else:
+                    item["title_type"] = "주제어"
+                    abstracts[item["id"]] = xml
                 item["note_type"] = "초록 요약" if note else "읽을 때 확인할 점"
                 papers.append(item)
     if not papers:
@@ -282,4 +290,10 @@ def fetch_articles(as_of: date) -> list[dict[str, str]]:
         if len(picked) >= 12:
             break
         picked.add(p["id"])
-    return [p for p in papers if p["id"] in picked]
+    edition = [p for p in papers if p["id"] in picked]
+    previous = {p["id"]: p for p in previous_articles}
+    for item in edition:
+        pmid = item["id"]
+        if pmid in abstracts:
+            translate_item(item, abstracts[pmid], previous.get(pmid), enabled=os.getenv("ONUL_TRANSLATE") == "1")
+    return edition
