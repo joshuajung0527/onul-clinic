@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#112934">
+  <meta name="description" content="미용 시술과 레이저 치료 연구, 건강관리 자료와 관심 유튜브 채널을 매일 읽는 진료실 브리핑.">
+  <title>오늘의 진료실</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.5c3.4-.8 6.1-.1 9 1.9 3-2 5.6-2.7 9-1.9v13c-3.4-.8-6-.1-9 1.8-2.9-1.9-5.6-2.6-9-1.8zM12 7.5v12"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="15" rx="2.5"/><path d="M7.5 3v5m9-5v5M4 10.5h16"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6.5 4.5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16L12 17l-5.5 3.5z"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13.5 4.5h6v6m0-6L10 14M10.5 6.5h-4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 3.5c-1.6 1.4-4 1.4-8 1.7-5 .5-7.7 3.4-7.3 7.9.5 4.7 5.4 7.2 9.7 5.1C19.1 15.8 20.7 9.8 20 3.5ZM4 21c1.4-4.7 4.7-8.5 10.5-12"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10.3 9 4.7 3-4.7 3z"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="m14.5 6.5-5.5 5.5 5.5 5.5"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.5 6.5 5.5 5.5-5.5 5.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11m0-11-11 11"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14m-7-7h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
+  </svg>
+  <a class="skip" href="#clinical">임상 문헌으로 건너뛰기</a>
+  <header class="masthead" id="top">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#top" aria-label="오늘의 진료실 처음으로">
+        <img src="assets/mark.svg" width="40" height="40" alt="">
+        <span class="brand-type">오늘의 진료실</span>
+      </a>
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a href="#brief" aria-current="location">오늘의 브리핑</a>
+        <a href="#clinical">임상 문헌</a>
+        <a href="#health">건강관리</a>
+        <a href="#channels">건강 유튜브</a>
+      </nav>
+      <button class="library-button" id="open-library" type="button" aria-haspopup="dialog">
+        <svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>
+        <span>보관함</span><span class="saved-count" id="saved-count" hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="cover" id="brief" aria-labelledby="cover-title">
+      <div class="cover-copy">
+        <div class="issue-data" id="issue-date"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span>임상 브리핑</span></div>
+        <h1 id="cover-title">오늘의<br>임상 브리핑<span class="title-period">.</span></h1>
+        <p>미용 시술과 레이저 치료 연구부터<br class="cover-break"> 일상에서 실천하는 건강관리까지.</p>
+      </div>
+      <div class="cover-art" aria-hidden="true"></div>
+    </section>
+
+    <div id="load-message" class="error-panel" role="status" hidden></div>
+    <noscript><p class="error-panel">브리핑을 보려면 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
+
+    <div class="reading-grid">
+      <section id="clinical" class="clinical-section" aria-labelledby="clinical-heading">
+        <div class="section-heading">
+          <h2 id="clinical-heading"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>임상 문헌</h2>
+          <span class="section-meta" id="article-count"></span>
+        </div>
+        <div id="article-filters" class="filters" role="group" aria-label="논문 주제 선택"></div>
+        <p class="notice" id="clinical-notice" hidden></p>
+        <div id="articles" aria-live="polite"><p class="empty">문헌을 불러오는 중입니다.</p></div>
+        <button type="button" id="more-articles" class="more-button" hidden><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>문헌 더 보기</span></button>
+      </section>
+      <aside id="health" class="health-section" aria-labelledby="health-heading">
+        <div class="section-heading">
+          <h2 id="health-heading"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg>건강관리</h2>
+        </div>
+        <div class="health-card">
+          <div class="health-details" id="tip-content" aria-live="polite"><p>건강관리 자료를 불러오는 중입니다.</p></div>
+          <div class="tip-controls" id="tip-controls" hidden>
+            <span class="tip-counter" id="tip-counter"></span>
+            <div class="tip-buttons">
+              <button id="tip-prev" class="icon-button" type="button" aria-label="이전 건강관리 팁"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg></button>
+              <button id="tip-next" class="icon-button" type="button" aria-label="다음 건강관리 팁"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+            </div>
+          </div>
+        </div>
+        <div id="health-readings" class="health-readings" hidden>
+          <h3>최근 건강자료</h3>
+          <p class="notice" id="health-readings-notice" hidden></p>
+          <ul id="health-reading-list"></ul>
+        </div>
+      </aside>
+    </div>
+
+    <section id="channels" class="channels-section" aria-labelledby="channels-heading">
+      <div class="section-heading"><h2 id="channels-heading"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>건강 유튜브</h2><span class="section-meta">YouTube</span></div>
+      <p class="channels-source">영상 제목은 각 채널이 작성했습니다.</p>
+      <p class="notice" id="videos-notice" hidden></p>
+      <div id="channel-list" class="channel-list"><p class="empty">채널을 불러오는 중입니다.</p></div>
+    </section>
+  </main>
+  <footer class="page-footer">
+    <div class="shell footer-inner">
+      <a class="footer-brand" href="#top"><img src="assets/mark.svg" width="27" height="27" alt="">오늘의 진료실</a>
+      <span id="last-check"></span>
+      <a href="https://github.com/joshuajung0527/onul-clinic/actions/workflows/daily.yml" target="_blank" rel="noopener noreferrer">업데이트 기록</a>
+      <a href="https://github.com/joshuajung0527/onul-clinic" target="_blank" rel="noopener noreferrer">소스 코드</a>
+    </div>
+  </footer>
+  <dialog class="library-dialog" id="library" aria-labelledby="library-heading">
+    <div class="library-header"><h2 id="library-heading">보관함</h2><button id="close-library" class="icon-button" type="button" aria-label="보관함 닫기"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <p class="library-help">이 브라우저에 저장한 임상 문헌입니다.</p>
+    <div id="library-list"></div>
+  </dialog>
+  <p class="sr-only" id="announcement" role="status"></p>
+</body>
+</html>

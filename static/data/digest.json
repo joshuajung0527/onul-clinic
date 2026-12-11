@@ -1,0 +1,441 @@
+{
+  "checked_at": "2026-12-11T10:03:19+09:00",
+  "articles": [
+    {
+      "id": "43165021",
+      "title": "Comparison of Effectiveness and Safety of Two Hyaluronic Acid Fillers for Midface Augmentation With Secondary Improvements in Nasolabial Fold Appearance: Results of a Randomized, Subject- and Evaluator-Blinded, Controlled, Noninferiority Multicenter, Parallel Group Clinical Study.",
+      "title_ko": "중안면 볼륨 보충, 두 히알루론산 필러의 24주 성적",
+      "topic": "미용 시술",
+      "study_type": "무작위 연구",
+      "journal": "Aesthet Surg J",
+      "published": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165021/",
+      "reading_note": "중안면 볼륨이 중등도 이상 감소한 환자를 대상으로 한 다기관 연구입니다. 24주 반응률은 두 군에서 각각 87.9%, 83.9%였고, 시험 제품은 사전에 정한 비열등성 기준을 충족했습니다.",
+      "note_type": "초록 요약"
+    },
+    {
+      "id": "43158923",
+      "title": "Prospective evaluation of 6.78-MHz monopolar radiofrequency for enlarged facial pores and skin quality.",
+      "title_ko": "단극성 고주파 후 모공은 얼마나 달라졌을까?",
+      "topic": "미용 시술",
+      "study_type": "전향적 단일군 연구",
+      "journal": "Lasers Med Sci",
+      "published": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158923/",
+      "reading_note": "성인 25명을 6개월간 추적했을 때 영상에서 검출된 모공 수는 처음보다 8.8% 감소했습니다. 평균 모공 부피의 변화는 유의하지 않았고, 대조군이 없어 시술 효과를 단정하기 어렵습니다.",
+      "note_type": "초록 요약"
+    },
+    {
+      "id": "43152835",
+      "title": "When the Examination Asks What the History Did Not Volunteer: Suspected Latrogenic Botulism After Cosmetic Botulinum Toxin in an Older Adult With Subacute Dysphagia and Nonfocal Weakness.",
+      "title_ko": "연하곤란을 호소한 환자에게서 확인한 미용 시술력",
+      "topic": "미용 시술",
+      "study_type": "증례 보고",
+      "journal": "J Emerg Nurs",
+      "published": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152835/",
+      "reading_note": "연하곤란과 무력감이 진행된 고령 환자의 문진에서 보툴리눔 톡신 시술력이 뒤늦게 확인된 사례입니다. 확인 검사와 입원 후 경과 자료가 없어 저자들은 의인성 보툴리눔독소증을 추정 진단으로 남겼습니다.",
+      "note_type": "초록 요약"
+    },
+    {
+      "id": "43149814",
+      "title": "A pilot clinicopathological study of 1565-nm non-ablative fractional laser versus platelet-rich plasma in the treatment of striae alba.",
+      "title_ko": "백색 튼살, 프랙셔널 레이저와 자가 혈소판풍부혈장 비교",
+      "topic": "레이저 치료",
+      "study_type": "탐색적 비교 연구",
+      "journal": "Lasers Med Sci",
+      "published": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149814/",
+      "reading_note": "여성 15명의 복부 좌우를 비교해 의사의 개선 평가와 환자 만족도가 혈소판풍부혈장(PRP) 쪽에서 더 높게 나타났습니다. 소규모 미등록 연구이며 양측의 치료 전 조직검사도 없어 추가 검증이 필요합니다.",
+      "note_type": "초록 요약"
+    },
+    {
+      "id": "43144531",
+      "title": "Quality-switched neodymium-doped yttrium aluminum garnet 1064-nm laser vs topical brightening agents in skin hyperpigmentation after sclerotherapy with polidocanol: a prospective randomized controlled trial.",
+      "title_ko": "경화요법 뒤 색소침착, 레이저와 국소 치료의 동등성 평가",
+      "topic": "레이저 치료",
+      "study_type": "무작위 연구",
+      "journal": "Phlebology",
+      "published": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144531/",
+      "reading_note": "66명을 대상으로 레이저, 복합 크림, 무치료군을 비교했습니다. 16주 색소 지표는 두 치료 간 동등성 기준을 충족했지만, 저자들은 사전에 설정한 동등성 범위가 넓었다고 설명합니다.",
+      "note_type": "초록 요약"
+    },
+    {
+      "id": "43133100",
+      "title": "Combination of Recombinant Type III Humanized Collagen Solution for Injection and Radiofrequency Microneedling for Facial Skin Photoaging: An Exploratory Split-Face Case Series.",
+      "title_ko": "광노화 피부에서 고주파 마이크로니들링과 콜라겐 병용",
+      "topic": "미용 시술",
+      "study_type": "증례 보고",
+      "journal": "Dermatol Ther (Heidelb)",
+      "published": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133100/",
+      "reading_note": "중국 환자 11명의 양쪽 얼굴을 비교한 증례군입니다. 재조합 III형 콜라겐을 병용한 쪽에서 탄력과 수분 지표 등이 더 개선되는 경향을 보였습니다. 최대 추적 기간은 120일입니다.",
+      "note_type": "초록 요약"
+    },
+    {
+      "id": "43113903",
+      "title": "Topical lidocaine/prilocaine cream combined with radiofrequency for refractory rosacea: a prospective, single-center, evaluator-blinded, randomized, split-face controlled trial.",
+      "title_ko": "난치성 주사에서 고주파 병용 치료 후 홍반 변화",
+      "topic": "미용 시술",
+      "study_type": "무작위 연구",
+      "journal": "Lasers Med Sci",
+      "published": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113903/",
+      "reading_note": "환자 40명의 양쪽 얼굴을 비교했습니다. 8주째 홍반이 두 단계 이상 개선된 비율은 국소 마취 크림 병용 쪽에서 70%, 생리식염수 병용 쪽에서 27.5%였습니다. 장기 효과와 다른 환자군에서의 재현성은 후속 연구 과제입니다.",
+      "note_type": "초록 요약"
+    },
+    {
+      "id": "43108280",
+      "title": "Laser-assisted scar healing using a three-dimensional 1550-nm non-ablative fractional laser: a retrospective case series.",
+      "title_ko": "수술 흉터에 비박피성 프랙셔널 레이저를 적용한 10례",
+      "topic": "레이저 치료",
+      "study_type": "증례 보고",
+      "journal": "Lasers Med Sci",
+      "published": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108280/",
+      "reading_note": "수술 후 레이저 치료를 받은 성인 10명의 기록에서 3개월 뒤 흉터 평가 점수가 낮아졌습니다. 자연 치유와 치료의 영향을 구분할 대조군이 없는 후향적 증례군입니다.",
+      "note_type": "초록 요약"
+    },
+    {
+      "id": "43108254",
+      "title": "Long-term course of 202 mature burn scars managed with dual-step CO₂ laser therapy and adjuncts: a retrospective case series.",
+      "title_ko": "오래된 화상 흉터의 장기 관리 결과",
+      "topic": "레이저 치료",
+      "study_type": "증례 보고",
+      "journal": "Lasers Med Sci",
+      "published": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108254/",
+      "reading_note": "202명의 치료 전후 사진에서 흉터 점수가 낮아졌습니다. 대부분 스테로이드 치료를 병용했고 평가자가 치료 사실을 알고 있어, 변화에서 이산화탄소 레이저의 기여만 따로 판단하기 어렵습니다.",
+      "note_type": "초록 요약"
+    },
+    {
+      "id": "43099240",
+      "title": "Fractional CO₂ laser for eyelid and periorbital wrinkles and laxity: short- and long-term clinical results using a standardized protocol.",
+      "title_ko": "눈가 주름과 늘어짐, 프랙셔널 CO₂ 레이저 후 1년 추적",
+      "topic": "레이저 치료",
+      "study_type": "임상시험",
+      "journal": "Lasers Med Sci",
+      "published": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099240/",
+      "reading_note": "27명을 대상으로 한 단일군 임상시험에서 눈꺼풀과 눈 주위 주름·늘어짐의 평가 점수가 개선됐습니다. 12개월째 70%가 만족한다고 답했으며, 다른 시술과 직접 비교한 연구는 아닙니다.",
+      "note_type": "초록 요약"
+    },
+    {
+      "id": "43077443",
+      "title": "Botulinum toxin type A for prevention and treatment of hypertrophic and keloid scars from surgical and sharp traumatic wounds: Protocol for an umbrella review of systematic reviews and meta-analysis.",
+      "title_ko": "흉터 예방과 치료에서 보툴리눔 톡신 근거를 어떻게 검토할까?",
+      "topic": "미용 시술",
+      "study_type": "연구계획서",
+      "journal": "PLoS One",
+      "published": "2026-11-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43077443/",
+      "reading_note": "비후성 흉터와 켈로이드에 대한 기존 문헌고찰을 다시 종합하려는 연구계획서입니다. 저자들은 예방 목적과 이미 형성된 흉터 치료를 구분해 근거의 질과 연구 중복을 평가할 예정입니다.",
+      "note_type": "초록 요약"
+    },
+    {
+      "id": "43062003",
+      "title": "Fractional ablative carbon dioxide laser improves restricted joint mobility in hypertrophic burn scars: a retrospective cohort study.",
+      "title_ko": "관절을 침범한 화상 흉터에서 레이저와 운동범위의 관계",
+      "topic": "레이저 치료",
+      "study_type": "관찰연구",
+      "journal": "Med Gas Res",
+      "published": "2026-11-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43062003/",
+      "reading_note": "무릎이나 팔꿈치의 비후성 흉터 환자 72명을 후향적으로 비교했습니다. 레이저 치료군은 대조군보다 1개월과 6개월째 관절가동범위가 컸지만, 단일기관 비무작위 연구이므로 환자 선택의 영향을 고려해야 합니다.",
+      "note_type": "초록 요약"
+    }
+  ],
+  "tips": [
+    {
+      "id": "weekly-activity",
+      "topic": "신체활동",
+      "title": "한 주 동안 걸을 시간을 미리 나눠 두세요",
+      "body": "세계보건기구가 성인에게 권하는 중강도 유산소 활동량은 주당 150~300분입니다. 평소 활동량이 적었다면 가벼운 산책부터 시작해 시간과 강도를 서서히 늘려 보세요.",
+      "source": "세계보건기구 · WHO",
+      "url": "https://www.who.int/europe/publications/i/item/9789240014886"
+    },
+    {
+      "id": "sun-protective-clothing",
+      "topic": "피부 건강",
+      "title": "햇볕 아래 오래 걷는 날에는 모자도 챙기세요",
+      "body": "챙이 넓은 모자와 가벼운 긴소매 옷을 준비하고, 야외에서는 그늘을 이용해 보세요. 미국피부과학회는 옷으로 가려지지 않는 피부에 자외선차단제를 함께 바르도록 권합니다.",
+      "source": "미국피부과학회 · AAD",
+      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels"
+    },
+    {
+      "id": "walk-between-appointments",
+      "topic": "신체활동",
+      "title": "오래 앉았던 오전, 점심에는 한 바퀴 걸어요",
+      "body": "점심을 먹고 잠깐 산책하거나 가까운 곳에 걸어 다녀와 보세요. 질병관리청은 앉아서 보내는 시간을 줄이고 일상에서 움직이는 시간을 늘리도록 권합니다.",
+      "source": "질병관리청 국가건강정보포털",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6251"
+    },
+    {
+      "id": "sunscreen-label",
+      "topic": "피부 건강",
+      "title": "외출 전, 자외선차단제의 세 가지 표시를 확인하세요",
+      "body": "미국피부과학회는 UVA와 UVB를 모두 차단하는 광범위 차단, SPF 30 이상, 내수성을 선택 기준으로 제시합니다. 땀을 흘리거나 물에 들어갈 때는 제품에 표시된 내수 지속 시간도 확인하세요.",
+      "source": "미국피부과학회 · AAD",
+      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen"
+    },
+    {
+      "id": "consistent-sleep",
+      "topic": "수면",
+      "title": "내일 아침을 위해 잠드는 시간을 정해 보세요",
+      "body": "미국 질병통제예방센터는 매일 비슷한 시간에 잠들고 일어나는 습관을 권합니다. 취침 30분 전에는 휴대전화와 TV를 끄고, 침실을 조용하고 시원하게 정리해 보세요.",
+      "source": "미국 질병통제예방센터 · CDC",
+      "url": "https://www.cdc.gov/sleep/about/"
+    },
+    {
+      "id": "compare-sodium",
+      "topic": "식생활",
+      "title": "장을 볼 때 같은 식품의 나트륨을 비교해 보세요",
+      "body": "가공식품을 고를 때는 같은 양을 기준으로 나트륨 함량을 비교해 보세요. 국이나 찌개를 먹을 때 건더기 위주로 먹는 것도 평소 염분을 줄이는 방법입니다.",
+      "source": "질병관리청 국가건강정보포털",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6855"
+    },
+    {
+      "id": "fruit-and-vegetables",
+      "topic": "식생활",
+      "title": "오늘 식탁에 채소 한 접시를 더해 보세요",
+      "body": "세계보건기구는 성인에게 하루 과일과 채소를 합해 400g 이상 섭취하도록 권합니다. 평소 먹는 끼니에 채소 반찬을 더하거나 간식으로 과일을 골라 보세요.",
+      "source": "세계보건기구 · WHO",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+    }
+  ],
+  "health_readings": [
+    {
+      "title": "빙판길뿐 아니라 집 안에서도 조심! 겨울철 낙상 예방법",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=214",
+      "published": "2026-11",
+      "source": "질병관리청 국가건강정보포털"
+    },
+    {
+      "title": "눈이 뻑뻑하고 침침한가요? 안구건조증 관리법",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=212",
+      "published": "2026-10",
+      "source": "질병관리청 국가건강정보포털"
+    },
+    {
+      "title": "건강하게 나이 들기, 오늘부터 준비하세요!",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=179",
+      "published": "2026-09",
+      "source": "질병관리청 국가건강정보포털"
+    }
+  ],
+  "channels": [
+    {
+      "id": "dr-cho",
+      "name": "닥터조",
+      "description": "닥터조의 건강이야기",
+      "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
+      "status": "ok",
+      "verified_at": "2026-12-11T01:03:19+00:00",
+      "videos": [
+        {
+          "title": "스트레스 받으면 왜 장이 나빠질까?",
+          "url": "https://www.youtube.com/watch?v=-XavONfrgXs",
+          "published": "2026-12-10T02:30:28+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/-XavONfrgXs/hqdefault.jpg",
+          "id": "-XavONfrgXs"
+        },
+        {
+          "title": "콜레스테롤 높으면 혈관 막힐까? LDL 272 vs 123 비교",
+          "url": "https://www.youtube.com/watch?v=ISZwfigu5oY",
+          "published": "2026-12-09T10:00:17+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/ISZwfigu5oY/hqdefault.jpg",
+          "id": "ISZwfigu5oY"
+        },
+        {
+          "title": "나이 들수록 영양소가 더 필요할까?",
+          "url": "https://www.youtube.com/watch?v=IgNwpx2I25A",
+          "published": "2026-12-09T02:30:16+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/IgNwpx2I25A/hqdefault.jpg",
+          "id": "IgNwpx2I25A"
+        },
+        {
+          "title": "심장에도 마그네슘이 중요할까?",
+          "url": "https://www.youtube.com/watch?v=Ffd9kSKE0nE",
+          "published": "2026-12-08T02:30:30+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/Ffd9kSKE0nE/hqdefault.jpg",
+          "id": "Ffd9kSKE0nE"
+        },
+        {
+          "title": "보충제는 음식을 대신할 수 있을까?",
+          "url": "https://www.youtube.com/watch?v=bq_JRRVL3Ss",
+          "published": "2026-12-07T22:30:33+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/bq_JRRVL3Ss/hqdefault.jpg",
+          "id": "bq_JRRVL3Ss"
+        },
+        {
+          "title": "비타민 C 보충제로 혈관질환을 예방할 수 있을까?",
+          "url": "https://www.youtube.com/watch?v=rGFGaTZFrdk",
+          "published": "2026-12-07T11:00:11+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/rGFGaTZFrdk/hqdefault.jpg",
+          "id": "rGFGaTZFrdk"
+        },
+        {
+          "title": "비타민 C와 옥살산, 결석과 어떤 관계일까?",
+          "url": "https://www.youtube.com/watch?v=UiF3qdZM_MM",
+          "published": "2026-12-07T02:30:01+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/UiF3qdZM_MM/hqdefault.jpg",
+          "id": "UiF3qdZM_MM"
+        },
+        {
+          "title": "소변이 마려워도 어떻게 참을 수 있을까?",
+          "url": "https://www.youtube.com/watch?v=caz89Neuel8",
+          "published": "2026-12-06T11:00:16+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/caz89Neuel8/hqdefault.jpg",
+          "id": "caz89Neuel8"
+        }
+      ]
+    },
+    {
+      "id": "dr-three",
+      "name": "닥터쓰리",
+      "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
+      "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
+      "status": "ok",
+      "verified_at": "2026-12-11T01:03:19+00:00",
+      "videos": [
+        {
+          "title": "건강검진 1주일전 무조건 보세요!! 약 전혀 없이 콜레스테롤 팍 떨어집니다 (이영훈, 닥터조 2부) @SeasonBSeason",
+          "url": "https://www.youtube.com/watch?v=Rx6_JQGtZKo",
+          "published": "2026-12-03T05:00:15+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/Rx6_JQGtZKo/hqdefault.jpg",
+          "id": "Rx6_JQGtZKo"
+        },
+        {
+          "title": "[긴급 반박] 운동 중독 가수 \"비\"가 고지혈증 진단 받은 진짜 이유 (이영훈, 닥터조 1부) @SeasonBSeason",
+          "url": "https://www.youtube.com/watch?v=pXMhkutOy8I",
+          "published": "2026-11-25T05:00:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/pXMhkutOy8I/hqdefault.jpg",
+          "id": "pXMhkutOy8I"
+        },
+        {
+          "title": "세계적 요리사의 역대급 배신. 반세기 사기극의 공범이 되다",
+          "url": "https://www.youtube.com/watch?v=tP5ONilEWWc",
+          "published": "2026-11-13T05:00:39+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/tP5ONilEWWc/hqdefault.jpg",
+          "id": "tP5ONilEWWc"
+        },
+        {
+          "title": "\"이것\" 모르면 죽을 때까지 \"헛돈\" 쓰고 \"호구\" 잡혀서 삽니다 (이영훈 11부 최종회)",
+          "url": "https://www.youtube.com/watch?v=aKSPO0e4_LA",
+          "published": "2026-11-07T01:00:03+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/aKSPO0e4_LA/hqdefault.jpg",
+          "id": "aKSPO0e4_LA"
+        },
+        {
+          "title": "유튜브 하면서 역대급 현타가 왔습니다. 도대체 누구를 위한 의학인가요? (이영훈 10부)",
+          "url": "https://www.youtube.com/watch?v=MHmejK5SDrY",
+          "published": "2026-10-31T01:00:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/MHmejK5SDrY/hqdefault.jpg",
+          "id": "MHmejK5SDrY"
+        },
+        {
+          "title": "식품 카르텔의 추악한 세뇌 공작. 식용유 먹이는 세력이 대중을 개돼지로 보는 이유 (이영훈 9부)",
+          "url": "https://www.youtube.com/watch?v=hRP8cYNwW0s",
+          "published": "2026-10-24T05:00:29+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/hRP8cYNwW0s/hqdefault.jpg",
+          "id": "hRP8cYNwW0s"
+        },
+        {
+          "title": "버터 먹으면 빨리 죽는다? 이거 모르면 평생 호구 잡혀 돈 날립니다 (이영훈 8부)",
+          "url": "https://www.youtube.com/watch?v=46UGw2G7B6I",
+          "published": "2026-10-19T05:00:14+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/46UGw2G7B6I/hqdefault.jpg",
+          "id": "46UGw2G7B6I"
+        },
+        {
+          "title": "뼛속까지 충격받았습니다. 저탄고지 사망률 증가? 100% 개소리인 이유 (이영훈 7부)",
+          "url": "https://www.youtube.com/watch?v=nyj4cXOj0gY",
+          "published": "2026-10-12T05:00:23+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/nyj4cXOj0gY/hqdefault.jpg",
+          "id": "nyj4cXOj0gY"
+        }
+      ]
+    },
+    {
+      "id": "dr-duk",
+      "name": "닥터덕",
+      "description": "닥터덕 Dr Duk",
+      "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
+      "status": "ok",
+      "verified_at": "2026-12-11T01:03:19+00:00",
+      "videos": [
+        {
+          "title": "세상에 나쁜 콜레스테롤은 없다",
+          "url": "https://www.youtube.com/watch?v=65goOLQcTNY",
+          "published": "2026-12-07T15:00:34+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/65goOLQcTNY/hqdefault.jpg",
+          "id": "65goOLQcTNY"
+        },
+        {
+          "title": "대사 질환 #20: 고혈압을 바라보는 기능의학 관점",
+          "url": "https://www.youtube.com/watch?v=uyTX1-iC2Nk",
+          "published": "2026-12-04T23:00:29+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/uyTX1-iC2Nk/hqdefault.jpg",
+          "id": "uyTX1-iC2Nk"
+        },
+        {
+          "title": "병원에서 혈압이 높아지는 이유~~~^^!!",
+          "url": "https://www.youtube.com/watch?v=1mq5-uVQQG4",
+          "published": "2026-11-30T15:00:33+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/1mq5-uVQQG4/hqdefault.jpg",
+          "id": "1mq5-uVQQG4"
+        },
+        {
+          "title": "대사 질환 #19: 건강검진 결과의 바른 해석법 - 콜레스테롤 관련",
+          "url": "https://www.youtube.com/watch?v=v77mRinHsYc",
+          "published": "2026-11-27T23:00:11+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/v77mRinHsYc/hqdefault.jpg",
+          "id": "v77mRinHsYc"
+        },
+        {
+          "title": "구독자 라이브  이벤트",
+          "url": "https://www.youtube.com/watch?v=qHUX4UlXCY8",
+          "published": "2026-11-22T23:32:45+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/qHUX4UlXCY8/hqdefault.jpg",
+          "id": "qHUX4UlXCY8"
+        },
+        {
+          "title": "구독자 라이브  이벤트",
+          "url": "https://www.youtube.com/watch?v=zhy2hkrJaLQ",
+          "published": "2026-11-22T23:18:15+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/zhy2hkrJaLQ/hqdefault.jpg",
+          "id": "zhy2hkrJaLQ"
+        },
+        {
+          "title": "대사 질환 #18: 콜레스테롤 낮추는 영양제 3종",
+          "url": "https://www.youtube.com/watch?v=6z5QH-hT6xk",
+          "published": "2026-11-20T23:00:01+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/6z5QH-hT6xk/hqdefault.jpg",
+          "id": "6z5QH-hT6xk"
+        },
+        {
+          "title": "대사 질환 #17: 스타틴 약물의 부작용 해결법!!",
+          "url": "https://www.youtube.com/watch?v=u0xM3yFQGgU",
+          "published": "2026-11-13T23:00:11+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/u0xM3yFQGgU/hqdefault.jpg",
+          "id": "u0xM3yFQGgU"
+        }
+      ]
+    }
+  ],
+  "status": {
+    "clinical": {
+      "state": "ok",
+      "verified_at": "2026-12-11T10:03:19+09:00"
+    },
+    "videos": {
+      "state": "ok",
+      "verified_at": "2026-12-11T01:03:19+00:00"
+    },
+    "health_readings": {
+      "state": "ok",
+      "verified_at": "2026-12-11T10:03:19+09:00"
+    }
+  }
+}

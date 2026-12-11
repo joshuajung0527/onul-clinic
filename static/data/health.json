@@ -1,0 +1,58 @@
+[
+  {
+    "id": "walk-between-appointments",
+    "topic": "신체활동",
+    "title": "오래 앉았던 오전, 점심에는 한 바퀴 걸어요",
+    "body": "점심을 먹고 잠깐 산책하거나 가까운 곳에 걸어 다녀와 보세요. 질병관리청은 앉아서 보내는 시간을 줄이고 일상에서 움직이는 시간을 늘리도록 권합니다.",
+    "source": "질병관리청 국가건강정보포털",
+    "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6251"
+  },
+  {
+    "id": "sunscreen-label",
+    "topic": "피부 건강",
+    "title": "외출 전, 자외선차단제의 세 가지 표시를 확인하세요",
+    "body": "미국피부과학회는 UVA와 UVB를 모두 차단하는 광범위 차단, SPF 30 이상, 내수성을 선택 기준으로 제시합니다. 땀을 흘리거나 물에 들어갈 때는 제품에 표시된 내수 지속 시간도 확인하세요.",
+    "source": "미국피부과학회 · AAD",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen"
+  },
+  {
+    "id": "consistent-sleep",
+    "topic": "수면",
+    "title": "내일 아침을 위해 잠드는 시간을 정해 보세요",
+    "body": "미국 질병통제예방센터는 매일 비슷한 시간에 잠들고 일어나는 습관을 권합니다. 취침 30분 전에는 휴대전화와 TV를 끄고, 침실을 조용하고 시원하게 정리해 보세요.",
+    "source": "미국 질병통제예방센터 · CDC",
+    "url": "https://www.cdc.gov/sleep/about/"
+  },
+  {
+    "id": "compare-sodium",
+    "topic": "식생활",
+    "title": "장을 볼 때 같은 식품의 나트륨을 비교해 보세요",
+    "body": "가공식품을 고를 때는 같은 양을 기준으로 나트륨 함량을 비교해 보세요. 국이나 찌개를 먹을 때 건더기 위주로 먹는 것도 평소 염분을 줄이는 방법입니다.",
+    "source": "질병관리청 국가건강정보포털",
+    "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6855"
+  },
+  {
+    "id": "fruit-and-vegetables",
+    "topic": "식생활",
+    "title": "오늘 식탁에 채소 한 접시를 더해 보세요",
+    "body": "세계보건기구는 성인에게 하루 과일과 채소를 합해 400g 이상 섭취하도록 권합니다. 평소 먹는 끼니에 채소 반찬을 더하거나 간식으로 과일을 골라 보세요.",
+    "source": "세계보건기구 · WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+  },
+  {
+    "id": "weekly-activity",
+    "topic": "신체활동",
+    "title": "한 주 동안 걸을 시간을 미리 나눠 두세요",
+    "body": "세계보건기구가 성인에게 권하는 중강도 유산소 활동량은 주당 150~300분입니다. 평소 활동량이 적었다면 가벼운 산책부터 시작해 시간과 강도를 서서히 늘려 보세요.",
+    "source": "세계보건기구 · WHO",
+    "url": "https://www.who.int/europe/publications/i/item/9789240014886"
+  },
+  {
+    "id": "sun-protective-clothing",
+    "topic": "피부 건강",
+    "title": "햇볕 아래 오래 걷는 날에는 모자도 챙기세요",
+    "body": "챙이 넓은 모자와 가벼운 긴소매 옷을 준비하고, 야외에서는 그늘을 이용해 보세요. 미국피부과학회는 옷으로 가려지지 않는 피부에 자외선차단제를 함께 바르도록 권합니다.",
+    "source": "미국피부과학회 · AAD",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels"
+  }
+]
