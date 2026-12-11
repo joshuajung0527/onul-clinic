@@ -10,6 +10,7 @@ import time
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
+from functools import lru_cache
 from html.parser import HTMLParser
 from http.client import HTTPException
 from pathlib import Path
@@ -69,7 +70,8 @@ class Client:
             self.last = time.monotonic()
             try:
                 req = Request(url, headers={"User-Agent": "OnulClinic-LinkCheck/1.0 (+https://github.com/joshuajung0527/onul-clinic)"})
-                with self.opener.open(req, timeout=9) as res:
+                timeout = 20 if urlsplit(url).hostname == "health.kdca.go.kr" else 9
+                with self.opener.open(req, timeout=timeout) as res:
                     return Response(res.status, res.url, res.headers.get_content_type(), res.read(LIMIT + 1))
             except HTTPError as err:
                 with err:
@@ -82,7 +84,8 @@ class Client:
                 if err.code not in (500, 502, 503, 504):
                     return result
             except (OSError, HTTPException, ValueError) as err:
-                result = Response(0, url, error=type(err).__name__)
+                cause = getattr(err, "reason", err)
+                result = Response(0, url, error=f"{type(cause).__name__}: {str(cause)[:160]}")
         return result
 
 
@@ -205,6 +208,33 @@ def watch_target(url):
     return ids[0], int(offset[0]) if offset else None
 
 
+@lru_cache(maxsize=1)
+def reviewed_durations():
+    path = Path(__file__).with_name("reviewed_video_durations.json")
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def current_duration(body, video_id):
+    page = Page(body)
+    if page.meta.get("identifier") == video_id:
+        value = re.fullmatch(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", page.meta.get("duration", ""))
+        if value and any(value.groups()):
+            return sum(int(n or 0) * unit for n, unit in zip(value.groups(), (3600, 60, 1))) or None
+    # Some YouTube watch pages use the public player document instead of duration meta tags.
+    text = body.decode("utf-8", errors="replace")
+    marker = re.search(r"\bytInitialPlayerResponse\s*=\s*", text)
+    if marker:
+        try:
+            player, _ = json.JSONDecoder().raw_decode(text, marker.end())
+            details = player["videoDetails"]
+            seconds = int(details["lengthSeconds"])
+            if details["videoId"] == video_id and seconds > 0:
+                return seconds
+        except (KeyError, TypeError, ValueError):
+            pass  # A restriction page or partial response can omit the public player data.
+    return None
+
+
 def check_video(client, video_id, entries):
     watch = f"https://{YT}/watch?v={video_id}"
     res = client.get(f"https://{YT}/oembed?" + urlencode({"url": watch, "format": "json"}))
@@ -217,19 +247,24 @@ def check_video(client, video_id, entries):
     if not confirmed:
         reason = res.error or f"oEmbed HTTP {res.status}; availability and embed permissions can differ"
         return [(url, "unverified", reason) for url, _ in entries]
-    duration = None
+    duration, recorded = None, {}
     if any(sec is not None for _, sec in entries):
         res = client.get(watch)
         if res.status == 200:
-            page = Page(res.body)
-            if page.meta.get("identifier") == video_id:
-                value = re.fullmatch(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", page.meta.get("duration", ""))
-                if value and any(value.groups()):
-                    duration = sum(int(n or 0) * unit for n, unit in zip(value.groups(), (3600, 60, 1))) or None
+            duration = current_duration(res.body, video_id)
+        if duration is None:
+            observed = reviewed_durations()
+            candidate = observed["videos"].get(video_id, {})
+            if candidate.get("title") == data["title"]:
+                recorded = candidate
     results = []
     for url, sec in entries:
         if sec is None:
             results.append((url, "verified", "YouTube oEmbed confirmed the video"))
+        elif duration is None and recorded and sec < recorded["seconds"]:
+            reason = (f"Video identity confirmed via oEmbed; offset {sec}s was within the {recorded['seconds']}s "
+                      f"duration observed {observed['observed_on']}. Current duration unverified; videos can be trimmed.")
+            results.append((url, "recorded", reason))
         elif duration is None:
             results.append((url, "unverified", "Video and offset format confirmed; public duration unavailable"))
         elif sec >= duration:
@@ -273,7 +308,10 @@ def main(path):
     counts = Counter(status for _, status, _ in results)
     timestamp_count = sum(reason == "Video and timestamp range confirmed against public duration" for _, _, reason in results)
     summary = (f"{len(results)} distinct external links: {counts['verified']} verified, {counts['broken']} broken, "
-               f"{counts['unverified']} unverified. {timestamp_count} YouTube timestamps confirmed against video duration.")
+               f"{counts['unverified']} unverified, {counts['recorded']} checked against a prior duration only. "
+               f"{timestamp_count} YouTube timestamps confirmed against currently available video duration.")
+    if counts['recorded']:
+        summary += f" Prior durations were observed on {reviewed_durations()['observed_on']}; those ranges have no live duration confirmation."
     print(summary)
     notes = []
     for url, status, reason in sorted(results):

@@ -1,8 +1,8 @@
 import json
 import unittest
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
-from scripts.check_links import Response, check_video, https_url, inspect_page, watch_target
+from scripts.check_links import Response, check_video, current_duration, https_url, inspect_page, watch_target
 
 
 class LinkChecks(unittest.TestCase):
@@ -60,3 +60,23 @@ class LinkChecks(unittest.TestCase):
         for suffix in ("&t=-1", "&t=1.1", "&t=0&t=4", "&t="):
             with self.assertRaises(ValueError):
                 watch_target(url + suffix)
+
+    def test_reviewed_duration_is_labelled_separately_and_bound_to_title_and_id(self):
+        vid = "1234567890a"
+        url = "https://www.youtube.com/watch?v=" + vid
+        snapshot = {"observed_on": "2026-12-11", "videos": {vid: {"title": "Video", "seconds": 55}}}
+        data = {"title": "Video", "provider_name": "YouTube", "html": f'<iframe src="/embed/{vid}"></iframe>'}
+        client = Mock()
+        entries = [(url, None), (url + "&t=30", 30), (url + "&t=55", 55)]
+        with patch("scripts.check_links.reviewed_durations", return_value=snapshot):
+            for title, expected in [("Video", "recorded"), ("Renamed", "unverified")]:
+                data["title"] = title
+                client.get.side_effect = [Response(200, url, body=json.dumps(data).encode()), Response(403, url)]
+                result = check_video(client, vid, entries)
+                self.assertEqual([r[1] for r in result], ["verified", expected, "unverified"])
+                if expected == "recorded":
+                    self.assertIn("2026-12-11", result[1][2])
+                    self.assertIn("Current duration unverified", result[1][2])
+        player = b'var ytInitialPlayerResponse = {"videoDetails":{"videoId":"1234567890a","lengthSeconds":"30"}};'
+        self.assertEqual(current_duration(player, vid), 30)
+        self.assertIsNone(current_duration(player, "other000000"))
