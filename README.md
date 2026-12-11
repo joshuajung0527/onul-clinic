@@ -28,6 +28,7 @@ Python 3.13과 Chrome을 사용합니다. 저장소 루트에서 실행합니다
 python -m pip install -r requirements-translation.txt playwright==1.55.0
 python -m unittest discover -s tests
 python -m scripts.clinical_translation --smoke-test
+python -m scripts.video_summary_model --prepare
 python -m scripts.refresh
 python -m http.server 8000 --directory static
 ```

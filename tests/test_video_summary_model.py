@@ -46,6 +46,11 @@ class VideoSummaryModelTests(unittest.TestCase):
         self.assertEqual(len(selected), model.MAX_WINDOWS)
         self.assertEqual((selected[0][0][0], selected[-1][-1][0]), (0, 2970))
 
+    def test_units_and_ranges_stay_attached_to_values(self):
+        self.assertNotEqual(model._nums("5~7일"), model._nums("7~5일"))
+        self.assertNotEqual(model._nums("5주 7명"), model._nums("5명 7주"))
+        self.assertEqual(model._nums("5 ~ 7 퍼센트"), model._nums("5–7%"))
+
     def test_opt_in_and_model_outage_fall_back(self):
         with patch.dict(os.environ, {"ONUL_VIDEO_MODEL": "0"}), patch.object(model, "_generate") as fn:
             self.assertIsNone(model.summarize(self.cues, "제목", "url"))

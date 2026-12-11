@@ -12,7 +12,6 @@ import re
 import tempfile
 import time
 import unicodedata
-from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 from pathlib import Path
 from threading import Lock
@@ -26,13 +25,13 @@ WEIGHT_SIZE = 2497281120
 MODEL_DIR = Path.home() / ".cache" / "onul-clinic" / REVISION
 MODEL_URL = f"https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/{REVISION}/{WEIGHT}"
 MODEL_LOCK = Lock()
-MAX_WINDOWS = 7
+MAX_WINDOWS = 6
 MAX_WINDOW_CHARS = 300
 MAX_SECONDS = 125
 SKIP = re.compile(r"https?://|구독.{0,5}좋아요|알림\s*설정|협찬|광고|할인|공동\s*구매|제품\s*구매|"
                   r"카카오톡|방송\s*시작|마이크\s*테스트|자막\s*제작|\[(?:음악|박수|웃음)\]")
-RISKY = re.compile(r"(?:\d+[.,]?\d*\s*(?:이상|이하|초과|미만|넘|mg|mcg|ml|IU|㎎|밀리그램|정씩|알씩))|"
-                   r"(?:약|스타틴|보충제|영양제|비타민|처방|투약|복용|주사).{0,34}(?:중단|감량|증량|늘려|줄여|끊|먹어|먹지|처방하|필요\s*없|대체)|"
+RISKY = re.compile(r"(?:\d+[.,]?\d*\s*(?:이|가|을|를)?\s*(?:이상|이하|초과|미만|넘|mg|mcg|ml|IU|㎎|밀리그램|정씩|알씩))|"
+                   r"(?:약|스타틴|보충제|영양제|비타민|처방|투약|복용|주사).{0,34}(?:중지|중단|감량|증량|늘려|줄여|끊|먹어|먹지|처방하|필요\s*없|대체)|"
                    r"먹어야|드세요|드셔야|치료할 수 있|완치|무조건|절대적|만병|복용하세요|고용량", re.I)
 VAGUE = re.compile(r"^(?:(?:그래서|그러니까|또한|따라서|그리고|결국)\s*)?(?:이것|그것|이게|그게|"
                    r"이\s*(?:수치|비율|성분|약물|기전)|그\s*(?:수치|약물|연구))")
@@ -51,11 +50,19 @@ def windows(cues):
         if not isinstance(second, (int, float)) or not 0 <= second <= 100_000 or not isinstance(value, str):
             continue
         txt = " ".join(value.split())
-        if not txt or len(txt) > MAX_WINDOW_CHARS or not re.search(r"[가-힣]{2}", txt) or SKIP.search(txt):
+        if not txt or len(txt) > MAX_WINDOW_CHARS or not re.search(r"[가-힣]{2}", txt) or SKIP.search(txt) or RISKY.search(txt):
+            if current:
+                blocks.append(current)
+            current, size = [], 0
             continue
-        if current and (size + len(txt) > MAX_WINDOW_CHARS or second - current[-1][0] > 15 or second < current[-1][0]):
+        if current and (not 0 <= second - current[-1][0] <= 15 or size + len(txt) > MAX_WINDOW_CHARS):
+            # Keep one caption of context on a length boundary. ASR frequently
+            # splits the subject and its predicate across successive cues.
+            previous = current[-1]
             blocks.append(current)
             current, size = [], 0
+            if 0 <= second - previous[0] <= 15 and len(previous[1]) + len(txt) + 1 <= MAX_WINDOW_CHARS:
+                current, size = [previous], len(previous[1]) + 1
         current.append((int(second), txt))
         size += len(txt) + 1
     if current:
@@ -71,7 +78,12 @@ def _lexical(text):
 
 
 def _nums(text):
-    return set(re.findall(r"(?<![A-Za-z])\d+(?:[.,]\d+)?%?", unicodedata.normalize("NFKC", text)))
+    # Compare whole ranges and units. A matching pair of digits alone cannot
+    # support changing a duration to a dose or swapping the ends of a range.
+    quantity = (r"(?<![A-Za-z0-9])\d+(?:[.,]\d+)?(?:\s*[-~–]\s*\d+(?:[.,]\d+)?)?"
+                r"\s*(?:%|퍼센트|mg/dL|mmHg|kg|개월|시간|분간|주간|명|회|배|년|주|일|분)?")
+    text = unicodedata.normalize("NFKC", text).replace("퍼센트", "%")
+    return {re.sub(r"\s+", "", s).replace("–", "-").replace("~", "-") for s in re.findall(quantity, text)}
 
 
 def _direction(text):
@@ -121,37 +133,16 @@ def prepare_model():
     with tempfile.NamedTemporaryFile(dir=MODEL_DIR, delete=False) as temporary:
         staged = Path(temporary.name)
     try:
-        block_size = 32 * 1024 * 1024
         deadline = time.monotonic() + 420
-
-        def fetch_block(start):
-            end = min(WEIGHT_SIZE, start + block_size) - 1
-            request = Request(MODEL_URL + f"?range_start={start}", headers={
-                "Range": f"bytes={start}-{end}", "User-Agent": "OnulClinicReading/1.0"})
-            for attempt in range(2):
-                if time.monotonic() > deadline:
-                    raise TimeoutError("Video model download exceeded its time budget")
-                try:
-                    with urlopen(request, timeout=25) as response, staged.open("r+b") as output:
-                        if response.headers.get("Content-Range") != f"bytes {start}-{end}/{WEIGHT_SIZE}":
-                            raise ValueError("Unexpected model byte range")
-                        output.seek(start)
-                        remain = end - start + 1
-                        while remain:
-                            chunk = response.read(min(remain, 1024 * 1024))
-                            if not chunk or time.monotonic() > deadline:
-                                raise TimeoutError("Incomplete model range")
-                            output.write(chunk)
-                            remain -= len(chunk)
-                        return
-                except OSError:
-                    if attempt:
-                        raise
-
-        with ThreadPoolExecutor(max_workers=4) as workers:
-            list(workers.map(fetch_block, range(0, WEIGHT_SIZE, block_size)))
-        with staged.open("rb") as contents:
-            if staged.stat().st_size != WEIGHT_SIZE or hashlib.file_digest(contents, "sha256").hexdigest() != SHA256:
+        digest = hashlib.sha256()
+        request = Request(MODEL_URL, headers={"User-Agent": "OnulClinicReading/1.0"})
+        with urlopen(request, timeout=45) as response, staged.open("wb") as contents:
+            while chunk := response.read(2 * 1024 * 1024):
+                if contents.tell() + len(chunk) > WEIGHT_SIZE or time.monotonic() > deadline:
+                    raise ValueError("Video model download exceeded its size or time budget")
+                contents.write(chunk)
+                digest.update(chunk)
+            if contents.tell() != WEIGHT_SIZE or digest.hexdigest() != SHA256:
                 raise ValueError("Incorrect Qwen3 video model checksum")
         staged.replace(path)
     finally:
@@ -160,7 +151,7 @@ def prepare_model():
 
 
 ITEM_SCHEMA = {
-    "type": "object", "properties": {"items": {"type": "array", "items": {
+    "type": "object", "properties": {"items": {"type": "array", "maxItems": 2, "items": {
         "type": "object", "properties": {"window": {"type": "integer"}, "quote": {"type": "string"},
         "point": {"type": "string"}}, "required": ["window", "quote", "point"]}}},
     "required": ["items"],
@@ -203,6 +194,7 @@ def _model():
 
 def _infer(system, data, schema, max_tokens, deadline):
     from llama_cpp import LlamaGrammar, StoppingCriteriaList
+    from llama_cpp.llama_cpp import ggml_abort_callback, llama_set_abort_callback
     model = _model()
     if time.monotonic() >= deadline:
         return {}
@@ -215,8 +207,16 @@ def _infer(system, data, schema, max_tokens, deadline):
     if len(tokens) + max_tokens > model.n_ctx():
         return {}
     grammar = LlamaGrammar.from_json_schema(json.dumps(schema), verbose=False)
-    result = model(tokens, grammar=grammar, max_tokens=max_tokens, temperature=0, seed=31,
-                   stopping_criteria=StoppingCriteriaList([lambda *_: time.monotonic() >= deadline]))
+    # Stop native CPU prompt evaluation as well as the token generation loop.
+    abort = ggml_abort_callback(lambda _: time.monotonic() >= deadline)
+    llama_set_abort_callback(model.ctx, abort, None)
+    try:
+        result = model(tokens, grammar=grammar, max_tokens=max_tokens, temperature=0, seed=31,
+                       stopping_criteria=StoppingCriteriaList([lambda *_: time.monotonic() >= deadline]))
+    finally:
+        llama_set_abort_callback(model.ctx, ggml_abort_callback(), None)
+        if time.monotonic() >= deadline:
+            model.reset()
     if time.monotonic() >= deadline:
         return {}
     return json.loads(result["choices"][0]["text"])
