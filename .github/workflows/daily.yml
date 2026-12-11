@@ -37,19 +37,27 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: ~/.cache/onul-clinic
-          key: korean-reading-${{ runner.os }}-${{ hashFiles('scripts/clinical_translation.py', 'requirements-translation.txt') }}
+          key: korean-reading-${{ runner.os }}-hymt2-6c541cd9-qwen3-a06e946b
+          restore-keys: |
+            korean-reading-${{ runner.os }}-
       - name: Check the feed readers
         run: python -m unittest discover -s tests
       - name: Verify the free Korean translation model
         continue-on-error: true
         run: python -m scripts.clinical_translation --smoke-test
+      - name: Prepare the free Korean video summary model
+        continue-on-error: true
+        run: python -m scripts.video_summary_model --prepare
       - name: Check public captions on code updates
         if: github.event_name != 'schedule'
         continue-on-error: true
+        env:
+          ONUL_VIDEO_MODEL: '1'
         run: python -m scripts.video_notes 65goOLQcTNY '세상에 나쁜 콜레스테롤은 없다'
       - name: Refresh the reading list
         env:
           ONUL_TRANSLATE: '1'
+          ONUL_VIDEO_MODEL: '1'
         run: python -m scripts.refresh
       - name: Save the edition to GitHub
         run: |

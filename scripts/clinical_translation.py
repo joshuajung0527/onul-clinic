@@ -120,8 +120,11 @@ def acceptable(source, translated):
             return False
     # Preserve inequalities on measured values, such as P < .05 or a score ≥ 2.
     comparisons = r"(?:[<>]=?|[≤≥])\s*\.?\d+(?:\.\d+)?"
-    canonical = lambda text: re.sub(r"\s", "", text).replace("≤", "<=").replace("≥", ">=")
-    if [canonical(v) for v in re.findall(comparisons, source)] != [canonical(v) for v in re.findall(comparisons, translated)]:
+    def comparison_values(text):
+        return [v.replace(" ", "").replace("≤", "<=").replace("≥", ">=")
+                for v in re.findall(comparisons, " ".join(text.split()))]
+
+    if comparison_values(source) != comparison_values(translated):
         return False
     if re.search(r"\b(?:no|not|without|neither|failed to|lack(?:ed|ing)?)\b", source, re.I):
         if not re.search(r"없|않|못|아닌|아니|실패|부재|없이", translated):
@@ -140,7 +143,7 @@ def acceptable(source, translated):
 
 STUDY = re.compile(r"\b(?:patients?|participants?|adults?|women|men|subjects?)\b", re.I)
 RESULT = re.compile(r"\b(?:improved|decreased|reduced|increased|greater|lower|higher|difference|"
-                    r"reduction|adverse events?|significant|similar|no serious|associated)\b", re.I)
+                    r"reduction|adverse events?|significant|similar|favou?red|response rate|associated)\b", re.I)
 LIMIT = re.compile(r"\b(?:limitations?|larger|further|small sample|single.center|control group|"
                    r"limited by|short follow.up|uncontrolled|underpowered)\b", re.I)
 PROCEDURAL = re.compile(r"\b(?:inject(?:ed|ion)|dose|dosage|administered|protocol involves|fluence|"
@@ -179,8 +182,10 @@ def excerpts(xml):
     for desired in ["연구 결과", "한계", "연구 대상"]:
         options = [s for k, s in sections if k == desired and len(s.split()) <= remaining]
         if options:
-            # A numerical outcome conveys more than a generic significance statement.
-            pick = next((s for s in options if re.search(r"\d", s)), options[0])
+            # Prefer a measured finding to a demographic sentence in Results.
+            # Concise statements also leave room for limitations or participation.
+            pick = max(options, key=lambda s: (bool(RESULT.search(s)) if desired == "연구 결과" else True,
+                                               bool(re.search(r"\d", s)), -len(s.split())))
             result.append((desired, pick))
             remaining -= len(pick.split())
     return result
@@ -188,7 +193,7 @@ def excerpts(xml):
 
 def translate_item(item, xml, previous=None, *, enabled=False, translator=None):
     selected = excerpts(xml)
-    source = json.dumps([REVISION, 2, item["title"], selected], ensure_ascii=False)
+    source = json.dumps([REVISION, 3, item["title"], selected], ensure_ascii=False)
     key = hashlib.sha256(source.encode("utf-8")).hexdigest()
     if previous and previous.get("translation_key") == key:
         item.update({f: previous[f] for f in FIELDS if f in previous})

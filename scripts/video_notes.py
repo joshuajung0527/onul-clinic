@@ -3,15 +3,18 @@
 import json
 import logging
 import math
+import os
 import re
+import time
 import unicodedata
 from collections import Counter
 from contextlib import ExitStack
+from datetime import date, datetime, timedelta, timezone
 from http.client import HTTPException
 from pathlib import Path
 from threading import Lock
 from urllib.error import HTTPError
-from urllib.parse import urlencode
+from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 
@@ -24,11 +27,12 @@ FILLER = re.compile(
     r"추천\s*영양제|쇼핑|구매|구입|판매|할인|상담문의|광고|오프닝|클로징|인사말|^인트로$"
 )
 DECISION = re.compile(r"관찰|분비|작용|측정|비교|감소|증가|영향|연구|근거|정리|흡수|"
-                      r"때문|차이|원인|결과|대사|증상|관련|위험|경우|살펴|함께|차지|신호")
+                      r"때문|차이|원인|결과|대사|증상|관련|위험|경우|살펴|함께|차지|신호|"
+                      r"가정|절대치|역할|운반|요구량|저장|거르|다르|높아|낮아|연결")
 ENDING = re.compile(r"(?:다|요|죠|니다)[.!…]?$")
-VAGUE_SPEECH = re.compile(r"뭐만|뭐냐|뭐가|우리 병원|저희 병원|여기 보면|보시다시피|그림을|"
+VAGUE_SPEECH = re.compile(r"^어[, ]|뭐만|뭐냐|뭐가|우리 병원|저희 병원|여기 보면|보시다시피|그림을|"
                           r"^(?:(?:그래서|근데|자|실제로)\s*)?(?:이렇게|여기|그게|그거|그 연구|이 비율|"
-                          r"이런 분|이러면서|이것도|그다음에 그|그러면서|그 상황)|"
+                          r"이런 분|이러면서|이것도|그다음에 그|그러면서|그 상황|그니까|그냥)|"
                           r"말씀드릴 (?:겁니다|거예요)|말씀드릴까|이야기를 해\s*볼|뭐 여러 가지|"
                           r"앞포 B비|콜레스테스트롤|[?？]")
 # An isolated instruction about medication or dosing needs review in its full clinical context.
@@ -36,11 +40,14 @@ DIRECT_ADVICE = re.compile(r"(?:약|복용|투약|처방).{0,22}(?:끊|중단|�
                            r"(?:\d+\s*(?:mg|mcg|IU|정|알|그램)|고용량).{0,25}(?:드세|드셔|먹어|복용해|복용하)|"
                            r"(?:드세요|드셔야|끊으세요|중단하세요|복용하세요|복용해야)|"
                            r"(?:전혀|절대).{0,5}(?:문제|위험|걱정).{0,10}없|걱정할 필요가 (?:전혀 )?없|"
-                           r"부작용의 위험만|약.{0,4}필요가 없")
+                           r"부작용의 위험만|약.{0,4}필요가 없|(?:하|먹어|드셔|줄여)야(?:죠|지|\s*합니다|\s*돼요)")
 TERM = re.compile(r"스트레스|아미노산|글루타민|영양소|콜레스테롤|혈압|혈당|혈관|위험|검사|단백질|"
                   r"식사|수면|운동|약물|환자|식단|비타민|대사|흡수|결석|장내|에너지|혈액|염증|면역|"
-                  r"연구|기능|수치|용량|질환|방광|요도|신호|괄약근|배뇨|결핍|콩팥|간장|신장|LDL|HDL")
+                  r"연구|기능|수치|용량|질환|방광|요도|신호|괄약근|배뇨|결핍|콩팥|간장|신장|"
+                  r"근감소|근력|근육|골밀도|인슐린|식이섬유|호르몬|LDL|HDL")
+GENERIC = {"위험", "기능", "검사", "수치", "환자", "연구", "질환", "용량"}
 PROVIDER_LIMIT = 20
+CHANNEL_ONLINE_SECONDS = 240
 _provider_remaining = PROVIDER_LIMIT
 _provider_lock = Lock()
 
@@ -134,7 +141,11 @@ def public_panel_note(page, url, title):
     button.click(timeout=3500)
     rows = page.locator("transcript-segment-view-model,ytd-transcript-segment-renderer")
     rows.first.wait_for(state="visible", timeout=6500)
-    return _caption_excerpts(visible_cues(rows.all_inner_texts()), url, title)
+    current = urlsplit(page.url)
+    if (current.hostname != "www.youtube.com" or current.path != "/watch"
+            or parse_qs(current.query).get("v") != parse_qs(urlsplit(url).query).get("v")):
+        return None
+    return note_from_cues(visible_cues(rows.all_inner_texts()), url, title)
 
 
 def _caption_excerpts(cues, url, title=""):
@@ -158,13 +169,19 @@ def _caption_excerpts(cues, url, title=""):
             elif len(" ".join(parts)) > 180:
                 parts.clear()
                 oversize = True
-    terms = [set(TERM.findall(text)) for _, text in sentences]
+    # Use distinctive words shared with the published title as an additional relevance signal.
+    # The points themselves always come from the transcript.
     focus = set(TERM.findall(title))
+    for word in re.findall(r"[가-힣]{3,}|[A-Z]{2,}", title):
+        stem = re.sub(r"(?:에서|으로|이란|하면|에는|은|는|이|가|을|를|과|와|의)$", "", word)
+        if len(stem) >= 3 and stem not in {"이렇게", "무엇인지", "말씀드릴", "있습니다", "될까요", "다를까"}:
+            focus.add(stem)
+    terms = [set(TERM.findall(text)) | {t for t in focus if t in text} for _, text in sentences]
     frequency = Counter(term for group in terms for term in group)
     candidates = []
     for index, (second, text) in enumerate(sentences):
         detail = len(DECISION.findall(text))
-        if detail and terms[index] and len(text.split()) >= 5:
+        if detail and terms[index] - GENERIC and len(text.split()) >= 5:
             repeated = sum(min(2, frequency[t] - 1) for t in terms[index])
             # Prefer concise explanations to long spoken digressions rich in repeated terms.
             words = len(text.split())
@@ -176,6 +193,26 @@ def _caption_excerpts(cues, url, title=""):
 
 def _normalized_title(title):
     return " ".join(unicodedata.normalize("NFKC", title).split()).casefold()
+
+
+def note_from_cues(cues, url, title, source="공개 자막"):
+    if not cues:
+        return None
+    if os.getenv("ONUL_VIDEO_MODEL") == "1":
+        try:
+            if __package__:
+                from .video_summary_model import summarize
+            else:
+                from video_summary_model import summarize
+            note = summarize(cues, title, url, source_label=source)
+            if note and note.get("points") and note.get("source_url") == url:
+                return note
+        except Exception as exc:
+            logging.warning("Video summary model unavailable (%s); using source excerpts", type(exc).__name__)
+    note = _caption_excerpts(cues, url, title)
+    if note and "FreeTranscriptAPI" in source:
+        note["basis"] += " · FreeTranscriptAPI"
+    return note
 
 
 def provider_note(video_id, url, title):
@@ -218,14 +255,14 @@ def provider_note(video_id, url, title):
         start = line.get("start")
         if isinstance(start, (float, int)) and math.isfinite(start) and start >= 0:
             cues.append((int(start), " ".join(line["text"].split())))
-    note = _caption_excerpts(cues, url, title)
-    if note:
-        note["basis"] += " · FreeTranscriptAPI"
-    return note
+    return note_from_cues(cues, url, title, "공개 자막 · FreeTranscriptAPI")
 
 
 def add_notes(rows, reviewed, previous=(), *, fresh=True):
-    previous_by_id = {r["id"]: r.get("summary") for r in previous}
+    previous_by_id = {r["id"]: r for r in previous}
+    deadline = time.monotonic() + CHANNEL_ONLINE_SECONDS
+    today = datetime.now(timezone.utc).date()
+    model_enabled = os.getenv("ONUL_VIDEO_MODEL") == "1"
     try:
         from playwright.sync_api import Error as BrowserError, sync_playwright
     except ImportError:
@@ -237,10 +274,24 @@ def add_notes(rows, reviewed, previous=(), *, fresh=True):
             video_id, url = row["id"], row["url"]
             desc = row.pop("_description", "")
             note = reviewed.get(video_id)
-            old = previous_by_id.get(video_id)
-            if not note and old and old.get("points") and (not fresh or old.get("basis", "").startswith("공개 자막 발췌")):
+            old_row = previous_by_id.get(video_id, {})
+            old = old_row.get("summary") or {}
+            last_attempt = old_row.get("model_checked_on")
+            if last_attempt:
+                row["model_checked_on"] = last_attempt
+            try:
+                retry_due = today >= date.fromisoformat(last_attempt) + timedelta(days=7)
+            except (ValueError, TypeError):
+                retry_due = True
+            cached_excerpt = old.get("basis", "").startswith("공개 자막 발췌")
+            cached_semantic = "자동 요약" in old.get("basis", "")
+            if (not note and old.get("points") and (not fresh or cached_semantic
+                    or (cached_excerpt and (not model_enabled or not retry_due)))):
                 note = old
-            if not note and read_captions:
+            online = fresh and time.monotonic() < deadline
+            if not note and online and model_enabled:
+                row["model_checked_on"] = today.isoformat()
+            if not note and read_captions and online:
                 try:
                     if page is None:
                         runtime = stack.enter_context(sync_playwright())
@@ -253,8 +304,10 @@ def add_notes(rows, reviewed, previous=(), *, fresh=True):
                     if page is None:
                         logging.warning("Chrome transcript reader is unavailable")
                         read_captions = False
-            if not note and fresh:
+            if not note and online and time.monotonic() < deadline:
                 note = provider_note(video_id, url, row["title"])
+            if not note and cached_excerpt and old.get("points"):
+                note = old
             if not note:
                 note = description_note(desc, row["title"], url)
             row["summary"] = note or {"basis": "요약 자료 미확보", "points": [], "source_url": url}

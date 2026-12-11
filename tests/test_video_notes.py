@@ -1,8 +1,10 @@
 import io
 import json
+import os
 import unittest
+from types import SimpleNamespace
 from urllib.error import HTTPError
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from scripts import video_notes
 
@@ -10,9 +12,14 @@ from scripts import video_notes
 class VideoNoteTests(unittest.TestCase):
     url = "https://www.youtube.com/watch?v=testvideo12"
 
+    def setUp(self):
+        self.env = patch.dict(os.environ, {"ONUL_VIDEO_MODEL": "0"})
+        self.env.start()
+        self.addCleanup(self.env.stop)
+
     def test_caption_times_and_language(self):
         rows = ["0:00\n0초\n[음악]", "0:08\n8초\n이 연구에서는 일주일간 아침과 저녁 혈압을 비교했습니다.",
-                "1:02\n1분 2초\n연구 결과 시간대별 측정값에 차이가 있었습니다."]
+                "1:02\n1분 2초\n연구 결과 시간대별 혈압 측정값에 차이가 있었습니다."]
         cues = video_notes.visible_cues(rows[1:])
         note = video_notes._caption_excerpts(cues, self.url)
         self.assertEqual(note["basis"], "공개 자막 발췌")
@@ -42,6 +49,7 @@ class VideoNoteTests(unittest.TestCase):
                 (4, "이런 분들은 검사하면 여러 가지 방법이 있겠죠.")]
         self.assertIsNone(video_notes._caption_excerpts(cues[:1], self.url))
         self.assertIsNone(video_notes._caption_excerpts(cues[1:], self.url))
+        self.assertIsNone(video_notes._caption_excerpts([(59, "그래서 1.0이 넘어가기 시작하면 위험합니다.")], self.url))
 
     def test_fresh_description_and_reviewed_note_take_effect(self):
         row = {"id": "testvideo12", "url": self.url, "title": "연구 소개",
@@ -88,3 +96,28 @@ class VideoNoteTests(unittest.TestCase):
             for _ in range(2):
                 self.assertIsNone(video_notes.provider_note("testvideo12", self.url, "혈압 연구"))
             self.assertEqual(fetch.call_count, 1)
+
+    def test_model_uses_real_source_and_preserves_fallback(self):
+        cues = [(8, "연구에서 아침과 저녁의 혈압 측정값 차이를 비교했습니다.")]
+        summary = {"points": ["연구에서는 아침·저녁 혈압을 비교했다."], "source_url": self.url,
+                   "start_seconds": [8], "basis": "공개 자막 자동 요약 · FreeTranscriptAPI"}
+        summarize = Mock(return_value=summary)
+        with (patch.dict(os.environ, {"ONUL_VIDEO_MODEL": "1"}),
+              patch.dict("sys.modules", {"scripts.video_summary_model": SimpleNamespace(summarize=summarize)})):
+            self.assertEqual(video_notes.note_from_cues(cues, self.url, "혈압", "공개 자막 · FreeTranscriptAPI"), summary)
+            summarize.assert_called_once_with(cues, "혈압", self.url, source_label="공개 자막 · FreeTranscriptAPI")
+            summarize.return_value = None
+            self.assertEqual(video_notes.note_from_cues(cues, self.url, "혈압")["basis"], "공개 자막 발췌")
+
+    def test_model_upgrade_keeps_cached_excerpt_and_does_not_retry_next_run(self):
+        row = {"id": "testvideo12", "url": self.url, "title": "혈압"}
+        old = {"basis": "공개 자막 발췌", "points": ["혈압 연구에서 아침과 저녁의 측정값을 비교했습니다."],
+               "source_url": self.url}
+        with (patch.dict(os.environ, {"ONUL_VIDEO_MODEL": "1"}),
+              patch.dict("sys.modules", {"playwright.sync_api": None}),
+              patch.object(video_notes, "provider_note", return_value=None) as provider):
+            video_notes.add_notes([row], {}, [{**row, "summary": old}])
+            self.assertEqual(row["summary"], old)
+            self.assertIn("model_checked_on", row)
+            video_notes.add_notes([dict(row)], {}, [row])
+            self.assertEqual(provider.call_count, 1)

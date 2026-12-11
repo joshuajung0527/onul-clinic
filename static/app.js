@@ -341,7 +341,7 @@ function channelCard(channel) {
   card.append(videoItem(videos[0], true));
   if (videos.length > 1) {
     const more = element("details", "additional-videos");
-    const summary = element("summary", "", "다른 영상 " + (videos.length - 1) + "개");
+    const summary = element("summary", "", "다른 영상 핵심 보기 · " + (videos.length - 1) + "편");
     const list = element("ul");
     for (const video of videos.slice(1)) {
       const entry = element("li");
