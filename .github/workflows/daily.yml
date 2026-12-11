@@ -18,6 +18,8 @@ jobs:
   edition:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    outputs:
+      edition_commit: ${{ steps.save.outputs.commit }}
     permissions:
       contents: write
     steps:
@@ -60,6 +62,7 @@ jobs:
           ONUL_VIDEO_MODEL: '1'
         run: python -m scripts.refresh
       - name: Save the edition to GitHub
+        id: save
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -68,6 +71,7 @@ jobs:
             git commit -m "Update medical reading for $(TZ=Asia/Seoul date +%F)"
             git push origin HEAD:main
           fi
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v4
         with:
           path: static
@@ -79,6 +83,8 @@ jobs:
     permissions:
       pages: write
       id-token: write
+    outputs:
+      url: ${{ steps.deployment.outputs.page_url }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -86,3 +92,37 @@ jobs:
       - name: Publish the edition
         id: deployment
         uses: actions/deploy-pages@v4
+
+  verify:
+    name: Verify the published site
+    needs: [edition, publish]
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    env:
+      SITE_URL: ${{ needs.publish.outputs.url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.edition.outputs.edition_commit }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install the browser test driver
+        run: python -m pip install playwright==1.55.0
+      - name: Check that Pages serves this edition
+        run: |
+          for attempt in {1..12}; do
+            if curl --silent --show-error --fail --max-time 12 "${SITE_URL%/}/data/digest.json?edition=$GITHUB_RUN_ID-$attempt" -o "$RUNNER_TEMP/live.json" && cmp -s "$RUNNER_TEMP/live.json" static/data/digest.json; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::The public edition did not match the published commit."
+          exit 1
+      - name: Exercise reader controls and collect links
+        run: python -m scripts.check_controls "${SITE_URL%/}/?edition=$GITHUB_RUN_ID" "$RUNNER_TEMP/links.json"
+      - name: Check external destinations
+        run: python -m scripts.check_links "$RUNNER_TEMP/links.json"

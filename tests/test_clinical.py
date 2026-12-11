@@ -25,6 +25,8 @@ class ClinicalTest(unittest.TestCase):
         article = record()
         result = clinical._article(article, clinical.LASER, date(2026, 12, 11))
         self.assertEqual(result["published"], "2026-11-23")
+        self.assertEqual(result["url"], "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+                                       "efetch.fcgi?db=pubmed&id=123&rettype=abstract&retmode=text")
         self.assertEqual(result["title_ko"], "여드름 흉터 · 프랙셔널 레이저")
         self.assertIsNone(clinical._article(article, clinical.LASER, date(2026, 11, 22)))
         parent = article.find("MedlineCitation/Article")

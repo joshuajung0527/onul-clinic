@@ -246,7 +246,7 @@ def _article(xml: ET.Element, topic: str, as_of: date) -> dict[str, str] | None:
         "study_type": study_type,
         "journal": article.findtext("Journal/ISOAbbreviation") or article.findtext("Journal/Title", ""),
         "published": published,
-        "url": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
+        "url": f"{EUTILS}efetch.fcgi?db=pubmed&id={pmid}&rettype=abstract&retmode=text",
         "reading_note": _enrollment(article, study_type) + prompt,
     }
 

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T10:48:57+09:00",
+  "checked_at": "2026-12-11T10:59:42+09:00",
   "articles": [
     {
       "id": "43165021",
@@ -9,7 +9,7 @@
       "study_type": "무작위 비열등성 시험",
       "journal": "Aesthet Surg J",
       "published": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43165021/",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43165021&rettype=abstract&retmode=text",
       "reading_note": "중안면 볼륨이 중등도 이상 감소한 환자를 대상으로 한 다기관 연구입니다. 24주 반응률은 두 군에서 각각 87.9%, 83.9%였고, 시험 제품은 사전에 정한 비열등성 기준을 충족했습니다.",
       "evidence": [
         {
@@ -36,7 +36,7 @@
       "study_type": "전향적 단일군 연구",
       "journal": "Lasers Med Sci",
       "published": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43158923/",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43158923&rettype=abstract&retmode=text",
       "reading_note": "성인 25명을 6개월간 추적했을 때 영상에서 검출된 모공 수는 처음보다 8.8% 감소했습니다. 평균 모공 부피의 변화는 유의하지 않았고, 대조군이 없어 시술 효과를 단정하기 어렵습니다.",
       "evidence": [
         {
@@ -63,7 +63,7 @@
       "study_type": "증례 보고",
       "journal": "J Emerg Nurs",
       "published": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152835/",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43152835&rettype=abstract&retmode=text",
       "reading_note": "연하곤란과 무력감이 진행된 고령 환자의 문진에서 보툴리눔 톡신 시술력이 뒤늦게 확인된 사례입니다. 확인 검사와 입원 후 경과 자료가 없어 저자들은 의인성 보툴리눔독소증을 추정 진단으로 남겼습니다.",
       "evidence": [
         {
@@ -90,7 +90,7 @@
       "study_type": "탐색적 좌우 비교 연구",
       "journal": "Lasers Med Sci",
       "published": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149814/",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43149814&rettype=abstract&retmode=text",
       "reading_note": "여성 15명의 복부 좌우를 비교해 의사의 개선 평가와 환자 만족도가 혈소판풍부혈장(PRP) 쪽에서 더 높게 나타났습니다. 소규모 미등록 연구이며 양측의 치료 전 조직검사도 없어 추가 검증이 필요합니다.",
       "evidence": [
         {
@@ -117,7 +117,7 @@
       "study_type": "무작위 공개 동등성 시험",
       "journal": "Phlebology",
       "published": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144531/",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43144531&rettype=abstract&retmode=text",
       "reading_note": "66명을 대상으로 레이저, 복합 크림, 무치료군을 비교했습니다. 16주 색소 지표는 두 치료 간 동등성 기준을 충족했지만, 저자들은 사전에 설정한 동등성 범위가 넓었다고 설명합니다.",
       "evidence": [
         {
@@ -144,7 +144,7 @@
       "study_type": "얼굴 좌우 비교 증례군",
       "journal": "Dermatol Ther (Heidelb)",
       "published": "2026-12-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43133100/",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43133100&rettype=abstract&retmode=text",
       "reading_note": "중국 환자 11명의 양쪽 얼굴을 비교한 증례군입니다. 재조합 III형 콜라겐을 병용한 쪽에서 탄력과 수분 지표 등이 더 개선되는 경향을 보였습니다. 최대 추적 기간은 120일입니다.",
       "evidence": [
         {
@@ -171,7 +171,7 @@
       "study_type": "무작위 얼굴 좌우 비교 연구",
       "journal": "Lasers Med Sci",
       "published": "2026-12-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43113903/",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43113903&rettype=abstract&retmode=text",
       "reading_note": "환자 40명의 양쪽 얼굴을 비교했습니다. 8주째 홍반이 두 단계 이상 개선된 비율은 국소 마취 크림 병용 쪽에서 70%, 생리식염수 병용 쪽에서 27.5%였습니다. 장기 효과와 다른 환자군에서의 재현성은 후속 연구 과제입니다.",
       "evidence": [
         {
@@ -198,7 +198,7 @@
       "study_type": "후향적 증례군",
       "journal": "Lasers Med Sci",
       "published": "2026-11-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43108280/",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43108280&rettype=abstract&retmode=text",
       "reading_note": "수술 후 레이저 치료를 받은 성인 10명의 기록에서 3개월 뒤 흉터 평가 점수가 낮아졌습니다. 자연 치유와 치료의 영향을 구분할 대조군이 없는 후향적 증례군입니다.",
       "evidence": [
         {
@@ -225,7 +225,7 @@
       "study_type": "후향적 증례군",
       "journal": "Lasers Med Sci",
       "published": "2026-11-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43108254/",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43108254&rettype=abstract&retmode=text",
       "reading_note": "202명의 치료 전후 사진에서 흉터 점수가 낮아졌습니다. 대부분 스테로이드 치료를 병용했고 평가자가 치료 사실을 알고 있어, 변화에서 이산화탄소 레이저의 기여만 따로 판단하기 어렵습니다.",
       "evidence": [
         {
@@ -252,7 +252,7 @@
       "study_type": "평가자 눈가림 단일군 시험",
       "journal": "Lasers Med Sci",
       "published": "2026-11-27",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43099240/",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43099240&rettype=abstract&retmode=text",
       "reading_note": "27명을 대상으로 한 단일군 임상시험에서 눈꺼풀과 눈 주위 주름·늘어짐의 평가 점수가 개선됐습니다. 12개월째 70%가 만족한다고 답했으며, 다른 시술과 직접 비교한 연구는 아닙니다.",
       "evidence": [
         {
@@ -279,7 +279,7 @@
       "study_type": "연구계획서",
       "journal": "PLoS One",
       "published": "2026-11-24",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077443/",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43077443&rettype=abstract&retmode=text",
       "reading_note": "비후성 흉터와 켈로이드에 대한 기존 문헌고찰을 다시 종합하려는 연구계획서입니다. 저자들은 예방 목적과 이미 형성된 흉터 치료를 구분해 근거의 질과 연구 중복을 평가할 예정입니다.",
       "evidence": [
         {
@@ -302,7 +302,7 @@
       "study_type": "후향적 코호트 연구",
       "journal": "Med Gas Res",
       "published": "2026-11-20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43062003/",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43062003&rettype=abstract&retmode=text",
       "reading_note": "무릎이나 팔꿈치의 비후성 흉터 환자 72명을 후향적으로 비교했습니다. 레이저 치료군은 대조군보다 1개월과 6개월째 관절가동범위가 컸지만, 단일기관 비무작위 연구이므로 환자 선택의 영향을 고려해야 합니다.",
       "evidence": [
         {
@@ -407,7 +407,7 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-11T01:48:57+00:00",
+      "verified_at": "2026-12-11T01:59:42+00:00",
       "videos": [
         {
           "title": "스트레스 받으면 왜 장이 나빠질까?",
@@ -485,8 +485,8 @@
               0,
               11
             ],
-            "context": "미국 NIH는 중증 결핍에서 부정맥이 나타날 수 있다고 설명합니다. 스트레스나 눈 떨림만으로 결핍 또는 심정지 원인을 판단할 수는 없습니다.",
-            "context_url": "https://ods.od.nih.gov/factsheets/magnesium-HealthProfessional/"
+            "context": "영국 국민보건서비스(NHS)는 중증 저마그네슘혈증에서 부정맥이 나타날 수 있다고 설명합니다. 결핍을 평가할 때는 증상과 혈중 마그네슘 수치를 함께 살핍니다.",
+            "context_url": "https://sps.nhs.uk/articles/treating-acute-hypomagnesaemia-in-adults/"
           }
         },
         {
@@ -521,8 +521,8 @@
               "제작자 설명에 따르면, 항산화 작용이 있다는 사실만으로 보충제 복용이 심혈관질환을 예방한다고 결론지을 수 없습니다."
             ],
             "source_url": "https://www.youtube.com/watch?v=rGFGaTZFrdk",
-            "context": "미국 NIH가 정리한 임상시험에서도 비타민 C 보충제의 심혈관질환 예방 효과는 확실하게 입증되지 않았습니다.",
-            "context_url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+            "context": "코크란 문헌고찰에서 주요 심혈관 사건을 평가한 대규모 임상시험은 한 편이었습니다. 이 시험에서 비타민 C 보충제군과 위약군의 주요 심혈관 사건 발생률에 유의한 차이가 없었습니다.",
+            "context_url": "https://www.cochrane.org/evidence/CD011114_vitamin-c-supplementation-prevent-cardiovascular-disease"
           }
         },
         {
@@ -538,8 +538,8 @@
               "제작자 설명에서는 비타민 C 일부가 옥살산으로 바뀔 수 있지만 고용량 섭취와 결석 위험을 본 연구 결과에는 차이가 있다고 덧붙입니다."
             ],
             "source_url": "https://www.youtube.com/watch?v=UiF3qdZM_MM",
-            "context": "미국 NIH는 특히 기존 고옥살산뇨 환자에서 위험을 뒷받침하는 근거가 있다고 설명합니다.",
-            "context_url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+            "context": "호주·뉴질랜드 CARI 신장결석 지침은 비타민 C가 소변으로 배출되는 옥살산의 원천 중 하나라고 설명하며, 결석 환자에게 고용량 비타민 C 보충제를 제한하도록 권고합니다.",
+            "context_url": "https://www.cariguidelines.org/guidelines/kidney-stones/nutrition-therapy-for-the-prevention-of-kidney-stones/"
           }
         },
         {
@@ -569,7 +569,7 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-11T01:48:57+00:00",
+      "verified_at": "2026-12-11T01:59:42+00:00",
       "videos": [
         {
           "title": "아구통 맞을 각오로 폭로합니다! 마운자로·오젬픽의 치명적 모순 (이영훈, 닥터조 3부)",
@@ -589,7 +589,7 @@
               294
             ],
             "context": "위고비 주사제는 과체중 또는 비만이면서 심혈관질환이 있는 성인의 주요 심혈관 사건 위험 감소에도 미국 FDA 승인을 받았습니다. 영상 속 식사법과의 비교가 같은 임상 효과를 입증하는 것은 아닙니다.",
-            "context_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218316s002lbl.pdf"
+            "context_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-reduce-risk-serious-heart-problems-specifically-adults-obesity-or"
           }
         },
         {
@@ -745,7 +745,7 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-11T01:48:57+00:00",
+      "verified_at": "2026-12-11T01:59:42+00:00",
       "videos": [
         {
           "title": "세상에 나쁜 콜레스테롤은 없다",
@@ -765,7 +765,7 @@
               79
             ],
             "context": "2026년 미국심장학회·심장협회 지침은 심혈관 위험도에 따라 LDL 콜레스테롤 목표를 정합니다. 일부 환자에서는 아포지단백 B를 추가로 측정해 남은 위험을 살핍니다.",
-            "context_url": "https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia/top-things-to-know"
+            "context_url": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
           }
         },
         {
@@ -873,8 +873,8 @@
               817,
               2869
             ],
-            "context": "미국 국립보건원이 안내하는 일반 성인의 비타민 D 하루 상한은 4,000 IU입니다. 방송에서 제시한 양은 이 범위를 넘으며, 과량 복용은 신장결석이나 신부전을 일으킬 수 있습니다.",
-            "context_url": "https://ods.od.nih.gov/pdf/factsheets/vitamind-consumer.pdf#page=3"
+            "context": "미국 국립의학도서관의 메드라인플러스는 일반 성인의 비타민 D 하루 상한을 4,000 IU로 안내합니다. 방송에서 제시한 양은 이 범위를 넘으며, 과량 복용은 신장결석이나 신장 손상을 일으킬 수 있습니다.",
+            "context_url": "https://medlineplus.gov/ency/article/002405.htm"
           }
         },
         {
@@ -929,15 +929,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-11T10:48:57+09:00"
+      "verified_at": "2026-12-11T10:59:42+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-11T01:48:57+00:00"
+      "verified_at": "2026-12-11T01:59:42+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-11T10:48:57+09:00"
+      "verified_at": "2026-12-11T10:59:42+09:00"
     }
   }
 }

@@ -4,6 +4,7 @@ const $ = (id) => document.getElementById(id);
 const storageKey = "onul-clinic.saved-articles.v1";
 const batchSize = 3;
 const maxSaved = 200;
+const refreshInterval = 15 * 60 * 1000;
 const kstDate = new Intl.DateTimeFormat("ko-KR", {
   timeZone: "Asia/Seoul", year: "numeric", month: "long", day: "numeric", weekday: "long",
 });
@@ -17,6 +18,8 @@ let activeTopic = "";
 let articleLimit = batchSize;
 let tipIndex = 0;
 let saved = readSaved();
+let loading = false;
+let lastAttempt = 0;
 
 function element(tag, className, value) {
   const node = document.createElement(tag);
@@ -85,7 +88,13 @@ function readSaved() {
   try {
     const value = JSON.parse(localStorage.getItem(storageKey) || "[]");
     if (!Array.isArray(value)) return [];
-    return value.filter((a) => a && typeof a.id === "string" && typeof a.title === "string" && safeUrl(a.url)).slice(0, maxSaved);
+    const records = value.filter((a) => a && typeof a.id === "string" && typeof a.title === "string" && safeUrl(a.url)).slice(0, maxSaved);
+    for (const article of records) {
+      if (/^\d+$/.test(article.id) && article.url === "https://pubmed.ncbi.nlm.nih.gov/" + article.id + "/") {
+        article.url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=" + article.id + "&rettype=abstract&retmode=text";
+      }
+    }
+    return records;
   } catch {
     return [];
   }
@@ -144,6 +153,7 @@ function toggleBookmark(article) {
 
 function articleCard(article) {
   const card = element("article", "article");
+  card.dataset.paper = article.id;
   const kicker = element("div", "article-kicker");
   if (article.topic) kicker.append(element("span", "topic", article.topic));
   if (article.study_type) kicker.append(element("span", "study-type", article.study_type));
@@ -178,7 +188,7 @@ function articleCard(article) {
     card.append(note);
   }
   const links = element("div", "article-links");
-  links.append(sourceLink(article.url, "논문 출처 보기"));
+  links.append(sourceLink(article.url, "영문 초록·서지 보기"));
   card.append(links);
   if (article.title && article.title !== koreanHeadline(article)) {
     const original = element("details", "article-original");
@@ -319,6 +329,7 @@ function renderHealthReadings() {
 
 function channelCard(channel) {
   const card = element("article", "channel-card");
+  card.dataset.channel = channel.id;
   const top = element("div", "channel-top");
   const channelTitle = element("h3");
   const channelLink = external(channel.url, channel.name);
@@ -366,16 +377,23 @@ function renderNotice(id, state, name) {
   }
 }
 
+function showEditionAge() {
+  const message = $("load-message");
+  message.hidden = true;
+  const checked = parseDate(digest.checked_at);
+  if (checked && Date.now() - checked.valueOf() > 36 * 60 * 60 * 1000) {
+    message.hidden = false;
+    message.textContent = "최근 수집 이후 36시간이 지났습니다. 현재 " + kstDate.format(checked) + " 브리핑을 표시합니다.";
+  }
+}
+
 function renderDigest() {
   const checked = parseDate(digest.checked_at);
   if (checked) {
     $("issue-date").querySelector("span").textContent = kstDate.format(checked);
     $("last-check").textContent = "수집 시각 " + kstTime.format(checked) + " (한국 시간)";
-    if (Date.now() - checked.valueOf() > 36 * 60 * 60 * 1000) {
-      $("load-message").hidden = false;
-      $("load-message").textContent = "최근 수집 이후 36시간이 지났습니다. 현재 " + kstDate.format(checked) + " 브리핑을 표시합니다.";
-    }
   }
+  showEditionAge();
   renderFilters();
   renderArticles();
   renderTip();
@@ -387,16 +405,37 @@ function renderDigest() {
 }
 
 async function loadDigest() {
+  if (loading) return;
+  loading = true;
+  lastAttempt = Date.now();
   const message = $("load-message");
-  message.hidden = true;
   try {
     const response = await fetch("data/digest.json", {cache: "no-cache"});
     if (!response.ok) throw new Error("digest unavailable");
     const data = await response.json();
     if (![data.articles, data.tips, data.channels].every(Array.isArray)) throw new Error("invalid digest");
+    if (digest.checked_at && data.checked_at === digest.checked_at) {
+      showEditionAge();
+      return;
+    }
+    const openPapers = new Set([...document.querySelectorAll("#articles .article-original[open]")].map(d => d.closest(".article").dataset.paper));
+    const openChannels = new Set([...document.querySelectorAll(".additional-videos[open]")].map(d => d.closest(".channel-card").dataset.channel));
+    const currentTip = tipIndex > 0 ? digest.tips[tipIndex]?.id : null;
     digest = data;
+    if (activeTopic && !digest.articles.some(a => a.topic === activeTopic)) activeTopic = "";
+    tipIndex = currentTip ? Math.max(0, digest.tips.findIndex(t => t.id === currentTip)) : 0;
     renderDigest();
+    for (const details of document.querySelectorAll("#articles .article-original")) {
+      details.open = openPapers.has(details.closest(".article").dataset.paper);
+    }
+    for (const details of document.querySelectorAll(".additional-videos")) {
+      details.open = openChannels.has(details.closest(".channel-card").dataset.channel);
+    }
   } catch {
+    if (digest.checked_at) {
+      showEditionAge();
+      return;
+    }
     $("articles").replaceChildren();
     $("tip-content").replaceChildren(element("p", "", "건강관리 자료를 불러오지 못했습니다."));
     $("channel-list").replaceChildren();
@@ -405,8 +444,18 @@ async function loadDigest() {
     retry.addEventListener("click", loadDigest);
     message.replaceChildren(document.createTextNode("브리핑을 불러오지 못했습니다. "), retry);
     message.hidden = false;
+  } finally {
+    loading = false;
   }
 }
+
+function refreshIfDue() {
+  if (!document.hidden && Date.now() - lastAttempt >= refreshInterval) loadDigest();
+}
+
+document.addEventListener("visibilitychange", refreshIfDue);
+window.addEventListener("pageshow", refreshIfDue);
+window.setInterval(refreshIfDue, refreshInterval);
 
 $("open-library").addEventListener("click", () => {
   renderLibrary();
