@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T11:27:47+09:00",
+  "checked_at": "2026-12-12T20:12:43+09:00",
   "articles": [
     {
       "id": "43165021",
@@ -1400,14 +1400,6 @@
   ],
   "tips": [
     {
-      "id": "weekly-activity",
-      "topic": "신체활동",
-      "title": "한 주 동안 걸을 시간을 미리 나눠 두세요",
-      "body": "세계보건기구가 성인에게 권하는 중강도 유산소 활동량은 주당 150~300분입니다. 평소 활동량이 적었다면 가벼운 산책부터 시작해 시간과 강도를 서서히 늘려 보세요.",
-      "source": "세계보건기구 · WHO",
-      "url": "https://www.who.int/europe/publications/i/item/9789240014886"
-    },
-    {
       "id": "sun-protective-clothing",
       "topic": "피부 건강",
       "title": "햇볕 아래 오래 걷는 날에는 모자도 챙기세요",
@@ -1454,6 +1446,14 @@
       "body": "세계보건기구는 성인에게 하루 과일과 채소를 합해 400g 이상 섭취하도록 권합니다. 평소 먹는 끼니에 채소 반찬을 더하거나 간식으로 과일을 골라 보세요.",
       "source": "세계보건기구 · WHO",
       "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+    },
+    {
+      "id": "weekly-activity",
+      "topic": "신체활동",
+      "title": "한 주 동안 걸을 시간을 미리 나눠 두세요",
+      "body": "세계보건기구가 성인에게 권하는 중강도 유산소 활동량은 주당 150~300분입니다. 평소 활동량이 적었다면 가벼운 산책부터 시작해 시간과 강도를 서서히 늘려 보세요.",
+      "source": "세계보건기구 · WHO",
+      "url": "https://www.who.int/europe/publications/i/item/9789240014886"
     }
   ],
   "health_readings": [
@@ -1557,8 +1557,61 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-11T02:27:47+00:00",
+      "verified_at": "2026-12-12T11:12:43+00:00",
       "videos": [
+        {
+          "title": "비타민 C, 소변으로 나가면 돈 낭비일까? | 이왕재 교수와 닥터조의 메가도스 Q&A",
+          "url": "https://www.youtube.com/watch?v=aBlrxuFOXKQ",
+          "published": "2026-12-12T09:26:21+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/aBlrxuFOXKQ/hqdefault.jpg",
+          "id": "aBlrxuFOXKQ",
+          "summary": {
+            "basis": "공개 자막 발췌 · FreeTranscriptAPI",
+            "points": [
+              "이 비타민 c가 자기 역할을 하는 곳은 혈액에서가 아니라 세포 안쪽입니다.",
+              "그 혈액의 비타민 c 농도는 낮은 편이고 세포 속의 농도는 10배 정도가 더 높아요."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=aBlrxuFOXKQ",
+            "start_seconds": [
+              137,
+              142
+            ]
+          }
+        },
+        {
+          "title": "스트레스 받으면 아연·셀레늄도 더 필요할까?",
+          "url": "https://www.youtube.com/watch?v=Jo0l_NAFsYE",
+          "published": "2026-12-12T00:30:15+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/Jo0l_NAFsYE/hqdefault.jpg",
+          "id": "Jo0l_NAFsYE",
+          "summary": {
+            "basis": "공개 자막 자동 요약 · FreeTranscriptAPI",
+            "points": [
+              "스트레스 시점에서 오메가 3의 소비가 증가한다고 설명합니다."
+            ],
+            "start_seconds": [
+              24
+            ],
+            "source_url": "https://www.youtube.com/watch?v=Jo0l_NAFsYE"
+          }
+        },
+        {
+          "title": "양파의 좋은 성분, 캡슐에 다 담길까?",
+          "url": "https://www.youtube.com/watch?v=QsoCIypP5qg",
+          "published": "2026-12-11T02:30:10+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/QsoCIypP5qg/hqdefault.jpg",
+          "id": "QsoCIypP5qg",
+          "summary": {
+            "basis": "공개 자막 자동 요약 · FreeTranscriptAPI",
+            "points": [
+              "자연에서 영양소를 함께 섭취하는 방식이 몸에 더 적합하다고 설명합니다."
+            ],
+            "start_seconds": [
+              5
+            ],
+            "source_url": "https://www.youtube.com/watch?v=QsoCIypP5qg"
+          }
+        },
         {
           "title": "스트레스 받으면 왜 장이 나빠질까?",
           "url": "https://www.youtube.com/watch?v=-XavONfrgXs",
@@ -1657,59 +1710,6 @@
               8
             ]
           }
-        },
-        {
-          "title": "비타민 C 보충제로 혈관질환을 예방할 수 있을까?",
-          "url": "https://www.youtube.com/watch?v=rGFGaTZFrdk",
-          "published": "2026-12-07T11:00:11+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/rGFGaTZFrdk/hqdefault.jpg",
-          "id": "rGFGaTZFrdk",
-          "summary": {
-            "basis": "공개 자막·제작자 설명 요약",
-            "points": [
-              "영상은 비타민 C가 동맥경화를 예방할 수 있는지 묻습니다. 공개 자막에는 질문의 일부만 남아 있습니다.",
-              "제작자 설명에 따르면, 항산화 작용이 있다는 사실만으로 보충제 복용이 심혈관질환을 예방한다고 결론지을 수 없습니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=rGFGaTZFrdk",
-            "context": "코크란 문헌고찰에서 주요 심혈관 사건을 평가한 대규모 임상시험은 한 편이었습니다. 이 시험에서 비타민 C 보충제군과 위약군의 주요 심혈관 사건 발생률에 유의한 차이가 없었습니다.",
-            "context_url": "https://www.cochrane.org/evidence/CD011114_vitamin-c-supplementation-prevent-cardiovascular-disease"
-          }
-        },
-        {
-          "title": "비타민 C와 옥살산, 결석과 어떤 관계일까?",
-          "url": "https://www.youtube.com/watch?v=UiF3qdZM_MM",
-          "published": "2026-12-07T02:30:01+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/UiF3qdZM_MM/hqdefault.jpg",
-          "id": "UiF3qdZM_MM",
-          "summary": {
-            "basis": "공개 자막·제작자 설명 요약",
-            "points": [
-              "닥터조는 비타민 C를 많이 먹으면 결석이 생기는지 묻고, 흔한 요로결석 성분인 칼슘옥살산염을 예로 듭니다.",
-              "제작자 설명에서는 비타민 C 일부가 옥살산으로 바뀔 수 있지만 고용량 섭취와 결석 위험을 본 연구 결과에는 차이가 있다고 덧붙입니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=UiF3qdZM_MM",
-            "context": "호주·뉴질랜드 CARI 신장결석 지침은 비타민 C가 소변으로 배출되는 옥살산의 원천 중 하나라고 설명하며, 결석 환자에게 고용량 비타민 C 보충제를 제한하도록 권고합니다.",
-            "context_url": "https://www.cariguidelines.org/guidelines/kidney-stones/nutrition-therapy-for-the-prevention-of-kidney-stones/"
-          }
-        },
-        {
-          "title": "소변이 마려워도 어떻게 참을 수 있을까?",
-          "url": "https://www.youtube.com/watch?v=caz89Neuel8",
-          "published": "2026-12-06T11:00:16+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/caz89Neuel8/hqdefault.jpg",
-          "id": "caz89Neuel8",
-          "summary": {
-            "basis": "공개 자막 요약",
-            "points": [
-              "소변이 마렵지만 방송 중이라 화장실에 갈 수 없는 상황을 예로 들어 배뇨를 잠시 늦추는 과정을 설명합니다.",
-              "이때 의식적으로 조절할 수 있는 바깥 요도괄약근을 수축시키면 소변이 새는 것을 막을 수 있다는 설명입니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=caz89Neuel8",
-            "start_seconds": [
-              0,
-              9
-            ]
-          }
         }
       ]
     },
@@ -1719,10 +1719,10 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-11T02:27:47+00:00",
+      "verified_at": "2026-12-12T11:12:43+00:00",
       "videos": [
         {
-          "title": "아구통 맞을 각오로 폭로합니다! 마운자로·오젬픽의 치명적 모순 (이영훈, 닥터조 3부)",
+          "title": "마운자로·오젬픽 결제하기 전 \"딱 10분만\" 보세요. 충격적 반전 있습니다 (이영훈, 닥터조 3부)",
           "url": "https://www.youtube.com/watch?v=2fvA4QhhDY4",
           "published": "2026-12-11T01:00:26+00:00",
           "thumbnail": "https://i.ytimg.com/vi/2fvA4QhhDY4/hqdefault.jpg",
@@ -1895,8 +1895,25 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-11T02:27:47+00:00",
+      "verified_at": "2026-12-12T11:12:43+00:00",
       "videos": [
+        {
+          "title": "암 #22: 주류의학과 대체의학의 끝나지 않는 전쟁",
+          "url": "https://www.youtube.com/watch?v=WW2pQ84goBE",
+          "published": "2026-12-11T23:00:01+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/WW2pQ84goBE/hqdefault.jpg",
+          "id": "WW2pQ84goBE",
+          "summary": {
+            "basis": "공개 자막 발췌 · FreeTranscriptAPI",
+            "points": [
+              "따라서 항암 화학 요법이 암세포를 죽이기는 하지만 동시에 면역 체계를 악화시키고 정상 세포를 죽이는 등의 작용도 한다라고 보는 거예요."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=WW2pQ84goBE",
+            "start_seconds": [
+              566
+            ]
+          }
+        },
         {
           "title": "세상에 나쁜 콜레스테롤은 없다",
           "url": "https://www.youtube.com/watch?v=65goOLQcTNY",
@@ -2049,29 +2066,6 @@
             "context": "미국심장협회는 일반 식이보충제를 콜레스테롤 저하 목적으로 권하지 않습니다. 일부 고중성지방혈증 환자에게 쓰는 처방용 오메가3는 시판 어유 보충제와 구분합니다.",
             "context_url": "https://www.heart.org/-/media/Files/Health-Topics/Cholesterol/What-are-cholesterol-lowering-medications-english.pdf?rev=106856b0960f49a18c00fc7f8c9c4445"
           }
-        },
-        {
-          "title": "대사 질환 #17: 스타틴 약물의 부작용 해결법!!",
-          "url": "https://www.youtube.com/watch?v=u0xM3yFQGgU",
-          "published": "2026-11-13T23:00:11+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/u0xM3yFQGgU/hqdefault.jpg",
-          "id": "u0xM3yFQGgU",
-          "summary": {
-            "basis": "공개 자막 요약",
-            "points": [
-              "닥터덕은 스타틴 복용 후 근육통을 줄이려고 코엔자임 Q10을 투여한 연구들을 비교합니다. 통증이 줄었다는 결과와 차이가 없었다는 결과가 함께 나왔다고 설명합니다.",
-              "부작용이 의심될 때 본인 진료에서는 스타틴을 중단한 뒤 증상 변화를 본다고 말합니다.",
-              "대안의 한 예로 에제티미브를 들고, 간에서 콜레스테롤 합성을 줄이는 스타틴과 달리 소장에서 흡수를 줄이는 약이라고 설명합니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=u0xM3yFQGgU",
-            "start_seconds": [
-              336,
-              587,
-              634
-            ],
-            "context": "미국심장협회는 근육통 같은 부작용이 의심되면 처방한 의료진에게 알리고, 약을 중단하기 전에 함께 치료 계획을 정하도록 안내합니다.",
-            "context_url": "https://www.heart.org/-/media/Files/Health-Topics/Cholesterol/What-are-cholesterol-lowering-medications-english.pdf?rev=106856b0960f49a18c00fc7f8c9c4445"
-          }
         }
       ]
     }
@@ -2079,15 +2073,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-11T11:27:47+09:00"
+      "verified_at": "2026-12-12T20:12:43+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-11T02:27:47+00:00"
+      "verified_at": "2026-12-12T11:12:43+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-11T11:27:47+09:00"
+      "verified_at": "2026-12-12T20:12:43+09:00"
     }
   }
 }
