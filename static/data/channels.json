@@ -6,10 +6,48 @@
     "fullName": "닥터조의 건강이야기",
     "handle": "@drjoshuacho",
     "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
-    "checkedAt": "2026-12-12T11:12:43+00:00",
+    "checkedAt": "2026-12-13T09:09:32+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-12T11:12:43+00:00",
+    "lastSuccessAt": "2026-12-13T09:09:32+00:00",
     "videos": [
+      {
+        "id": "DFyNnJiTFUk",
+        "title": "아플 때는 영양소가 더 필요할까?",
+        "url": "https://www.youtube.com/watch?v=DFyNnJiTFUk",
+        "publishedAt": "2026-12-13T04:00:29+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/DFyNnJiTFUk/hqdefault.jpg",
+        "model_checked_on": "2026-12-13",
+        "summary": {
+          "basis": "공개 자막 발췌",
+          "points": [
+            "열명 중에네 명은 두 가지 이상의 만성 질환을 가지고 만성 질환은 영양소에 대한 필요을 증가시킵니다.",
+            "감염되면 비타민 C 우구량이 증가하는 걸 예로 둘 수 있죠."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=DFyNnJiTFUk",
+          "start_seconds": [
+            4,
+            26
+          ]
+        }
+      },
+      {
+        "id": "ZXeQU1IJ9Lo",
+        "title": "마트 채소, 영양소는 얼마나 남았을까?",
+        "url": "https://www.youtube.com/watch?v=ZXeQU1IJ9Lo",
+        "publishedAt": "2026-12-13T00:30:19+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/ZXeQU1IJ9Lo/hqdefault.jpg",
+        "model_checked_on": "2026-12-13",
+        "summary": {
+          "basis": "공개 자막 발췌",
+          "points": [
+            "식물을 땅에서 수확하는 순간부터 영양소는 감소하기 시작하는데 뿌리가 끊어지면은 감소하는 거예요."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=ZXeQU1IJ9Lo",
+          "start_seconds": [
+            0
+          ]
+        }
+      },
       {
         "id": "aBlrxuFOXKQ",
         "title": "비타민 C, 소변으로 나가면 돈 낭비일까? | 이왕재 교수와 닥터조의 메가도스 Q&A",
@@ -124,46 +162,6 @@
             14
           ]
         }
-      },
-      {
-        "id": "Ffd9kSKE0nE",
-        "title": "심장에도 마그네슘이 중요할까?",
-        "url": "https://www.youtube.com/watch?v=Ffd9kSKE0nE",
-        "publishedAt": "2026-12-08T02:30:30+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/Ffd9kSKE0nE/hqdefault.jpg",
-        "summary": {
-          "basis": "공개 자막 요약",
-          "points": [
-            "닥터조는 눈 떨림을 예로 들며 마그네슘이 골격근뿐 아니라 심장 근육의 작동에도 관여한다고 설명합니다.",
-            "이어 스트레스와 심한 마그네슘 결핍을 연결해 급성 심장 문제의 원인으로 해석합니다."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=Ffd9kSKE0nE",
-          "start_seconds": [
-            0,
-            11
-          ],
-          "context": "영국 국민보건서비스(NHS)는 중증 저마그네슘혈증에서 부정맥이 나타날 수 있다고 설명합니다. 결핍을 평가할 때는 증상과 혈중 마그네슘 수치를 함께 살핍니다.",
-          "context_url": "https://sps.nhs.uk/articles/treating-acute-hypomagnesaemia-in-adults/"
-        }
-      },
-      {
-        "id": "bq_JRRVL3Ss",
-        "title": "보충제는 음식을 대신할 수 있을까?",
-        "url": "https://www.youtube.com/watch?v=bq_JRRVL3Ss",
-        "publishedAt": "2026-12-07T22:30:33+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/bq_JRRVL3Ss/hqdefault.jpg",
-        "summary": {
-          "basis": "공개 자막 요약",
-          "points": [
-            "닥터조는 보충제를 특정 영양소를 전달하는 수단으로 설명합니다.",
-            "식사를 영양 섭취의 기반으로 두고 무엇이 부족한지에 따라 보충제의 역할을 판단하자는 의견입니다."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=bq_JRRVL3Ss",
-          "start_seconds": [
-            0,
-            8
-          ]
-        }
       }
     ]
   },
@@ -174,9 +172,9 @@
     "fullName": "닥터쓰리 - 한미일의사의 쉬운 의학",
     "handle": "@doctor333",
     "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
-    "checkedAt": "2026-12-12T11:12:43+00:00",
+    "checkedAt": "2026-12-13T09:09:32+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-12T11:12:43+00:00",
+    "lastSuccessAt": "2026-12-13T09:09:32+00:00",
     "videos": [
       {
         "id": "2fvA4QhhDY4",
@@ -353,9 +351,9 @@
     "fullName": "닥터덕 Dr Duk",
     "handle": "@DrDuk",
     "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
-    "checkedAt": "2026-12-12T11:12:43+00:00",
+    "checkedAt": "2026-12-13T09:09:32+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-12T11:12:43+00:00",
+    "lastSuccessAt": "2026-12-13T09:09:32+00:00",
     "videos": [
       {
         "id": "WW2pQ84goBE",

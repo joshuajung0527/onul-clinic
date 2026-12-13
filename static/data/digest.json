@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T20:12:43+09:00",
+  "checked_at": "2026-12-13T18:09:32+09:00",
   "articles": [
     {
       "id": "43165021",
@@ -1400,14 +1400,6 @@
   ],
   "tips": [
     {
-      "id": "sun-protective-clothing",
-      "topic": "피부 건강",
-      "title": "햇볕 아래 오래 걷는 날에는 모자도 챙기세요",
-      "body": "챙이 넓은 모자와 가벼운 긴소매 옷을 준비하고, 야외에서는 그늘을 이용해 보세요. 미국피부과학회는 옷으로 가려지지 않는 피부에 자외선차단제를 함께 바르도록 권합니다.",
-      "source": "미국피부과학회 · AAD",
-      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels"
-    },
-    {
       "id": "walk-between-appointments",
       "topic": "신체활동",
       "title": "오래 앉았던 오전, 점심에는 한 바퀴 걸어요",
@@ -1454,6 +1446,14 @@
       "body": "세계보건기구가 성인에게 권하는 중강도 유산소 활동량은 주당 150~300분입니다. 평소 활동량이 적었다면 가벼운 산책부터 시작해 시간과 강도를 서서히 늘려 보세요.",
       "source": "세계보건기구 · WHO",
       "url": "https://www.who.int/europe/publications/i/item/9789240014886"
+    },
+    {
+      "id": "sun-protective-clothing",
+      "topic": "피부 건강",
+      "title": "햇볕 아래 오래 걷는 날에는 모자도 챙기세요",
+      "body": "챙이 넓은 모자와 가벼운 긴소매 옷을 준비하고, 야외에서는 그늘을 이용해 보세요. 미국피부과학회는 옷으로 가려지지 않는 피부에 자외선차단제를 함께 바르도록 권합니다.",
+      "source": "미국피부과학회 · AAD",
+      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels"
     }
   ],
   "health_readings": [
@@ -1557,8 +1557,44 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-12T11:12:43+00:00",
+      "verified_at": "2026-12-13T09:09:32+00:00",
       "videos": [
+        {
+          "title": "아플 때는 영양소가 더 필요할까?",
+          "url": "https://www.youtube.com/watch?v=DFyNnJiTFUk",
+          "published": "2026-12-13T04:00:29+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/DFyNnJiTFUk/hqdefault.jpg",
+          "id": "DFyNnJiTFUk",
+          "summary": {
+            "basis": "공개 자막 발췌",
+            "points": [
+              "열명 중에네 명은 두 가지 이상의 만성 질환을 가지고 만성 질환은 영양소에 대한 필요을 증가시킵니다.",
+              "감염되면 비타민 C 우구량이 증가하는 걸 예로 둘 수 있죠."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=DFyNnJiTFUk",
+            "start_seconds": [
+              4,
+              26
+            ]
+          }
+        },
+        {
+          "title": "마트 채소, 영양소는 얼마나 남았을까?",
+          "url": "https://www.youtube.com/watch?v=ZXeQU1IJ9Lo",
+          "published": "2026-12-13T00:30:19+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/ZXeQU1IJ9Lo/hqdefault.jpg",
+          "id": "ZXeQU1IJ9Lo",
+          "summary": {
+            "basis": "공개 자막 발췌",
+            "points": [
+              "식물을 땅에서 수확하는 순간부터 영양소는 감소하기 시작하는데 뿌리가 끊어지면은 감소하는 거예요."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=ZXeQU1IJ9Lo",
+            "start_seconds": [
+              0
+            ]
+          }
+        },
         {
           "title": "비타민 C, 소변으로 나가면 돈 낭비일까? | 이왕재 교수와 닥터조의 메가도스 Q&A",
           "url": "https://www.youtube.com/watch?v=aBlrxuFOXKQ",
@@ -1670,46 +1706,6 @@
               14
             ]
           }
-        },
-        {
-          "title": "심장에도 마그네슘이 중요할까?",
-          "url": "https://www.youtube.com/watch?v=Ffd9kSKE0nE",
-          "published": "2026-12-08T02:30:30+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/Ffd9kSKE0nE/hqdefault.jpg",
-          "id": "Ffd9kSKE0nE",
-          "summary": {
-            "basis": "공개 자막 요약",
-            "points": [
-              "닥터조는 눈 떨림을 예로 들며 마그네슘이 골격근뿐 아니라 심장 근육의 작동에도 관여한다고 설명합니다.",
-              "이어 스트레스와 심한 마그네슘 결핍을 연결해 급성 심장 문제의 원인으로 해석합니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=Ffd9kSKE0nE",
-            "start_seconds": [
-              0,
-              11
-            ],
-            "context": "영국 국민보건서비스(NHS)는 중증 저마그네슘혈증에서 부정맥이 나타날 수 있다고 설명합니다. 결핍을 평가할 때는 증상과 혈중 마그네슘 수치를 함께 살핍니다.",
-            "context_url": "https://sps.nhs.uk/articles/treating-acute-hypomagnesaemia-in-adults/"
-          }
-        },
-        {
-          "title": "보충제는 음식을 대신할 수 있을까?",
-          "url": "https://www.youtube.com/watch?v=bq_JRRVL3Ss",
-          "published": "2026-12-07T22:30:33+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/bq_JRRVL3Ss/hqdefault.jpg",
-          "id": "bq_JRRVL3Ss",
-          "summary": {
-            "basis": "공개 자막 요약",
-            "points": [
-              "닥터조는 보충제를 특정 영양소를 전달하는 수단으로 설명합니다.",
-              "식사를 영양 섭취의 기반으로 두고 무엇이 부족한지에 따라 보충제의 역할을 판단하자는 의견입니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=bq_JRRVL3Ss",
-            "start_seconds": [
-              0,
-              8
-            ]
-          }
         }
       ]
     },
@@ -1719,7 +1715,7 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-12T11:12:43+00:00",
+      "verified_at": "2026-12-13T09:09:32+00:00",
       "videos": [
         {
           "title": "마운자로·오젬픽 결제하기 전 \"딱 10분만\" 보세요. 충격적 반전 있습니다 (이영훈, 닥터조 3부)",
@@ -1895,7 +1891,7 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-12T11:12:43+00:00",
+      "verified_at": "2026-12-13T09:09:32+00:00",
       "videos": [
         {
           "title": "암 #22: 주류의학과 대체의학의 끝나지 않는 전쟁",
@@ -2073,15 +2069,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-12T20:12:43+09:00"
+      "verified_at": "2026-12-13T18:09:32+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-12T11:12:43+00:00"
+      "verified_at": "2026-12-13T09:09:32+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-12T20:12:43+09:00"
+      "verified_at": "2026-12-13T18:09:32+09:00"
     }
   }
 }
