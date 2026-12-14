@@ -6,10 +6,28 @@
     "fullName": "닥터조의 건강이야기",
     "handle": "@drjoshuacho",
     "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
-    "checkedAt": "2026-12-13T09:09:32+00:00",
+    "checkedAt": "2026-12-14T09:33:27+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-13T09:09:32+00:00",
+    "lastSuccessAt": "2026-12-14T09:33:27+00:00",
     "videos": [
+      {
+        "id": "ufAYF6HIJjo",
+        "title": "채소가 자라는 흙, 지금 괜찮을까?",
+        "url": "https://www.youtube.com/watch?v=ufAYF6HIJjo",
+        "publishedAt": "2026-12-14T02:30:40+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/ufAYF6HIJjo/hqdefault.jpg",
+        "model_checked_on": "2026-12-14",
+        "summary": {
+          "basis": "공개 자막 발췌 · FreeTranscriptAPI",
+          "points": [
+            "그리고 그 토양에서 자란 식물은 그 영양소들을 토양으로부터 흡수하게 돼 있죠."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=ufAYF6HIJjo",
+          "start_seconds": [
+            23
+          ]
+        }
+      },
       {
         "id": "DFyNnJiTFUk",
         "title": "아플 때는 영양소가 더 필요할까?",
@@ -143,25 +161,6 @@
           "context": "특정 집단의 관찰 결과로 LDL의 장기 위험을 배제할 수 없습니다. 2026년 미국 심장학계 지침은 LDL을 주요 치료 지표로 두고 전체 심혈관 위험에 따라 목표를 정합니다.",
           "context_url": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
         }
-      },
-      {
-        "id": "IgNwpx2I25A",
-        "title": "나이 들수록 영양소가 더 필요할까?",
-        "url": "https://www.youtube.com/watch?v=IgNwpx2I25A",
-        "publishedAt": "2026-12-09T02:30:16+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/IgNwpx2I25A/hqdefault.jpg",
-        "summary": {
-          "basis": "공개 자막 요약",
-          "points": [
-            "닥터조는 중년 이후 몸에서 합성하는 물질과 영양 요구량이 달라질 수 있다는 점을 보충제 논의의 출발점으로 삼습니다.",
-            "식사를 통해 얻는 영양을 먼저 살피고, 보충제가 실제로 도움이 될 상황을 따져 보자는 내용입니다. 특정 제품이나 용량을 제시하는 회차는 아닙니다."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=IgNwpx2I25A",
-          "start_seconds": [
-            0,
-            14
-          ]
-        }
       }
     ]
   },
@@ -172,9 +171,9 @@
     "fullName": "닥터쓰리 - 한미일의사의 쉬운 의학",
     "handle": "@doctor333",
     "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
-    "checkedAt": "2026-12-13T09:09:32+00:00",
+    "checkedAt": "2026-12-14T09:33:27+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-13T09:09:32+00:00",
+    "lastSuccessAt": "2026-12-14T09:33:27+00:00",
     "videos": [
       {
         "id": "2fvA4QhhDY4",
@@ -351,9 +350,9 @@
     "fullName": "닥터덕 Dr Duk",
     "handle": "@DrDuk",
     "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
-    "checkedAt": "2026-12-13T09:09:32+00:00",
+    "checkedAt": "2026-12-14T09:33:27+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-13T09:09:32+00:00",
+    "lastSuccessAt": "2026-12-14T09:33:27+00:00",
     "videos": [
       {
         "id": "WW2pQ84goBE",
