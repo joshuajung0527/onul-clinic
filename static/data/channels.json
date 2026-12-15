@@ -6,10 +6,45 @@
     "fullName": "닥터조의 건강이야기",
     "handle": "@drjoshuacho",
     "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
-    "checkedAt": "2026-12-14T09:33:27+00:00",
+    "checkedAt": "2026-12-15T15:28:49+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-14T09:33:27+00:00",
+    "lastSuccessAt": "2026-12-15T15:28:49+00:00",
     "videos": [
+      {
+        "id": "O3kOY2M7MBw",
+        "title": "굶어도 안 빠지던 곳, 림프가 막혀 있었습니다",
+        "url": "https://www.youtube.com/watch?v=O3kOY2M7MBw",
+        "publishedAt": "2026-12-15T09:30:29+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/O3kOY2M7MBw/hqdefault.jpg",
+        "model_checked_on": "2026-12-15",
+        "summary": {
+          "basis": "공개 자막 발췌",
+          "points": [
+            "그 이유는 미토콘드리아가 근육에 있기 때문에 그래요.",
+            "그래서 요렇게 해서 운동에 도움이 되는 거 저희가 이제 계속 오시면 함께 할 수 있어요."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=O3kOY2M7MBw",
+          "start_seconds": [
+            247,
+            294
+          ]
+        }
+      },
+      {
+        "id": "dTBqGOn1mJE",
+        "title": "영양 결핍 위험이 더 큰 사람은 누구일까?",
+        "url": "https://www.youtube.com/watch?v=dTBqGOn1mJE",
+        "publishedAt": "2026-12-15T02:30:09+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/dTBqGOn1mJE/hqdefault.jpg",
+        "model_checked_on": "2026-12-15",
+        "summary": {
+          "basis": "제작자 설명 발췌",
+          "points": [
+            "식사량과 생활 여건이 달라질 때 영양 부족 위험도 어떻게 달라질 수 있는지 살펴봅니다."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=dTBqGOn1mJE"
+        }
+      },
       {
         "id": "ufAYF6HIJjo",
         "title": "채소가 자라는 흙, 지금 괜찮을까?",
@@ -121,46 +156,6 @@
           ],
           "source_url": "https://www.youtube.com/watch?v=QsoCIypP5qg"
         }
-      },
-      {
-        "id": "-XavONfrgXs",
-        "title": "스트레스 받으면 왜 장이 나빠질까?",
-        "url": "https://www.youtube.com/watch?v=-XavONfrgXs",
-        "publishedAt": "2026-12-10T02:30:28+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/-XavONfrgXs/hqdefault.jpg",
-        "summary": {
-          "basis": "공개 자막 요약",
-          "points": [
-            "닥터조는 만성 스트레스와 장 불편을 연결하는 출발점으로 코르티솔을 듭니다. 스트레스가 지속되면 근육 단백질 분해가 촉진된다는 설명입니다.",
-            "이어 장 점막과 면역세포가 쓰는 아미노산인 글루타민에 주목합니다. 이 짧은 영상은 생리 기전을 설명하며 보충제의 효과를 시험한 결과를 제시하지는 않습니다."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=-XavONfrgXs",
-          "start_seconds": [
-            4,
-            15
-          ]
-        }
-      },
-      {
-        "id": "ISZwfigu5oY",
-        "title": "콜레스테롤 높으면 혈관 막힐까? LDL 272 vs 123 비교",
-        "url": "https://www.youtube.com/watch?v=ISZwfigu5oY",
-        "publishedAt": "2026-12-09T10:00:17+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/ISZwfigu5oY/hqdefault.jpg",
-        "summary": {
-          "basis": "공개 자막 요약",
-          "points": [
-            "닥터조는 저탄수화물 식사를 하면서 LDL이 크게 오른 사람 80명과 대조군 80명의 관상동맥 플라크를 비교한 연구를 소개합니다.",
-            "두 집단의 평균 LDL이 달랐어도 플라크 차이가 뚜렷하지 않았다는 결과를 근거로, 혈당·중성지방·염증 지표를 더 중시해야 한다는 견해를 제시합니다."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=ISZwfigu5oY",
-          "start_seconds": [
-            82,
-            103
-          ],
-          "context": "특정 집단의 관찰 결과로 LDL의 장기 위험을 배제할 수 없습니다. 2026년 미국 심장학계 지침은 LDL을 주요 치료 지표로 두고 전체 심혈관 위험에 따라 목표를 정합니다.",
-          "context_url": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
-        }
       }
     ]
   },
@@ -171,9 +166,9 @@
     "fullName": "닥터쓰리 - 한미일의사의 쉬운 의학",
     "handle": "@doctor333",
     "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
-    "checkedAt": "2026-12-14T09:33:27+00:00",
+    "checkedAt": "2026-12-15T15:28:49+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-14T09:33:27+00:00",
+    "lastSuccessAt": "2026-12-15T15:28:49+00:00",
     "videos": [
       {
         "id": "2fvA4QhhDY4",
@@ -350,10 +345,23 @@
     "fullName": "닥터덕 Dr Duk",
     "handle": "@DrDuk",
     "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
-    "checkedAt": "2026-12-14T09:33:27+00:00",
+    "checkedAt": "2026-12-15T15:28:49+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-14T09:33:27+00:00",
+    "lastSuccessAt": "2026-12-15T15:28:49+00:00",
     "videos": [
+      {
+        "id": "kiop8N4-V18",
+        "title": "항암제 선정 기준을 아십니까?",
+        "url": "https://www.youtube.com/watch?v=kiop8N4-V18",
+        "publishedAt": "2026-12-14T15:00:11+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/kiop8N4-V18/hqdefault.jpg",
+        "model_checked_on": "2026-12-15",
+        "summary": {
+          "basis": "요약 자료 미확보",
+          "points": [],
+          "source_url": "https://www.youtube.com/watch?v=kiop8N4-V18"
+        }
+      },
       {
         "id": "WW2pQ84goBE",
         "title": "암 #22: 주류의학과 대체의학의 끝나지 않는 전쟁",
@@ -500,29 +508,6 @@
           ],
           "context": "미국 국립의학도서관의 메드라인플러스는 일반 성인의 비타민 D 하루 상한을 4,000 IU로 안내합니다. 방송에서 제시한 양은 이 범위를 넘으며, 과량 복용은 신장결석이나 신장 손상을 일으킬 수 있습니다.",
           "context_url": "https://medlineplus.gov/ency/article/002405.htm"
-        }
-      },
-      {
-        "id": "6z5QH-hT6xk",
-        "title": "대사 질환 #18: 콜레스테롤 낮추는 영양제 3종",
-        "url": "https://www.youtube.com/watch?v=6z5QH-hT6xk",
-        "publishedAt": "2026-11-20T23:00:01+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/6z5QH-hT6xk/hqdefault.jpg",
-        "summary": {
-          "basis": "공개 자막 요약",
-          "points": [
-            "닥터덕은 첫 번째 보충제로 베르베린을 소개하고, 혈당과 콜레스테롤이 함께 높은 경우를 염두에 둔다고 설명합니다.",
-            "두 번째로 차전자피를 들며, 수용성 식이섬유가 장에서 담즙산이 다시 흡수되는 양을 줄이는 과정을 설명합니다.",
-            "세 번째로 오메가3를 소개하면서 LDL 수치를 직접 낮추려는 목적으로 설명하기는 어렵다고 말합니다."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=6z5QH-hT6xk",
-          "start_seconds": [
-            25,
-            168,
-            223
-          ],
-          "context": "미국심장협회는 일반 식이보충제를 콜레스테롤 저하 목적으로 권하지 않습니다. 일부 고중성지방혈증 환자에게 쓰는 처방용 오메가3는 시판 어유 보충제와 구분합니다.",
-          "context_url": "https://www.heart.org/-/media/Files/Health-Topics/Cholesterol/What-are-cholesterol-lowering-medications-english.pdf?rev=106856b0960f49a18c00fc7f8c9c4445"
         }
       }
     ]
