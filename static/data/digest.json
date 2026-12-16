@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T00:28:49+09:00",
+  "checked_at": "2026-12-16T18:32:04+09:00",
   "articles": [
     {
       "id": "43187774",
@@ -14,13 +14,13 @@
       "procedure_group": "레이저·IPL",
       "title_type": "자동번역",
       "note_type": "초록 발췌 · 자동번역",
-      "translation_key": "d3c032f782078191257ff1c55b5781957f1b550206f9cba9f077fb359dfb8422",
       "evidence": [
         {
           "label": "연구 결과",
           "text": "이상반응은 대부분 일시적이었으며(발적, 경미한 분비물, 가려움, 미세한 출혈), 양쪽 사이에 유의한 차이는 없었다."
         }
       ],
+      "translation_key": "d3c032f782078191257ff1c55b5781957f1b550206f9cba9f077fb359dfb8422",
       "translation_checked": true
     },
     {
@@ -1533,8 +1533,44 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-15T15:28:49+00:00",
+      "verified_at": "2026-12-16T09:32:04+00:00",
       "videos": [
+        {
+          "title": "남 험담에 맞장구, 쳐 줘야 할까?",
+          "url": "https://www.youtube.com/watch?v=M4IVFQvQg0g",
+          "published": "2026-12-16T09:30:30+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/M4IVFQvQg0g/hqdefault.jpg",
+          "id": "M4IVFQvQg0g",
+          "summary": {
+            "basis": "공개 자막 발췌",
+            "points": [
+              "표면적인 대화에만 머무르는 거는 어 호기심이 없거나 관심이 없거나 비판적인 사고를 못 한다는 신호예요.",
+              "험담은 지금 행복하지 않다는 신호일 수 있습니다."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=M4IVFQvQg0g",
+            "start_seconds": [
+              191,
+              440
+            ]
+          }
+        },
+        {
+          "title": "영양소는 우리 몸에서 무슨 일을 할까?",
+          "url": "https://www.youtube.com/watch?v=_TPY_KRqZTc",
+          "published": "2026-12-16T02:30:28+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/_TPY_KRqZTc/hqdefault.jpg",
+          "id": "_TPY_KRqZTc",
+          "summary": {
+            "basis": "공개 자막 발췌",
+            "points": [
+              "뭐 때로는 신호로 작용하기도 하지만 비타민, 미네랄, 아미노산, 필수, 지방산 요런 것들을 포함하는데 아주 우리 몸이 기본적인 어 빌딩 블락이에요."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=_TPY_KRqZTc",
+            "start_seconds": [
+              7
+            ]
+          }
+        },
         {
           "title": "굶어도 안 빠지던 곳, 림프가 막혀 있었습니다",
           "url": "https://www.youtube.com/watch?v=O3kOY2M7MBw",
@@ -1561,9 +1597,12 @@
           "thumbnail": "https://i.ytimg.com/vi/dTBqGOn1mJE/hqdefault.jpg",
           "id": "dTBqGOn1mJE",
           "summary": {
-            "basis": "제작자 설명 발췌",
+            "basis": "공개 자막 자동 요약",
             "points": [
-              "식사량과 생활 여건이 달라질 때 영양 부족 위험도 어떻게 달라질 수 있는지 살펴봅니다."
+              "고령자의 비타민 B1 및 D 부족 가능성을 소개합니다."
+            ],
+            "start_seconds": [
+              0
             ],
             "source_url": "https://www.youtube.com/watch?v=dTBqGOn1mJE"
           }
@@ -1639,40 +1678,6 @@
               142
             ]
           }
-        },
-        {
-          "title": "스트레스 받으면 아연·셀레늄도 더 필요할까?",
-          "url": "https://www.youtube.com/watch?v=Jo0l_NAFsYE",
-          "published": "2026-12-12T00:30:15+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/Jo0l_NAFsYE/hqdefault.jpg",
-          "id": "Jo0l_NAFsYE",
-          "summary": {
-            "basis": "공개 자막 자동 요약 · FreeTranscriptAPI",
-            "points": [
-              "스트레스 시점에서 오메가 3의 소비가 증가한다고 설명합니다."
-            ],
-            "start_seconds": [
-              24
-            ],
-            "source_url": "https://www.youtube.com/watch?v=Jo0l_NAFsYE"
-          }
-        },
-        {
-          "title": "양파의 좋은 성분, 캡슐에 다 담길까?",
-          "url": "https://www.youtube.com/watch?v=QsoCIypP5qg",
-          "published": "2026-12-11T02:30:10+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/QsoCIypP5qg/hqdefault.jpg",
-          "id": "QsoCIypP5qg",
-          "summary": {
-            "basis": "공개 자막 자동 요약 · FreeTranscriptAPI",
-            "points": [
-              "자연에서 영양소를 함께 섭취하는 방식이 몸에 더 적합하다고 설명합니다."
-            ],
-            "start_seconds": [
-              5
-            ],
-            "source_url": "https://www.youtube.com/watch?v=QsoCIypP5qg"
-          }
         }
       ]
     },
@@ -1682,7 +1687,7 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-15T15:28:49+00:00",
+      "verified_at": "2026-12-16T09:32:04+00:00",
       "videos": [
         {
           "title": "마운자로·오젬픽 결제하기 전 \"딱 10분만\" 보세요. 충격적 반전 있습니다 (이영훈, 닥터조 3부)",
@@ -1858,7 +1863,7 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-15T15:28:49+00:00",
+      "verified_at": "2026-12-16T09:32:04+00:00",
       "videos": [
         {
           "title": "항암제 선정 기준을 아십니까?",
@@ -2025,15 +2030,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-16T00:28:49+09:00"
+      "verified_at": "2026-12-16T18:32:04+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-15T15:28:49+00:00"
+      "verified_at": "2026-12-16T09:32:04+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-16T00:28:49+09:00"
+      "verified_at": "2026-12-16T18:32:04+09:00"
     }
   }
 }

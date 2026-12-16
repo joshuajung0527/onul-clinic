@@ -6,10 +6,48 @@
     "fullName": "닥터조의 건강이야기",
     "handle": "@drjoshuacho",
     "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
-    "checkedAt": "2026-12-15T15:28:49+00:00",
+    "checkedAt": "2026-12-16T09:32:04+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-15T15:28:49+00:00",
+    "lastSuccessAt": "2026-12-16T09:32:04+00:00",
     "videos": [
+      {
+        "id": "M4IVFQvQg0g",
+        "title": "남 험담에 맞장구, 쳐 줘야 할까?",
+        "url": "https://www.youtube.com/watch?v=M4IVFQvQg0g",
+        "publishedAt": "2026-12-16T09:30:30+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/M4IVFQvQg0g/hqdefault.jpg",
+        "model_checked_on": "2026-12-16",
+        "summary": {
+          "basis": "공개 자막 발췌",
+          "points": [
+            "표면적인 대화에만 머무르는 거는 어 호기심이 없거나 관심이 없거나 비판적인 사고를 못 한다는 신호예요.",
+            "험담은 지금 행복하지 않다는 신호일 수 있습니다."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=M4IVFQvQg0g",
+          "start_seconds": [
+            191,
+            440
+          ]
+        }
+      },
+      {
+        "id": "_TPY_KRqZTc",
+        "title": "영양소는 우리 몸에서 무슨 일을 할까?",
+        "url": "https://www.youtube.com/watch?v=_TPY_KRqZTc",
+        "publishedAt": "2026-12-16T02:30:28+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/_TPY_KRqZTc/hqdefault.jpg",
+        "model_checked_on": "2026-12-16",
+        "summary": {
+          "basis": "공개 자막 발췌",
+          "points": [
+            "뭐 때로는 신호로 작용하기도 하지만 비타민, 미네랄, 아미노산, 필수, 지방산 요런 것들을 포함하는데 아주 우리 몸이 기본적인 어 빌딩 블락이에요."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=_TPY_KRqZTc",
+          "start_seconds": [
+            7
+          ]
+        }
+      },
       {
         "id": "O3kOY2M7MBw",
         "title": "굶어도 안 빠지던 곳, 림프가 막혀 있었습니다",
@@ -36,11 +74,14 @@
         "url": "https://www.youtube.com/watch?v=dTBqGOn1mJE",
         "publishedAt": "2026-12-15T02:30:09+00:00",
         "thumbnail": "https://i.ytimg.com/vi/dTBqGOn1mJE/hqdefault.jpg",
-        "model_checked_on": "2026-12-15",
+        "model_checked_on": "2026-12-16",
         "summary": {
-          "basis": "제작자 설명 발췌",
+          "basis": "공개 자막 자동 요약",
           "points": [
-            "식사량과 생활 여건이 달라질 때 영양 부족 위험도 어떻게 달라질 수 있는지 살펴봅니다."
+            "고령자의 비타민 B1 및 D 부족 가능성을 소개합니다."
+          ],
+          "start_seconds": [
+            0
           ],
           "source_url": "https://www.youtube.com/watch?v=dTBqGOn1mJE"
         }
@@ -120,42 +161,6 @@
             142
           ]
         }
-      },
-      {
-        "id": "Jo0l_NAFsYE",
-        "title": "스트레스 받으면 아연·셀레늄도 더 필요할까?",
-        "url": "https://www.youtube.com/watch?v=Jo0l_NAFsYE",
-        "publishedAt": "2026-12-12T00:30:15+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/Jo0l_NAFsYE/hqdefault.jpg",
-        "model_checked_on": "2026-12-12",
-        "summary": {
-          "basis": "공개 자막 자동 요약 · FreeTranscriptAPI",
-          "points": [
-            "스트레스 시점에서 오메가 3의 소비가 증가한다고 설명합니다."
-          ],
-          "start_seconds": [
-            24
-          ],
-          "source_url": "https://www.youtube.com/watch?v=Jo0l_NAFsYE"
-        }
-      },
-      {
-        "id": "QsoCIypP5qg",
-        "title": "양파의 좋은 성분, 캡슐에 다 담길까?",
-        "url": "https://www.youtube.com/watch?v=QsoCIypP5qg",
-        "publishedAt": "2026-12-11T02:30:10+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/QsoCIypP5qg/hqdefault.jpg",
-        "model_checked_on": "2026-12-12",
-        "summary": {
-          "basis": "공개 자막 자동 요약 · FreeTranscriptAPI",
-          "points": [
-            "자연에서 영양소를 함께 섭취하는 방식이 몸에 더 적합하다고 설명합니다."
-          ],
-          "start_seconds": [
-            5
-          ],
-          "source_url": "https://www.youtube.com/watch?v=QsoCIypP5qg"
-        }
       }
     ]
   },
@@ -166,9 +171,9 @@
     "fullName": "닥터쓰리 - 한미일의사의 쉬운 의학",
     "handle": "@doctor333",
     "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
-    "checkedAt": "2026-12-15T15:28:49+00:00",
+    "checkedAt": "2026-12-16T09:32:04+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-15T15:28:49+00:00",
+    "lastSuccessAt": "2026-12-16T09:32:04+00:00",
     "videos": [
       {
         "id": "2fvA4QhhDY4",
@@ -345,9 +350,9 @@
     "fullName": "닥터덕 Dr Duk",
     "handle": "@DrDuk",
     "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
-    "checkedAt": "2026-12-15T15:28:49+00:00",
+    "checkedAt": "2026-12-16T09:32:04+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-15T15:28:49+00:00",
+    "lastSuccessAt": "2026-12-16T09:32:04+00:00",
     "videos": [
       {
         "id": "kiop8N4-V18",
@@ -355,7 +360,7 @@
         "url": "https://www.youtube.com/watch?v=kiop8N4-V18",
         "publishedAt": "2026-12-14T15:00:11+00:00",
         "thumbnail": "https://i.ytimg.com/vi/kiop8N4-V18/hqdefault.jpg",
-        "model_checked_on": "2026-12-15",
+        "model_checked_on": "2026-12-16",
         "summary": {
           "basis": "요약 자료 미확보",
           "points": [],
