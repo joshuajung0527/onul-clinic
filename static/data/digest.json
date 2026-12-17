@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T18:32:04+09:00",
+  "checked_at": "2026-12-17T10:48:50+09:00",
   "articles": [
     {
       "id": "43187774",
@@ -162,6 +162,28 @@
       ],
       "title_type": "편집 제목",
       "note_type": "초록 요약"
+    },
+    {
+      "id": "43195204",
+      "title": "Clinical trial using laser speckle contrast imaging on the scar inhibitory effect of tranilast after thyroidectomy: a randomized, double-blind, placebo-controlled trial.",
+      "title_ko": "갑상선 절제술 후 트란일라스트의 흉터 억제 효과에 대한 레이저 스펙레l 콘트라스트 영상을 이용한 임상 시험: 무작위, 이중 맹검, 위약 통제 시험.",
+      "topic": "레이저 치료",
+      "study_type": "무작위 연구",
+      "journal": "Ann Surg Treat Res",
+      "published": "2026-12-07",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43195204&rettype=abstract&retmode=text",
+      "reading_note": "반면, 대조군에서는 수술 후 9개월 후 혈류가 증가했습니다.",
+      "procedure_group": "레이저·IPL",
+      "title_type": "자동번역",
+      "note_type": "초록 발췌 · 자동번역",
+      "translation_key": "2a9e335b0903ffc19a767459e2b4a34ecc5cbaedb434af292aaba604f7eafb79",
+      "evidence": [
+        {
+          "label": "연구 결과",
+          "text": "반면, 대조군에서는 수술 후 9개월 후 혈류가 증가했습니다."
+        }
+      ],
+      "translation_checked": true
     },
     {
       "id": "43144531",
@@ -490,34 +512,6 @@
         {
           "label": "읽을 때 유의할 점",
           "text": "한 제품을 사용한 단일군 연구여서 다른 필러와의 효과 차이는 판단하기 어렵습니다."
-        }
-      ],
-      "title_type": "편집 제목",
-      "note_type": "초록 요약"
-    },
-    {
-      "id": "43115208",
-      "title": "Flat optic versus diffractive lens array for 755-nm picosecond laser treatment of melasma-associated photoaging: a randomized split-face trial in Chinese women.",
-      "title_ko": "기미가 있는 중국 여성에서 피코초 레이저 광학계 두 방식 비교",
-      "topic": "레이저 치료",
-      "study_type": "무작위 얼굴 좌우 비교 연구",
-      "journal": "Front Med (Lausanne)",
-      "published": "2026-11-16",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43115208&rettype=abstract&retmode=text",
-      "reading_note": "염증 후 색소침착은 평면 광학계 쪽 35.9%, 회절 렌즈 쪽 60.3%였습니다. 장기 효과의 유의한 차이는 관찰되지 않았습니다. 같은 환자 내에서 두 광학계를 비교한 결과입니다. 다른 피부형이나 다른 장비에 같은 발생률을 적용하기 어렵습니다.",
-      "procedure_group": "레이저·IPL",
-      "evidence": [
-        {
-          "label": "연구 대상",
-          "text": "기미와 광노화가 함께 있는 피부형 III~IV 중국 여성 80명을 등록했고 78명이 추적을 마쳤습니다."
-        },
-        {
-          "label": "연구 결과",
-          "text": "염증 후 색소침착은 평면 광학계 쪽 35.9%, 회절 렌즈 쪽 60.3%였습니다. 장기 효과의 유의한 차이는 관찰되지 않았습니다."
-        },
-        {
-          "label": "읽을 때 유의할 점",
-          "text": "같은 환자 내에서 두 광학계를 비교한 결과입니다. 다른 피부형이나 다른 장비에 같은 발생률을 적용하기 어렵습니다."
         }
       ],
       "title_type": "편집 제목",
@@ -888,6 +882,28 @@
       "note_type": "초록 요약"
     },
     {
+      "id": "42969753",
+      "title": "Multimodal Scar Prevention Using Botulinum Toxin Type A, Fractional CO2 Laser, and Topical Silicone: A Randomized Split-Scar Clinical Trial.",
+      "title_ko": "흉터 · 이산화탄소 레이저",
+      "topic": "미용 시술",
+      "study_type": "무작위 연구",
+      "journal": "Aesthet Surg J",
+      "published": "2026-11-02",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42969753&rettype=abstract&retmode=text",
+      "reading_note": "모든 그룹이 시간이 지날수록 향상되었습니다 (모두 P < .001).",
+      "procedure_group": "보툴리눔 톡신",
+      "title_type": "주제어",
+      "note_type": "초록 발췌 · 자동번역",
+      "evidence": [
+        {
+          "label": "연구 결과",
+          "text": "모든 그룹이 시간이 지날수록 향상되었습니다 (모두 P < .001)."
+        }
+      ],
+      "translation_key": "0a3a1480f7d0a3691befb2b3f5e06c66c1881445ff35133f82c4b6bf82631dda",
+      "translation_checked": true
+    },
+    {
       "id": "43000194",
       "title": "Clinical Evaluation of Apple-Derived Exosome After Microneedling for Facial Rejuvenation: A Prospective Split-Face Self-Controlled Study.",
       "title_ko": "마이크로니들링 후 사과 유래 엑소좀 제제, 식염수와 비교한 12주 연구",
@@ -1206,34 +1222,6 @@
       "translation_checked": true
     },
     {
-      "id": "42420660",
-      "title": "Association of AbobotulinumtoxinA and Skinbooster for Periorbital Wrinkles: A Randomized, Controlled, Double-Blind, Split-Face Study.",
-      "title_ko": "눈가 주름에 히알루론산 병용, 환자 평가와 근전도 결과",
-      "topic": "미용 시술",
-      "study_type": "무작위 이중눈가림 얼굴 좌우 비교 시험",
-      "journal": "Aesthetic Plast Surg",
-      "published": "2026-07-08",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42420660&rettype=abstract&retmode=text",
-      "reading_note": "눈가 주름이 있는 여성 24명에서 톡신에 히알루론산을 추가한 쪽의 3·6개월 주름 점수가 더 좋았습니다. 근전도 변화에는 두 쪽의 차이가 없었습니다.",
-      "procedure_group": "보툴리눔 톡신",
-      "evidence": [
-        {
-          "label": "연구 대상",
-          "text": "브라질 여성 24명의 양쪽 눈가에 아보보툴리눔톡신A를 사용하고, 한쪽에는 히알루론산을 추가하고 다른 쪽에는 모의 시술을 했습니다."
-        },
-        {
-          "label": "연구 결과",
-          "text": "환자가 평가한 눈가 주름과 피부결은 3개월과 6개월에 병용 쪽이 더 좋았습니다. 만족도는 양쪽 모두 높아졌고 3개월에는 병용 쪽이 더 높았습니다."
-        },
-        {
-          "label": "읽을 때 유의할 점",
-          "text": "특정 제제를 사용한 여성 24명의 비교입니다. 주름에 대한 주관적 개선을 근육 활동 차이로 해석하기는 어렵습니다."
-        }
-      ],
-      "title_type": "편집 제목",
-      "note_type": "초록 요약"
-    },
-    {
       "id": "42324392",
       "title": "Microneedling with Topical Insulin Versus Microneedling with Platelet-rich Plasma for Post-Acne Scars: A Systematic Review and Meta-Analysis with Trial Sequential Analysis.",
       "title_ko": "여드름 흉터 미세침 병용 요법, 반응률과 흉터 점수의 차이",
@@ -1376,14 +1364,6 @@
   ],
   "tips": [
     {
-      "id": "compare-sodium",
-      "topic": "식생활",
-      "title": "장을 볼 때 같은 식품의 나트륨을 비교해 보세요",
-      "body": "가공식품을 고를 때는 같은 양을 기준으로 나트륨 함량을 비교해 보세요. 국이나 찌개를 먹을 때 건더기 위주로 먹는 것도 평소 염분을 줄이는 방법입니다.",
-      "source": "질병관리청 국가건강정보포털",
-      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6855"
-    },
-    {
       "id": "fruit-and-vegetables",
       "topic": "식생활",
       "title": "오늘 식탁에 채소 한 접시를 더해 보세요",
@@ -1430,6 +1410,14 @@
       "body": "미국 질병통제예방센터는 매일 비슷한 시간에 잠들고 일어나는 습관을 권합니다. 취침 30분 전에는 휴대전화와 TV를 끄고, 침실을 조용하고 시원하게 정리해 보세요.",
       "source": "미국 질병통제예방센터 · CDC",
       "url": "https://www.cdc.gov/sleep/about/"
+    },
+    {
+      "id": "compare-sodium",
+      "topic": "식생활",
+      "title": "장을 볼 때 같은 식품의 나트륨을 비교해 보세요",
+      "body": "가공식품을 고를 때는 같은 양을 기준으로 나트륨 함량을 비교해 보세요. 국이나 찌개를 먹을 때 건더기 위주로 먹는 것도 평소 염분을 줄이는 방법입니다.",
+      "source": "질병관리청 국가건강정보포털",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6855"
     }
   ],
   "health_readings": [
@@ -1533,10 +1521,29 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-16T09:32:04+00:00",
+      "verified_at": "2026-12-17T01:48:50+00:00",
       "videos": [
         {
-          "title": "남 험담에 맞장구, 쳐 줘야 할까?",
+          "title": "스트레스가 많으면 비타민 B가 더 필요할까?",
+          "url": "https://www.youtube.com/watch?v=SdWst0XTQxg",
+          "published": "2026-12-16T22:30:11+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/SdWst0XTQxg/hqdefault.jpg",
+          "id": "SdWst0XTQxg",
+          "summary": {
+            "basis": "공개 자막 발췌",
+            "points": [
+              "특히 비타민 B5이 판텐 같은 경우는 별명이 항 스트레스 비타민일 정도로 부신 호르몬을 합성하는데 중요합니다.",
+              "비타민 B6 같은 경우도 세르토닌, 가바, 도파민 생성이 필수적이잖아요."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=SdWst0XTQxg",
+            "start_seconds": [
+              9,
+              26
+            ]
+          }
+        },
+        {
+          "title": "뒷담화에 맞장구치는 순간, 내가 다음 타깃이 됩니다",
           "url": "https://www.youtube.com/watch?v=M4IVFQvQg0g",
           "published": "2026-12-16T09:30:30+00:00",
           "thumbnail": "https://i.ytimg.com/vi/M4IVFQvQg0g/hqdefault.jpg",
@@ -1659,25 +1666,6 @@
               0
             ]
           }
-        },
-        {
-          "title": "비타민 C, 소변으로 나가면 돈 낭비일까? | 이왕재 교수와 닥터조의 메가도스 Q&A",
-          "url": "https://www.youtube.com/watch?v=aBlrxuFOXKQ",
-          "published": "2026-12-12T09:26:21+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/aBlrxuFOXKQ/hqdefault.jpg",
-          "id": "aBlrxuFOXKQ",
-          "summary": {
-            "basis": "공개 자막 발췌 · FreeTranscriptAPI",
-            "points": [
-              "이 비타민 c가 자기 역할을 하는 곳은 혈액에서가 아니라 세포 안쪽입니다.",
-              "그 혈액의 비타민 c 농도는 낮은 편이고 세포 속의 농도는 10배 정도가 더 높아요."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=aBlrxuFOXKQ",
-            "start_seconds": [
-              137,
-              142
-            ]
-          }
         }
       ]
     },
@@ -1687,7 +1675,7 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-16T09:32:04+00:00",
+      "verified_at": "2026-12-17T01:48:50+00:00",
       "videos": [
         {
           "title": "마운자로·오젬픽 결제하기 전 \"딱 10분만\" 보세요. 충격적 반전 있습니다 (이영훈, 닥터조 3부)",
@@ -1863,7 +1851,7 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-16T09:32:04+00:00",
+      "verified_at": "2026-12-17T01:48:50+00:00",
       "videos": [
         {
           "title": "항암제 선정 기준을 아십니까?",
@@ -2030,15 +2018,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-16T18:32:04+09:00"
+      "verified_at": "2026-12-17T10:48:50+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-16T09:32:04+00:00"
+      "verified_at": "2026-12-17T01:48:50+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-16T18:32:04+09:00"
+      "verified_at": "2026-12-17T10:48:50+09:00"
     }
   }
 }

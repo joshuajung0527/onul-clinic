@@ -6,13 +6,33 @@
     "fullName": "닥터조의 건강이야기",
     "handle": "@drjoshuacho",
     "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
-    "checkedAt": "2026-12-16T09:32:04+00:00",
+    "checkedAt": "2026-12-17T01:48:50+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-16T09:32:04+00:00",
+    "lastSuccessAt": "2026-12-17T01:48:50+00:00",
     "videos": [
       {
+        "id": "SdWst0XTQxg",
+        "title": "스트레스가 많으면 비타민 B가 더 필요할까?",
+        "url": "https://www.youtube.com/watch?v=SdWst0XTQxg",
+        "publishedAt": "2026-12-16T22:30:11+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/SdWst0XTQxg/hqdefault.jpg",
+        "model_checked_on": "2026-12-17",
+        "summary": {
+          "basis": "공개 자막 발췌",
+          "points": [
+            "특히 비타민 B5이 판텐 같은 경우는 별명이 항 스트레스 비타민일 정도로 부신 호르몬을 합성하는데 중요합니다.",
+            "비타민 B6 같은 경우도 세르토닌, 가바, 도파민 생성이 필수적이잖아요."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=SdWst0XTQxg",
+          "start_seconds": [
+            9,
+            26
+          ]
+        }
+      },
+      {
         "id": "M4IVFQvQg0g",
-        "title": "남 험담에 맞장구, 쳐 줘야 할까?",
+        "title": "뒷담화에 맞장구치는 순간, 내가 다음 타깃이 됩니다",
         "url": "https://www.youtube.com/watch?v=M4IVFQvQg0g",
         "publishedAt": "2026-12-16T09:30:30+00:00",
         "thumbnail": "https://i.ytimg.com/vi/M4IVFQvQg0g/hqdefault.jpg",
@@ -141,26 +161,6 @@
             0
           ]
         }
-      },
-      {
-        "id": "aBlrxuFOXKQ",
-        "title": "비타민 C, 소변으로 나가면 돈 낭비일까? | 이왕재 교수와 닥터조의 메가도스 Q&A",
-        "url": "https://www.youtube.com/watch?v=aBlrxuFOXKQ",
-        "publishedAt": "2026-12-12T09:26:21+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/aBlrxuFOXKQ/hqdefault.jpg",
-        "model_checked_on": "2026-12-12",
-        "summary": {
-          "basis": "공개 자막 발췌 · FreeTranscriptAPI",
-          "points": [
-            "이 비타민 c가 자기 역할을 하는 곳은 혈액에서가 아니라 세포 안쪽입니다.",
-            "그 혈액의 비타민 c 농도는 낮은 편이고 세포 속의 농도는 10배 정도가 더 높아요."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=aBlrxuFOXKQ",
-          "start_seconds": [
-            137,
-            142
-          ]
-        }
       }
     ]
   },
@@ -171,9 +171,9 @@
     "fullName": "닥터쓰리 - 한미일의사의 쉬운 의학",
     "handle": "@doctor333",
     "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
-    "checkedAt": "2026-12-16T09:32:04+00:00",
+    "checkedAt": "2026-12-17T01:48:50+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-16T09:32:04+00:00",
+    "lastSuccessAt": "2026-12-17T01:48:50+00:00",
     "videos": [
       {
         "id": "2fvA4QhhDY4",
@@ -350,9 +350,9 @@
     "fullName": "닥터덕 Dr Duk",
     "handle": "@DrDuk",
     "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
-    "checkedAt": "2026-12-16T09:32:04+00:00",
+    "checkedAt": "2026-12-17T01:48:50+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-16T09:32:04+00:00",
+    "lastSuccessAt": "2026-12-17T01:48:50+00:00",
     "videos": [
       {
         "id": "kiop8N4-V18",
@@ -360,7 +360,7 @@
         "url": "https://www.youtube.com/watch?v=kiop8N4-V18",
         "publishedAt": "2026-12-14T15:00:11+00:00",
         "thumbnail": "https://i.ytimg.com/vi/kiop8N4-V18/hqdefault.jpg",
-        "model_checked_on": "2026-12-16",
+        "model_checked_on": "2026-12-17",
         "summary": {
           "basis": "요약 자료 미확보",
           "points": [],
