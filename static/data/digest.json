@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T10:48:50+09:00",
+  "checked_at": "2026-12-18T09:40:36+09:00",
   "articles": [
     {
       "id": "43187774",
@@ -176,13 +176,13 @@
       "procedure_group": "레이저·IPL",
       "title_type": "자동번역",
       "note_type": "초록 발췌 · 자동번역",
-      "translation_key": "2a9e335b0903ffc19a767459e2b4a34ecc5cbaedb434af292aaba604f7eafb79",
       "evidence": [
         {
           "label": "연구 결과",
           "text": "반면, 대조군에서는 수술 후 9개월 후 혈류가 증가했습니다."
         }
       ],
+      "translation_key": "2a9e335b0903ffc19a767459e2b4a34ecc5cbaedb434af292aaba604f7eafb79",
       "translation_checked": true
     },
     {
@@ -1364,14 +1364,6 @@
   ],
   "tips": [
     {
-      "id": "fruit-and-vegetables",
-      "topic": "식생활",
-      "title": "오늘 식탁에 채소 한 접시를 더해 보세요",
-      "body": "세계보건기구는 성인에게 하루 과일과 채소를 합해 400g 이상 섭취하도록 권합니다. 평소 먹는 끼니에 채소 반찬을 더하거나 간식으로 과일을 골라 보세요.",
-      "source": "세계보건기구 · WHO",
-      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
-    },
-    {
       "id": "weekly-activity",
       "topic": "신체활동",
       "title": "한 주 동안 걸을 시간을 미리 나눠 두세요",
@@ -1418,6 +1410,14 @@
       "body": "가공식품을 고를 때는 같은 양을 기준으로 나트륨 함량을 비교해 보세요. 국이나 찌개를 먹을 때 건더기 위주로 먹는 것도 평소 염분을 줄이는 방법입니다.",
       "source": "질병관리청 국가건강정보포털",
       "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6855"
+    },
+    {
+      "id": "fruit-and-vegetables",
+      "topic": "식생활",
+      "title": "오늘 식탁에 채소 한 접시를 더해 보세요",
+      "body": "세계보건기구는 성인에게 하루 과일과 채소를 합해 400g 이상 섭취하도록 권합니다. 평소 먹는 끼니에 채소 반찬을 더하거나 간식으로 과일을 골라 보세요.",
+      "source": "세계보건기구 · WHO",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
     }
   ],
   "health_readings": [
@@ -1521,8 +1521,20 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-17T01:48:50+00:00",
+      "verified_at": "2026-12-18T00:40:36+00:00",
       "videos": [
+        {
+          "title": "산삼 성분만 뽑아 먹으면 산삼과 같을까?",
+          "url": "https://www.youtube.com/watch?v=99M_zwwpo8w",
+          "published": "2026-12-17T22:30:24+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/99M_zwwpo8w/hqdefault.jpg",
+          "id": "99M_zwwpo8w",
+          "summary": {
+            "basis": "요약 자료 미확보",
+            "points": [],
+            "source_url": "https://www.youtube.com/watch?v=99M_zwwpo8w"
+          }
+        },
         {
           "title": "스트레스가 많으면 비타민 B가 더 필요할까?",
           "url": "https://www.youtube.com/watch?v=SdWst0XTQxg",
@@ -1649,23 +1661,6 @@
               26
             ]
           }
-        },
-        {
-          "title": "마트 채소, 영양소는 얼마나 남았을까?",
-          "url": "https://www.youtube.com/watch?v=ZXeQU1IJ9Lo",
-          "published": "2026-12-13T00:30:19+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/ZXeQU1IJ9Lo/hqdefault.jpg",
-          "id": "ZXeQU1IJ9Lo",
-          "summary": {
-            "basis": "공개 자막 발췌",
-            "points": [
-              "식물을 땅에서 수확하는 순간부터 영양소는 감소하기 시작하는데 뿌리가 끊어지면은 감소하는 거예요."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=ZXeQU1IJ9Lo",
-            "start_seconds": [
-              0
-            ]
-          }
         }
       ]
     },
@@ -1675,7 +1670,7 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-17T01:48:50+00:00",
+      "verified_at": "2026-12-18T00:40:36+00:00",
       "videos": [
         {
           "title": "마운자로·오젬픽 결제하기 전 \"딱 10분만\" 보세요. 충격적 반전 있습니다 (이영훈, 닥터조 3부)",
@@ -1851,7 +1846,7 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-17T01:48:50+00:00",
+      "verified_at": "2026-12-18T00:40:36+00:00",
       "videos": [
         {
           "title": "항암제 선정 기준을 아십니까?",
@@ -2018,15 +2013,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-17T10:48:50+09:00"
+      "verified_at": "2026-12-18T09:40:36+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-17T01:48:50+00:00"
+      "verified_at": "2026-12-18T00:40:36+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-17T10:48:50+09:00"
+      "verified_at": "2026-12-18T09:40:36+09:00"
     }
   }
 }

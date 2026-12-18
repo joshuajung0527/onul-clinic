@@ -6,10 +6,23 @@
     "fullName": "닥터조의 건강이야기",
     "handle": "@drjoshuacho",
     "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
-    "checkedAt": "2026-12-17T01:48:50+00:00",
+    "checkedAt": "2026-12-18T00:40:36+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-17T01:48:50+00:00",
+    "lastSuccessAt": "2026-12-18T00:40:36+00:00",
     "videos": [
+      {
+        "id": "99M_zwwpo8w",
+        "title": "산삼 성분만 뽑아 먹으면 산삼과 같을까?",
+        "url": "https://www.youtube.com/watch?v=99M_zwwpo8w",
+        "publishedAt": "2026-12-17T22:30:24+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/99M_zwwpo8w/hqdefault.jpg",
+        "model_checked_on": "2026-12-18",
+        "summary": {
+          "basis": "요약 자료 미확보",
+          "points": [],
+          "source_url": "https://www.youtube.com/watch?v=99M_zwwpo8w"
+        }
+      },
       {
         "id": "SdWst0XTQxg",
         "title": "스트레스가 많으면 비타민 B가 더 필요할까?",
@@ -143,24 +156,6 @@
             26
           ]
         }
-      },
-      {
-        "id": "ZXeQU1IJ9Lo",
-        "title": "마트 채소, 영양소는 얼마나 남았을까?",
-        "url": "https://www.youtube.com/watch?v=ZXeQU1IJ9Lo",
-        "publishedAt": "2026-12-13T00:30:19+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/ZXeQU1IJ9Lo/hqdefault.jpg",
-        "model_checked_on": "2026-12-13",
-        "summary": {
-          "basis": "공개 자막 발췌",
-          "points": [
-            "식물을 땅에서 수확하는 순간부터 영양소는 감소하기 시작하는데 뿌리가 끊어지면은 감소하는 거예요."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=ZXeQU1IJ9Lo",
-          "start_seconds": [
-            0
-          ]
-        }
       }
     ]
   },
@@ -171,9 +166,9 @@
     "fullName": "닥터쓰리 - 한미일의사의 쉬운 의학",
     "handle": "@doctor333",
     "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
-    "checkedAt": "2026-12-17T01:48:50+00:00",
+    "checkedAt": "2026-12-18T00:40:36+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-17T01:48:50+00:00",
+    "lastSuccessAt": "2026-12-18T00:40:36+00:00",
     "videos": [
       {
         "id": "2fvA4QhhDY4",
@@ -350,9 +345,9 @@
     "fullName": "닥터덕 Dr Duk",
     "handle": "@DrDuk",
     "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
-    "checkedAt": "2026-12-17T01:48:50+00:00",
+    "checkedAt": "2026-12-18T00:40:36+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-17T01:48:50+00:00",
+    "lastSuccessAt": "2026-12-18T00:40:36+00:00",
     "videos": [
       {
         "id": "kiop8N4-V18",
@@ -360,7 +355,7 @@
         "url": "https://www.youtube.com/watch?v=kiop8N4-V18",
         "publishedAt": "2026-12-14T15:00:11+00:00",
         "thumbnail": "https://i.ytimg.com/vi/kiop8N4-V18/hqdefault.jpg",
-        "model_checked_on": "2026-12-17",
+        "model_checked_on": "2026-12-18",
         "summary": {
           "basis": "요약 자료 미확보",
           "points": [],
