@@ -6,17 +6,30 @@
     "fullName": "닥터조의 건강이야기",
     "handle": "@drjoshuacho",
     "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
-    "checkedAt": "2026-12-18T00:40:36+00:00",
+    "checkedAt": "2026-12-19T00:34:32+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-18T00:40:36+00:00",
+    "lastSuccessAt": "2026-12-19T00:34:32+00:00",
     "videos": [
+      {
+        "id": "c5Ixzsc56J4",
+        "title": "예쁘고 오래 가는 과일, 영양도 좋을까?",
+        "url": "https://www.youtube.com/watch?v=c5Ixzsc56J4",
+        "publishedAt": "2026-12-18T02:30:06+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/c5Ixzsc56J4/hqdefault.jpg",
+        "model_checked_on": "2026-12-19",
+        "summary": {
+          "basis": "요약 자료 미확보",
+          "points": [],
+          "source_url": "https://www.youtube.com/watch?v=c5Ixzsc56J4"
+        }
+      },
       {
         "id": "99M_zwwpo8w",
         "title": "산삼 성분만 뽑아 먹으면 산삼과 같을까?",
         "url": "https://www.youtube.com/watch?v=99M_zwwpo8w",
         "publishedAt": "2026-12-17T22:30:24+00:00",
         "thumbnail": "https://i.ytimg.com/vi/99M_zwwpo8w/hqdefault.jpg",
-        "model_checked_on": "2026-12-18",
+        "model_checked_on": "2026-12-19",
         "summary": {
           "basis": "요약 자료 미확보",
           "points": [],
@@ -136,26 +149,6 @@
             23
           ]
         }
-      },
-      {
-        "id": "DFyNnJiTFUk",
-        "title": "아플 때는 영양소가 더 필요할까?",
-        "url": "https://www.youtube.com/watch?v=DFyNnJiTFUk",
-        "publishedAt": "2026-12-13T04:00:29+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/DFyNnJiTFUk/hqdefault.jpg",
-        "model_checked_on": "2026-12-13",
-        "summary": {
-          "basis": "공개 자막 발췌",
-          "points": [
-            "열명 중에네 명은 두 가지 이상의 만성 질환을 가지고 만성 질환은 영양소에 대한 필요을 증가시킵니다.",
-            "감염되면 비타민 C 우구량이 증가하는 걸 예로 둘 수 있죠."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=DFyNnJiTFUk",
-          "start_seconds": [
-            4,
-            26
-          ]
-        }
       }
     ]
   },
@@ -166,9 +159,9 @@
     "fullName": "닥터쓰리 - 한미일의사의 쉬운 의학",
     "handle": "@doctor333",
     "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
-    "checkedAt": "2026-12-18T00:40:36+00:00",
+    "checkedAt": "2026-12-19T00:34:32+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-18T00:40:36+00:00",
+    "lastSuccessAt": "2026-12-19T00:34:32+00:00",
     "videos": [
       {
         "id": "2fvA4QhhDY4",
@@ -345,17 +338,37 @@
     "fullName": "닥터덕 Dr Duk",
     "handle": "@DrDuk",
     "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
-    "checkedAt": "2026-12-18T00:40:36+00:00",
+    "checkedAt": "2026-12-19T00:34:32+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-18T00:40:36+00:00",
+    "lastSuccessAt": "2026-12-19T00:34:32+00:00",
     "videos": [
+      {
+        "id": "5VXEmK217Xg",
+        "title": "대사 질환 #21: 이완기 혈압이 높아지는 이유!!",
+        "url": "https://www.youtube.com/watch?v=5VXEmK217Xg",
+        "publishedAt": "2026-12-18T23:00:20+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/5VXEmK217Xg/hqdefault.jpg",
+        "model_checked_on": "2026-12-19",
+        "summary": {
+          "basis": "공개 자막 발췌 · FreeTranscriptAPI",
+          "points": [
+            "지금 계속 대사질환에 관련된 내용을 하고 있고 처음에는 당뇨, 콜레스테롤, 지금 혈압 얘기를 하고 있잖아요.",
+            "이완기 혈압이 높은 경우가 많다."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=5VXEmK217Xg",
+          "start_seconds": [
+            13,
+            32
+          ]
+        }
+      },
       {
         "id": "kiop8N4-V18",
         "title": "항암제 선정 기준을 아십니까?",
         "url": "https://www.youtube.com/watch?v=kiop8N4-V18",
         "publishedAt": "2026-12-14T15:00:11+00:00",
         "thumbnail": "https://i.ytimg.com/vi/kiop8N4-V18/hqdefault.jpg",
-        "model_checked_on": "2026-12-18",
+        "model_checked_on": "2026-12-19",
         "summary": {
           "basis": "요약 자료 미확보",
           "points": [],
@@ -487,27 +500,6 @@
           ],
           "context": "영국 NICE 지침은 B12 결핍이 의심되면 보충제 복용력을 확인하고 보통 총 B12 또는 활성 B12를 검사하도록 권고합니다. 적혈구 크기가 정상이어도 결핍이 있을 수 있습니다.",
           "context_url": "https://www.nice.org.uk/guidance/ng239/resources/vitamin-b12-deficiency-in-over-16s-diagnosis-and-management-pdf-66143904531397#page=11"
-        }
-      },
-      {
-        "id": "zhy2hkrJaLQ",
-        "title": "구독자 라이브  이벤트",
-        "url": "https://www.youtube.com/watch?v=zhy2hkrJaLQ",
-        "publishedAt": "2026-11-22T23:18:15+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/zhy2hkrJaLQ/hqdefault.jpg",
-        "summary": {
-          "basis": "공개 자막 요약",
-          "points": [
-            "닥터덕은 골밀도가 낮은 어르신의 근력 운동을 묻는 질문에, 의자에 앉아 무릎을 펴며 허벅지 앞쪽 근육을 쓰는 동작을 예로 듭니다.",
-            "감염 시 보충제 복용을 묻는 구독자에게는 자신이라면 비타민 D와 C를 평소보다 크게 늘리겠다고 답합니다."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=zhy2hkrJaLQ",
-          "start_seconds": [
-            817,
-            2869
-          ],
-          "context": "미국 국립의학도서관의 메드라인플러스는 일반 성인의 비타민 D 하루 상한을 4,000 IU로 안내합니다. 방송에서 제시한 양은 이 범위를 넘으며, 과량 복용은 신장결석이나 신장 손상을 일으킬 수 있습니다.",
-          "context_url": "https://medlineplus.gov/ency/article/002405.htm"
         }
       }
     ]
