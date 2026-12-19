@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T09:34:32+09:00",
+  "checked_at": "2026-12-20T08:55:04+09:00",
   "articles": [
     {
       "id": "43210903",
@@ -1352,14 +1352,6 @@
   ],
   "tips": [
     {
-      "id": "sun-protective-clothing",
-      "topic": "피부 건강",
-      "title": "햇볕 아래 오래 걷는 날에는 모자도 챙기세요",
-      "body": "챙이 넓은 모자와 가벼운 긴소매 옷을 준비하고, 야외에서는 그늘을 이용해 보세요. 미국피부과학회는 옷으로 가려지지 않는 피부에 자외선차단제를 함께 바르도록 권합니다.",
-      "source": "미국피부과학회 · AAD",
-      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels"
-    },
-    {
       "id": "walk-between-appointments",
       "topic": "신체활동",
       "title": "오래 앉았던 오전, 점심에는 한 바퀴 걸어요",
@@ -1406,6 +1398,14 @@
       "body": "세계보건기구가 성인에게 권하는 중강도 유산소 활동량은 주당 150~300분입니다. 평소 활동량이 적었다면 가벼운 산책부터 시작해 시간과 강도를 서서히 늘려 보세요.",
       "source": "세계보건기구 · WHO",
       "url": "https://www.who.int/europe/publications/i/item/9789240014886"
+    },
+    {
+      "id": "sun-protective-clothing",
+      "topic": "피부 건강",
+      "title": "햇볕 아래 오래 걷는 날에는 모자도 챙기세요",
+      "body": "챙이 넓은 모자와 가벼운 긴소매 옷을 준비하고, 야외에서는 그늘을 이용해 보세요. 미국피부과학회는 옷으로 가려지지 않는 피부에 자외선차단제를 함께 바르도록 권합니다.",
+      "source": "미국피부과학회 · AAD",
+      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels"
     }
   ],
   "health_readings": [
@@ -1509,8 +1509,25 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-19T00:34:32+00:00",
+      "verified_at": "2026-12-19T23:55:04+00:00",
       "videos": [
+        {
+          "title": "밭에 뿌린 비료는 다 어디로 갈까?",
+          "url": "https://www.youtube.com/watch?v=F3EmvqtLuYI",
+          "published": "2026-12-19T04:00:09+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/F3EmvqtLuYI/hqdefault.jpg",
+          "id": "F3EmvqtLuYI",
+          "summary": {
+            "basis": "공개 자막 발췌 · FreeTranscriptAPI",
+            "points": [
+              "농작물에 뿌려진 비료가 모두 작물에 흡수되는 것도 아니에요."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=F3EmvqtLuYI",
+            "start_seconds": [
+              0
+            ]
+          }
+        },
         {
           "title": "예쁘고 오래 가는 과일, 영양도 좋을까?",
           "url": "https://www.youtube.com/watch?v=c5Ixzsc56J4",
@@ -1518,8 +1535,13 @@
           "thumbnail": "https://i.ytimg.com/vi/c5Ixzsc56J4/hqdefault.jpg",
           "id": "c5Ixzsc56J4",
           "summary": {
-            "basis": "요약 자료 미확보",
-            "points": [],
+            "basis": "공개 자막 자동 요약",
+            "points": [
+              "상품성과 저장 기간을 우선시한다고 소개합니다."
+            ],
+            "start_seconds": [
+              3
+            ],
             "source_url": "https://www.youtube.com/watch?v=c5Ixzsc56J4"
           }
         },
@@ -1625,23 +1647,6 @@
             ],
             "source_url": "https://www.youtube.com/watch?v=dTBqGOn1mJE"
           }
-        },
-        {
-          "title": "채소가 자라는 흙, 지금 괜찮을까?",
-          "url": "https://www.youtube.com/watch?v=ufAYF6HIJjo",
-          "published": "2026-12-14T02:30:40+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/ufAYF6HIJjo/hqdefault.jpg",
-          "id": "ufAYF6HIJjo",
-          "summary": {
-            "basis": "공개 자막 발췌 · FreeTranscriptAPI",
-            "points": [
-              "그리고 그 토양에서 자란 식물은 그 영양소들을 토양으로부터 흡수하게 돼 있죠."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=ufAYF6HIJjo",
-            "start_seconds": [
-              23
-            ]
-          }
         }
       ]
     },
@@ -1651,8 +1656,25 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-19T00:34:32+00:00",
+      "verified_at": "2026-12-19T23:55:04+00:00",
       "videos": [
+        {
+          "title": "7년 뒤 CT 찍어보고 의사들이 기절초풍한 이유 (이영훈, 닥터조 4부)",
+          "url": "https://www.youtube.com/watch?v=fuJiiwTgGX8",
+          "published": "2026-12-19T01:00:09+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/fuJiiwTgGX8/hqdefault.jpg",
+          "id": "fuJiiwTgGX8",
+          "summary": {
+            "basis": "공개 자막 발췌",
+            "points": [
+              "대사증후군을 옛날에는 인슐린 저항성 중후근 신도롬 X라고 불렀잖아요."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=fuJiiwTgGX8",
+            "start_seconds": [
+              92
+            ]
+          }
+        },
         {
           "title": "마운자로·오젬픽 결제하기 전 \"딱 10분만\" 보세요. 충격적 반전 있습니다 (이영훈, 닥터조 3부)",
           "url": "https://www.youtube.com/watch?v=2fvA4QhhDY4",
@@ -1797,27 +1819,6 @@
             "context": "미국심장협회는 심혈관 건강을 위해 포화지방 일부를 불포화지방으로 바꾸도록 권고합니다. 영상의 연구 방법 비판과 식품 선택에 관한 공식 권고를 함께 볼 수 있습니다.",
             "context_url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/saturated-fats"
           }
-        },
-        {
-          "title": "버터 먹으면 빨리 죽는다? 이거 모르면 평생 호구 잡혀 돈 날립니다 (이영훈 8부)",
-          "url": "https://www.youtube.com/watch?v=46UGw2G7B6I",
-          "published": "2026-10-19T05:00:14+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/46UGw2G7B6I/hqdefault.jpg",
-          "id": "46UGw2G7B6I",
-          "summary": {
-            "basis": "공개 자막 요약",
-            "points": [
-              "출연자들은 크루아상이나 버터가 들어간 빵을 먹은 일을 ‘버터 섭취’로 기록하면, 버터와 함께 먹은 다른 재료의 영향을 나누기 어렵다고 지적합니다.",
-              "식품 섭취 설문에서 나타난 사망률 차이를 특정 음식의 인과 효과로 해석할 수 있는지 따지며, 비교 집단의 식사와 생활 습관을 살펴야 한다고 말합니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=46UGw2G7B6I",
-            "start_seconds": [
-              88,
-              401
-            ],
-            "context": "미국심장협회는 버터처럼 포화지방이 많은 식품을 불포화지방이 많은 식품으로 대체하면 심혈관 위험을 낮출 수 있다고 설명합니다.",
-            "context_url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/saturated-fats"
-          }
         }
       ]
     },
@@ -1827,7 +1828,7 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-19T00:34:32+00:00",
+      "verified_at": "2026-12-19T23:55:04+00:00",
       "videos": [
         {
           "title": "대사 질환 #21: 이완기 혈압이 높아지는 이유!!",
@@ -1992,15 +1993,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-19T09:34:32+09:00"
+      "verified_at": "2026-12-20T08:55:04+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-19T00:34:32+00:00"
+      "verified_at": "2026-12-19T23:55:04+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-19T09:34:32+09:00"
+      "verified_at": "2026-12-20T08:55:04+09:00"
     }
   }
 }
