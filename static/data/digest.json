@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T09:26:43+09:00",
+  "checked_at": "2026-12-22T11:43:44+09:00",
   "articles": [
     {
       "id": "43214669",
@@ -14,13 +14,13 @@
       "procedure_group": "필러·콜라겐 자극제",
       "title_type": "자동번역",
       "note_type": "초록 발췌 · 자동번역",
-      "translation_key": "589999ac35e6dc07801afb94406a03f6e940503bc576a06f8fcb8f375e4568fc",
       "evidence": [
         {
           "label": "연구 결과",
           "text": "결론 단일한 보수적인 supraperiosteal HA 치료가 3.9년의 평균 추적 기간 동안 눈물줄기 기형의 지속적인 개선과 관련이 있었다."
         }
       ],
+      "translation_key": "589999ac35e6dc07801afb94406a03f6e940503bc576a06f8fcb8f375e4568fc",
       "translation_checked": true
     },
     {
@@ -1346,14 +1346,6 @@
   ],
   "tips": [
     {
-      "id": "sunscreen-label",
-      "topic": "피부 건강",
-      "title": "외출 전, 자외선차단제의 세 가지 표시를 확인하세요",
-      "body": "미국피부과학회는 UVA와 UVB를 모두 차단하는 광범위 차단, SPF 30 이상, 내수성을 선택 기준으로 제시합니다. 땀을 흘리거나 물에 들어갈 때는 제품에 표시된 내수 지속 시간도 확인하세요.",
-      "source": "미국피부과학회 · AAD",
-      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen"
-    },
-    {
       "id": "consistent-sleep",
       "topic": "수면",
       "title": "내일 아침을 위해 잠드는 시간을 정해 보세요",
@@ -1400,6 +1392,14 @@
       "body": "점심을 먹고 잠깐 산책하거나 가까운 곳에 걸어 다녀와 보세요. 질병관리청은 앉아서 보내는 시간을 줄이고 일상에서 움직이는 시간을 늘리도록 권합니다.",
       "source": "질병관리청 국가건강정보포털",
       "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6251"
+    },
+    {
+      "id": "sunscreen-label",
+      "topic": "피부 건강",
+      "title": "외출 전, 자외선차단제의 세 가지 표시를 확인하세요",
+      "body": "미국피부과학회는 UVA와 UVB를 모두 차단하는 광범위 차단, SPF 30 이상, 내수성을 선택 기준으로 제시합니다. 땀을 흘리거나 물에 들어갈 때는 제품에 표시된 내수 지속 시간도 확인하세요.",
+      "source": "미국피부과학회 · AAD",
+      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen"
     }
   ],
   "health_readings": [
@@ -1503,8 +1503,39 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-21T00:26:43+00:00",
+      "verified_at": "2026-12-22T02:43:44+00:00",
       "videos": [
+        {
+          "title": "매일 먹는 음식에 중금속이 들어 있을까?",
+          "url": "https://www.youtube.com/watch?v=aJDADhPzxmA",
+          "published": "2026-12-22T02:30:11+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/aJDADhPzxmA/hqdefault.jpg",
+          "id": "aJDADhPzxmA",
+          "summary": {
+            "basis": "제작자 설명 발췌",
+            "points": [
+              "식품의 중금속 이야기를 볼 때 오염 가능성과 실제 노출 조건을 함께 따져보는 이유를 이야기합니다."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=aJDADhPzxmA"
+          }
+        },
+        {
+          "title": "운동 많이 해도 통풍, 유전 때문일까?",
+          "url": "https://www.youtube.com/watch?v=1hUcgZM2cpc",
+          "published": "2026-12-21T22:30:03+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/1hUcgZM2cpc/hqdefault.jpg",
+          "id": "1hUcgZM2cpc",
+          "summary": {
+            "basis": "공개 자막 자동 요약 · FreeTranscriptAPI",
+            "points": [
+              "과한 운동이 탈수를 유발할 수 있음을 지적하며 통풍과의 관계를 제시합니다."
+            ],
+            "start_seconds": [
+              46
+            ],
+            "source_url": "https://www.youtube.com/watch?v=1hUcgZM2cpc"
+          }
+        },
         {
           "title": "하루 사과 한 개면 의사가 필요 없을까?",
           "url": "https://www.youtube.com/watch?v=k-AQ-wyEllc",
@@ -1608,42 +1639,6 @@
               26
             ]
           }
-        },
-        {
-          "title": "뒷담화에 맞장구치는 순간, 내가 다음 타깃이 됩니다",
-          "url": "https://www.youtube.com/watch?v=M4IVFQvQg0g",
-          "published": "2026-12-16T09:30:30+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/M4IVFQvQg0g/hqdefault.jpg",
-          "id": "M4IVFQvQg0g",
-          "summary": {
-            "basis": "공개 자막 발췌",
-            "points": [
-              "표면적인 대화에만 머무르는 거는 어 호기심이 없거나 관심이 없거나 비판적인 사고를 못 한다는 신호예요.",
-              "험담은 지금 행복하지 않다는 신호일 수 있습니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=M4IVFQvQg0g",
-            "start_seconds": [
-              191,
-              440
-            ]
-          }
-        },
-        {
-          "title": "영양소는 우리 몸에서 무슨 일을 할까?",
-          "url": "https://www.youtube.com/watch?v=_TPY_KRqZTc",
-          "published": "2026-12-16T02:30:28+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/_TPY_KRqZTc/hqdefault.jpg",
-          "id": "_TPY_KRqZTc",
-          "summary": {
-            "basis": "공개 자막 발췌",
-            "points": [
-              "뭐 때로는 신호로 작용하기도 하지만 비타민, 미네랄, 아미노산, 필수, 지방산 요런 것들을 포함하는데 아주 우리 몸이 기본적인 어 빌딩 블락이에요."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=_TPY_KRqZTc",
-            "start_seconds": [
-              7
-            ]
-          }
         }
       ]
     },
@@ -1653,10 +1648,10 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-21T00:26:43+00:00",
+      "verified_at": "2026-12-22T02:43:44+00:00",
       "videos": [
         {
-          "title": "이 수치로 7년 버티면 혈관이 어떻게 될까? 모두가 예상 못한 충격 반전 (이영훈, 닥터조 4부)",
+          "title": "LDL 20까지 낮춰도 혈관 막힙니다. 50년째 속고 있는 동맥경화의 소름 돋는 진짜 원인 (이영훈, 닥터조 4부)",
           "url": "https://www.youtube.com/watch?v=fuJiiwTgGX8",
           "published": "2026-12-19T01:00:09+00:00",
           "thumbnail": "https://i.ytimg.com/vi/fuJiiwTgGX8/hqdefault.jpg",
@@ -1825,8 +1820,27 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-21T00:26:43+00:00",
+      "verified_at": "2026-12-22T02:43:44+00:00",
       "videos": [
+        {
+          "title": "동양인에서 이완기 혈압이 높아지는 이유",
+          "url": "https://www.youtube.com/watch?v=F6ZT3hXkYjw",
+          "published": "2026-12-21T15:00:36+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/F6ZT3hXkYjw/hqdefault.jpg",
+          "id": "F6ZT3hXkYjw",
+          "summary": {
+            "basis": "공개 자막 자동 요약 · FreeTranscriptAPI",
+            "points": [
+              "환경 오염 물질과 영양 결핍이 갑상선 기능에 영향을 미칠 수 있다고 설명합니다.",
+              "갑상선 기능 저하가 이완기 혈압 상승과 관련이 있다고 소개합니다."
+            ],
+            "start_seconds": [
+              12,
+              34
+            ],
+            "source_url": "https://www.youtube.com/watch?v=F6ZT3hXkYjw"
+          }
+        },
         {
           "title": "대사 질환 #21: 이완기 혈압이 높아지는 이유!!",
           "url": "https://www.youtube.com/watch?v=5VXEmK217Xg",
@@ -1960,29 +1974,6 @@
               664
             ]
           }
-        },
-        {
-          "title": "구독자 라이브  이벤트",
-          "url": "https://www.youtube.com/watch?v=qHUX4UlXCY8",
-          "published": "2026-11-22T23:32:45+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/qHUX4UlXCY8/hqdefault.jpg",
-          "id": "qHUX4UlXCY8",
-          "summary": {
-            "basis": "공개 자막 요약",
-            "points": [
-              "닥터덕은 비타민 B12 혈중 수치가 높게 나왔다는 구독자 질문을 받고, 복용 중인 복합비타민의 성분과 양을 먼저 살펴봅니다.",
-              "혈구검사에 나오는 평균 적혈구 용적(MCV)을 추가로 참고하자고 설명합니다.",
-              "방송에 보내온 검사 결과만으로 상태를 판단하기에는 정보가 부족하다며, 대면 진료에서 추가 검사와 조정 여부를 상의하도록 안내합니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=qHUX4UlXCY8",
-            "start_seconds": [
-              636,
-              784,
-              2223
-            ],
-            "context": "영국 NICE 지침은 B12 결핍이 의심되면 보충제 복용력을 확인하고 보통 총 B12 또는 활성 B12를 검사하도록 권고합니다. 적혈구 크기가 정상이어도 결핍이 있을 수 있습니다.",
-            "context_url": "https://www.nice.org.uk/guidance/ng239/resources/vitamin-b12-deficiency-in-over-16s-diagnosis-and-management-pdf-66143904531397#page=11"
-          }
         }
       ]
     }
@@ -1990,11 +1981,11 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-21T09:26:43+09:00"
+      "verified_at": "2026-12-22T11:43:44+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-21T00:26:43+00:00"
+      "verified_at": "2026-12-22T02:43:44+00:00"
     },
     "health_readings": {
       "state": "stale",
