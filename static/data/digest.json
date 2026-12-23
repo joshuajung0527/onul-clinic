@@ -1,6 +1,28 @@
 {
-  "checked_at": "2026-12-22T11:43:44+09:00",
+  "checked_at": "2026-12-23T10:27:13+09:00",
   "articles": [
+    {
+      "id": "42139544",
+      "title": "A Comparative Multimodal Approach to Post-Inflammatory Hyperpigmentation After Energy-Assisted Liposuction: Laser Therapy With or Without Hyperbaric Oxygen.",
+      "title_ko": "에너지 보조 지방흡착 후 염증 후 과색소침착에 대한 비교 다모달 접근법: 초고압 산소 사용 여부에 관계없는 레이저 치료",
+      "topic": "레이저 치료",
+      "study_type": "관찰연구",
+      "journal": "Aesthet Surg J",
+      "published": "2026-12-22",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42139544&rettype=abstract&retmode=text",
+      "reading_note": "두 그룹 모두 치료 후 PAHPI가 유의하게 감소했음을 보였습니다 (P < .0001).",
+      "procedure_group": "레이저·IPL",
+      "title_type": "자동번역",
+      "note_type": "초록 발췌 · 자동번역",
+      "translation_key": "ce16df94e894d889351c00bc7af5711e02997c701f70ec67addc93348db1c80e",
+      "evidence": [
+        {
+          "label": "연구 결과",
+          "text": "두 그룹 모두 치료 후 PAHPI가 유의하게 감소했음을 보였습니다 (P < .0001)."
+        }
+      ],
+      "translation_checked": true
+    },
     {
       "id": "43214669",
       "title": "Long-Term Clinical Persistence of Tear Trough Correction With Supraperiosteal Hyaluronic Acid Filler: A Retrospective Case Series With Up to 4.9 Years of Follow-Up.",
@@ -37,6 +59,28 @@
       "title_type": "자동번역",
       "note_type": "읽을 때 확인할 점",
       "translation_key": "9ce457fc8964648193210e64402e18fddc53bc5860fb7e13a76544853026d6a2",
+      "translation_checked": true
+    },
+    {
+      "id": "43225185",
+      "title": "Treatment Parameters and Clinical Characteristics of Acne Scar Patients Switching from Micro-Plasma Radiofrequency to Fractional CO2 Laser.",
+      "title_ko": "여드름 흉터 · 이산화탄소 레이저",
+      "topic": "레이저 치료",
+      "study_type": "학술논문",
+      "journal": "Clin Cosmet Investig Dermatol",
+      "published": "2026-12-16",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43225185&rettype=abstract&retmode=text",
+      "reading_note": "72명의 환자(171회 세션) 중 19명(26.4%; 69회 세션)이 전환했습니다.",
+      "procedure_group": "레이저·IPL",
+      "title_type": "주제어",
+      "note_type": "초록 발췌 · 자동번역",
+      "evidence": [
+        {
+          "label": "연구 결과",
+          "text": "72명의 환자(171회 세션) 중 19명(26.4%; 69회 세션)이 전환했습니다."
+        }
+      ],
+      "translation_key": "31bf93041a4d2d2f56b6d7e01fa68171401f2b2fe6c90cae4cdc4de397f7b9ab",
       "translation_checked": true
     },
     {
@@ -392,34 +436,6 @@
       "note_type": "초록 요약"
     },
     {
-      "id": "43099240",
-      "title": "Fractional CO₂ laser for eyelid and periorbital wrinkles and laxity: short- and long-term clinical results using a standardized protocol.",
-      "title_ko": "눈가 주름과 늘어짐, 프랙셔널 CO₂ 레이저 후 1년 추적",
-      "topic": "레이저 치료",
-      "study_type": "평가자 눈가림 단일군 시험",
-      "journal": "Lasers Med Sci",
-      "published": "2026-11-27",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43099240&rettype=abstract&retmode=text",
-      "reading_note": "27명을 대상으로 한 단일군 임상시험에서 눈꺼풀과 눈 주위 주름·늘어짐의 평가 점수가 개선됐습니다. 12개월째 70%가 만족한다고 답했으며, 다른 시술과 직접 비교한 연구는 아닙니다.",
-      "procedure_group": "레이저·IPL",
-      "evidence": [
-        {
-          "label": "연구 대상",
-          "text": "눈꺼풀과 눈 주위 주름·늘어짐이 있는 환자 27명을 프랙셔널 이산화탄소 레이저 시술 후 12개월간 추적했습니다."
-        },
-        {
-          "label": "연구 결과",
-          "text": "독립 평가자들이 매긴 늘어짐과 주름 점수가 낮아졌습니다. 개선 정도는 6개월 무렵 가장 컸고 12개월에는 소폭 줄었으며, 12개월째 환자의 70%가 만족 또는 매우 만족한다고 답했습니다."
-        },
-        {
-          "label": "읽을 때 유의할 점",
-          "text": "대조군 없이 한 시술만 추적했고 연구진이 정한 두 척도로 평가했습니다. 다른 치료와의 효과 차이는 알 수 없습니다."
-        }
-      ],
-      "title_type": "편집 제목",
-      "note_type": "초록 요약"
-    },
-    {
       "id": "43077443",
       "title": "Botulinum toxin type A for prevention and treatment of hypertrophic and keloid scars from surgical and sharp traumatic wounds: Protocol for an umbrella review of systematic reviews and meta-analysis.",
       "title_ko": "흉터 예방과 치료에서 보툴리눔 톡신 근거를 어떻게 검토할까?",
@@ -466,34 +482,6 @@
         {
           "label": "읽을 때 유의할 점",
           "text": "27명의 소규모 연구이며 추가 치료 쪽이 왼쪽으로 고정돼 있었습니다. 장기 재발 예방 효과로 해석하기에는 근거가 부족합니다."
-        }
-      ],
-      "title_type": "편집 제목",
-      "note_type": "초록 요약"
-    },
-    {
-      "id": "43062003",
-      "title": "Fractional ablative carbon dioxide laser improves restricted joint mobility in hypertrophic burn scars: a retrospective cohort study.",
-      "title_ko": "관절을 침범한 화상 흉터에서 레이저와 운동범위의 관계",
-      "topic": "레이저 치료",
-      "study_type": "후향적 코호트 연구",
-      "journal": "Med Gas Res",
-      "published": "2026-11-20",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43062003&rettype=abstract&retmode=text",
-      "reading_note": "무릎이나 팔꿈치의 비후성 흉터 환자 72명을 후향적으로 비교했습니다. 레이저 치료군은 대조군보다 1개월과 6개월째 관절가동범위가 컸지만, 단일기관 비무작위 연구이므로 환자 선택의 영향을 고려해야 합니다.",
-      "procedure_group": "레이저·IPL",
-      "evidence": [
-        {
-          "label": "연구 대상",
-          "text": "무릎이나 팔꿈치의 움직임이 제한된 비후성 화상 흉터 환자 72명의 기록을 조사했습니다. 프랙셔널 이산화탄소 레이저군과 대조군은 각각 36명이었습니다."
-        },
-        {
-          "label": "연구 결과",
-          "text": "레이저군은 1개월과 6개월째 관절가동범위가 같은 시점의 대조군보다 컸습니다. 6개월째에는 통증과 가려움 등을 평가한 흉터 척도에서도 더 큰 개선이 관찰됐습니다."
-        },
-        {
-          "label": "읽을 때 유의할 점",
-          "text": "단일기관에서 과거 치료 기록을 비교한 연구입니다. 치료군을 무작위로 정하지 않아 두 군의 차이에 환자 선택이 영향을 주었을 수 있습니다."
         }
       ],
       "title_type": "편집 제목",
@@ -1346,14 +1334,6 @@
   ],
   "tips": [
     {
-      "id": "consistent-sleep",
-      "topic": "수면",
-      "title": "내일 아침을 위해 잠드는 시간을 정해 보세요",
-      "body": "미국 질병통제예방센터는 매일 비슷한 시간에 잠들고 일어나는 습관을 권합니다. 취침 30분 전에는 휴대전화와 TV를 끄고, 침실을 조용하고 시원하게 정리해 보세요.",
-      "source": "미국 질병통제예방센터 · CDC",
-      "url": "https://www.cdc.gov/sleep/about/"
-    },
-    {
       "id": "compare-sodium",
       "topic": "식생활",
       "title": "장을 볼 때 같은 식품의 나트륨을 비교해 보세요",
@@ -1400,6 +1380,14 @@
       "body": "미국피부과학회는 UVA와 UVB를 모두 차단하는 광범위 차단, SPF 30 이상, 내수성을 선택 기준으로 제시합니다. 땀을 흘리거나 물에 들어갈 때는 제품에 표시된 내수 지속 시간도 확인하세요.",
       "source": "미국피부과학회 · AAD",
       "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen"
+    },
+    {
+      "id": "consistent-sleep",
+      "topic": "수면",
+      "title": "내일 아침을 위해 잠드는 시간을 정해 보세요",
+      "body": "미국 질병통제예방센터는 매일 비슷한 시간에 잠들고 일어나는 습관을 권합니다. 취침 30분 전에는 휴대전화와 TV를 끄고, 침실을 조용하고 시원하게 정리해 보세요.",
+      "source": "미국 질병통제예방센터 · CDC",
+      "url": "https://www.cdc.gov/sleep/about/"
     }
   ],
   "health_readings": [
@@ -1503,8 +1491,23 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-22T02:43:44+00:00",
+      "verified_at": "2026-12-23T01:27:13+00:00",
       "videos": [
+        {
+          "title": "여성은 폐경 후 통풍이 늘어날까?",
+          "url": "https://www.youtube.com/watch?v=wPpA5nNkcrg",
+          "published": "2026-12-22T22:30:09+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/wPpA5nNkcrg/hqdefault.jpg",
+          "id": "wPpA5nNkcrg",
+          "summary": {
+            "basis": "제작자 설명 발췌",
+            "points": [
+              "가장 큰 차이는 호르몬, 에스트로겐입니다.",
+              "그래서 폐경 이후에는 여성도 급격히 늘어 남성과 차이가 줄어듭니다."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=wPpA5nNkcrg"
+          }
+        },
         {
           "title": "매일 먹는 음식에 중금속이 들어 있을까?",
           "url": "https://www.youtube.com/watch?v=aJDADhPzxmA",
@@ -1620,25 +1623,6 @@
             ],
             "source_url": "https://www.youtube.com/watch?v=99M_zwwpo8w"
           }
-        },
-        {
-          "title": "스트레스가 많으면 비타민 B가 더 필요할까?",
-          "url": "https://www.youtube.com/watch?v=SdWst0XTQxg",
-          "published": "2026-12-16T22:30:11+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/SdWst0XTQxg/hqdefault.jpg",
-          "id": "SdWst0XTQxg",
-          "summary": {
-            "basis": "공개 자막 발췌",
-            "points": [
-              "특히 비타민 B5이 판텐 같은 경우는 별명이 항 스트레스 비타민일 정도로 부신 호르몬을 합성하는데 중요합니다.",
-              "비타민 B6 같은 경우도 세르토닌, 가바, 도파민 생성이 필수적이잖아요."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=SdWst0XTQxg",
-            "start_seconds": [
-              9,
-              26
-            ]
-          }
         }
       ]
     },
@@ -1648,7 +1632,7 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-22T02:43:44+00:00",
+      "verified_at": "2026-12-23T01:27:13+00:00",
       "videos": [
         {
           "title": "LDL 20까지 낮춰도 혈관 막힙니다. 50년째 속고 있는 동맥경화의 소름 돋는 진짜 원인 (이영훈, 닥터조 4부)",
@@ -1820,7 +1804,7 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-22T02:43:44+00:00",
+      "verified_at": "2026-12-23T01:27:13+00:00",
       "videos": [
         {
           "title": "동양인에서 이완기 혈압이 높아지는 이유",
@@ -1981,15 +1965,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-22T11:43:44+09:00"
+      "verified_at": "2026-12-23T10:27:13+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-22T02:43:44+00:00"
+      "verified_at": "2026-12-23T01:27:13+00:00"
     },
     "health_readings": {
-      "state": "stale",
-      "verified_at": "2026-12-20T08:55:04+09:00"
+      "state": "ok",
+      "verified_at": "2026-12-23T10:27:13+09:00"
     }
   }
 }
