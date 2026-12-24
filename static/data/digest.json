@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T10:27:13+09:00",
+  "checked_at": "2026-12-24T10:31:31+09:00",
   "articles": [
     {
       "id": "42139544",
@@ -14,13 +14,13 @@
       "procedure_group": "레이저·IPL",
       "title_type": "자동번역",
       "note_type": "초록 발췌 · 자동번역",
-      "translation_key": "ce16df94e894d889351c00bc7af5711e02997c701f70ec67addc93348db1c80e",
       "evidence": [
         {
           "label": "연구 결과",
           "text": "두 그룹 모두 치료 후 PAHPI가 유의하게 감소했음을 보였습니다 (P < .0001)."
         }
       ],
+      "translation_key": "ce16df94e894d889351c00bc7af5711e02997c701f70ec67addc93348db1c80e",
       "translation_checked": true
     },
     {
@@ -1334,14 +1334,6 @@
   ],
   "tips": [
     {
-      "id": "compare-sodium",
-      "topic": "식생활",
-      "title": "장을 볼 때 같은 식품의 나트륨을 비교해 보세요",
-      "body": "가공식품을 고를 때는 같은 양을 기준으로 나트륨 함량을 비교해 보세요. 국이나 찌개를 먹을 때 건더기 위주로 먹는 것도 평소 염분을 줄이는 방법입니다.",
-      "source": "질병관리청 국가건강정보포털",
-      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6855"
-    },
-    {
       "id": "fruit-and-vegetables",
       "topic": "식생활",
       "title": "오늘 식탁에 채소 한 접시를 더해 보세요",
@@ -1388,6 +1380,14 @@
       "body": "미국 질병통제예방센터는 매일 비슷한 시간에 잠들고 일어나는 습관을 권합니다. 취침 30분 전에는 휴대전화와 TV를 끄고, 침실을 조용하고 시원하게 정리해 보세요.",
       "source": "미국 질병통제예방센터 · CDC",
       "url": "https://www.cdc.gov/sleep/about/"
+    },
+    {
+      "id": "compare-sodium",
+      "topic": "식생활",
+      "title": "장을 볼 때 같은 식품의 나트륨을 비교해 보세요",
+      "body": "가공식품을 고를 때는 같은 양을 기준으로 나트륨 함량을 비교해 보세요. 국이나 찌개를 먹을 때 건더기 위주로 먹는 것도 평소 염분을 줄이는 방법입니다.",
+      "source": "질병관리청 국가건강정보포털",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6855"
     }
   ],
   "health_readings": [
@@ -1491,8 +1491,20 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-23T01:27:13+00:00",
+      "verified_at": "2026-12-24T01:31:31+00:00",
       "videos": [
+        {
+          "title": "닥터조는 영양제를 무조건 권할까?",
+          "url": "https://www.youtube.com/watch?v=_0cKKpGVJzs",
+          "published": "2026-12-23T02:30:35+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/_0cKKpGVJzs/hqdefault.jpg",
+          "id": "_0cKKpGVJzs",
+          "summary": {
+            "basis": "요약 자료 미확보",
+            "points": [],
+            "source_url": "https://www.youtube.com/watch?v=_0cKKpGVJzs"
+          }
+        },
         {
           "title": "여성은 폐경 후 통풍이 늘어날까?",
           "url": "https://www.youtube.com/watch?v=wPpA5nNkcrg",
@@ -1500,12 +1512,14 @@
           "thumbnail": "https://i.ytimg.com/vi/wPpA5nNkcrg/hqdefault.jpg",
           "id": "wPpA5nNkcrg",
           "summary": {
-            "basis": "제작자 설명 발췌",
+            "basis": "공개 자막 발췌",
             "points": [
-              "가장 큰 차이는 호르몬, 에스트로겐입니다.",
-              "그래서 폐경 이후에는 여성도 급격히 늘어 남성과 차이가 줄어듭니다."
+              "물론 호르몬 차이가 가장 큰데 여성의 에스트로겐이 소변 내에 칼슘을 배출시키고 결석을 억제하는 시트르산을 증가시키는 효과가 있어요."
             ],
-            "source_url": "https://www.youtube.com/watch?v=wPpA5nNkcrg"
+            "source_url": "https://www.youtube.com/watch?v=wPpA5nNkcrg",
+            "start_seconds": [
+              5
+            ]
           }
         },
         {
@@ -1515,9 +1529,14 @@
           "thumbnail": "https://i.ytimg.com/vi/aJDADhPzxmA/hqdefault.jpg",
           "id": "aJDADhPzxmA",
           "summary": {
-            "basis": "제작자 설명 발췌",
+            "basis": "공개 자막 자동 요약 · FreeTranscriptAPI",
             "points": [
-              "식품의 중금속 이야기를 볼 때 오염 가능성과 실제 노출 조건을 함께 따져보는 이유를 이야기합니다."
+              "식품 공급망에 존재하는 중금속이 몸으로 지속적으로 들어오고 있다는 점을 소개합니다.",
+              "식품이 산업용 화학 물질과 접촉할 수 있다는 점을 설명합니다."
+            ],
+            "start_seconds": [
+              0,
+              34
             ],
             "source_url": "https://www.youtube.com/watch?v=aJDADhPzxmA"
           }
@@ -1606,23 +1625,6 @@
             ],
             "source_url": "https://www.youtube.com/watch?v=c5Ixzsc56J4"
           }
-        },
-        {
-          "title": "산삼 성분만 뽑아 먹으면 산삼과 같을까?",
-          "url": "https://www.youtube.com/watch?v=99M_zwwpo8w",
-          "published": "2026-12-17T22:30:24+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/99M_zwwpo8w/hqdefault.jpg",
-          "id": "99M_zwwpo8w",
-          "summary": {
-            "basis": "공개 자막 자동 요약 · FreeTranscriptAPI",
-            "points": [
-              "사포닌이 산삼의 효과에 기여한다고 설명합니다."
-            ],
-            "start_seconds": [
-              0
-            ],
-            "source_url": "https://www.youtube.com/watch?v=99M_zwwpo8w"
-          }
         }
       ]
     },
@@ -1632,7 +1634,7 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-23T01:27:13+00:00",
+      "verified_at": "2026-12-24T01:31:31+00:00",
       "videos": [
         {
           "title": "LDL 20까지 낮춰도 혈관 막힙니다. 50년째 속고 있는 동맥경화의 소름 돋는 진짜 원인 (이영훈, 닥터조 4부)",
@@ -1804,7 +1806,7 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-23T01:27:13+00:00",
+      "verified_at": "2026-12-24T01:31:31+00:00",
       "videos": [
         {
           "title": "동양인에서 이완기 혈압이 높아지는 이유",
@@ -1965,15 +1967,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-23T10:27:13+09:00"
+      "verified_at": "2026-12-24T10:31:31+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-23T01:27:13+00:00"
+      "verified_at": "2026-12-24T01:31:31+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-23T10:27:13+09:00"
+      "verified_at": "2026-12-24T10:31:31+09:00"
     }
   }
 }
