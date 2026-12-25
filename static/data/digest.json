@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T10:31:31+09:00",
+  "checked_at": "2026-12-25T10:23:42+09:00",
   "articles": [
     {
       "id": "42139544",
@@ -434,6 +434,28 @@
       ],
       "title_type": "편집 제목",
       "note_type": "초록 요약"
+    },
+    {
+      "id": "43239419",
+      "title": "An Exploratory Secondary Comparison of OnabotulinumtoxinA Versus AbobotulinumtoxinA at Consensus-Recommended Doses for Lateral Canthal Lines.",
+      "title_ko": "보툴리눔 톡신",
+      "topic": "미용 시술",
+      "study_type": "무작위 연구",
+      "journal": "Toxins (Basel)",
+      "published": "2026-11-26",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43239419&rettype=abstract&retmode=text",
+      "reading_note": "그룹 간에 OnaBTX는 1개월 시점에서 근육 활동이 더 낮았으며 (조정된 p = 0.033), 2개월 시점에서는 만족도가 더 높았습니다 (조정된 p = 0.011).",
+      "procedure_group": "보툴리눔 톡신",
+      "title_type": "주제어",
+      "note_type": "초록 발췌 · 자동번역",
+      "evidence": [
+        {
+          "label": "연구 결과",
+          "text": "그룹 간에 OnaBTX는 1개월 시점에서 근육 활동이 더 낮았으며 (조정된 p = 0.033), 2개월 시점에서는 만족도가 더 높았습니다 (조정된 p = 0.011)."
+        }
+      ],
+      "translation_key": "3c1c02407a8a3652e1b6fc81b9dd56be1236283ba65afc821d0adcd5af31c1d6",
+      "translation_checked": true
     },
     {
       "id": "43077443",
@@ -1098,34 +1120,6 @@
       "note_type": "초록 요약"
     },
     {
-      "id": "43032589",
-      "title": "Efficacy and Safety of PrabotulinumtoxinA for the Treatment of Moderate-to-Severe Glabellar Lines: A GRADE-Assessed Systematic Review and Meta-Analysis.",
-      "title_ko": "미간 주름에 대한 프라보툴리눔톡신A의 30일 반응",
-      "topic": "미용 시술",
-      "study_type": "체계적 문헌고찰·메타분석",
-      "journal": "Aesthet Surg J Open Forum",
-      "published": "2026-10-14",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43032589&rettype=abstract&retmode=text",
-      "reading_note": "위약 대조 3상 시험 3건을 합쳤을 때, 30일째 미간 주름이 없거나 경미해진 비율은 프라보툴리눔톡신A군이 위약군보다 높았습니다.",
-      "procedure_group": "보툴리눔 톡신",
-      "evidence": [
-        {
-          "label": "연구 대상",
-          "text": "중등도 이상 미간 주름을 대상으로 한 이중눈가림 무작위 3상 시험 3건을 효과 분석에 포함했습니다. 안전성의 정성적 검토에는 추가 연구 3건도 활용했습니다."
-        },
-        {
-          "label": "연구 결과",
-          "text": "30일 반응의 상대위험도는 19.24였습니다(95% 신뢰구간 12.08~30.64). 150일까지의 반응 지표도 위약에 비해 치료군에 유리했습니다."
-        },
-        {
-          "label": "읽을 때 유의할 점",
-          "text": "상대위험도는 두 군의 반응률 비율입니다. 시술 환자 중 몇 명이 실제 반응할지 설명하려면 각 군의 절대 반응률도 함께 확인해야 합니다."
-        }
-      ],
-      "title_type": "편집 제목",
-      "note_type": "초록 요약"
-    },
-    {
       "id": "43042366",
       "title": "Microneedling-Assisted Delivery of Topical Adapalene vs Trichloroacetic Acid for the Treatment of Atrophic Postacne Scars: Randomized Controlled Clinical Trial.",
       "title_ko": "위축성 여드름 흉터에서 미세침 단독과 두 병용 요법 비교",
@@ -1334,14 +1328,6 @@
   ],
   "tips": [
     {
-      "id": "fruit-and-vegetables",
-      "topic": "식생활",
-      "title": "오늘 식탁에 채소 한 접시를 더해 보세요",
-      "body": "세계보건기구는 성인에게 하루 과일과 채소를 합해 400g 이상 섭취하도록 권합니다. 평소 먹는 끼니에 채소 반찬을 더하거나 간식으로 과일을 골라 보세요.",
-      "source": "세계보건기구 · WHO",
-      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
-    },
-    {
       "id": "weekly-activity",
       "topic": "신체활동",
       "title": "한 주 동안 걸을 시간을 미리 나눠 두세요",
@@ -1388,6 +1374,14 @@
       "body": "가공식품을 고를 때는 같은 양을 기준으로 나트륨 함량을 비교해 보세요. 국이나 찌개를 먹을 때 건더기 위주로 먹는 것도 평소 염분을 줄이는 방법입니다.",
       "source": "질병관리청 국가건강정보포털",
       "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6855"
+    },
+    {
+      "id": "fruit-and-vegetables",
+      "topic": "식생활",
+      "title": "오늘 식탁에 채소 한 접시를 더해 보세요",
+      "body": "세계보건기구는 성인에게 하루 과일과 채소를 합해 400g 이상 섭취하도록 권합니다. 평소 먹는 끼니에 채소 반찬을 더하거나 간식으로 과일을 골라 보세요.",
+      "source": "세계보건기구 · WHO",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
     }
   ],
   "health_readings": [
@@ -1491,8 +1485,46 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-24T01:31:31+00:00",
+      "verified_at": "2026-12-25T01:23:42+00:00",
       "videos": [
+        {
+          "title": "요산 낮추는 영양소, 뭐가 있을까?",
+          "url": "https://www.youtube.com/watch?v=HbSbY7Y2QT4",
+          "published": "2026-12-24T22:30:19+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/HbSbY7Y2QT4/hqdefault.jpg",
+          "id": "HbSbY7Y2QT4",
+          "summary": {
+            "basis": "공개 자막 발췌",
+            "points": [
+              "비타민 C의 경우에는 요산을 배출시키고 케르세틴은 잔틴 옥시데이즈라고 하는 효소 활동을 억제합니다."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=HbSbY7Y2QT4",
+            "start_seconds": [
+              0
+            ]
+          }
+        },
+        {
+          "title": "치매는 30대부터 시작됩니다. 못 고치니 예방밖에 없습니다 | 닥터조 강연",
+          "url": "https://www.youtube.com/watch?v=VPDEcWTZw9c",
+          "published": "2026-12-24T08:00:02+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/VPDEcWTZw9c/hqdefault.jpg",
+          "id": "VPDEcWTZw9c",
+          "summary": {
+            "basis": "공개 자막 발췌",
+            "points": [
+              "그리고 신경 신호는 전기 신호죠.",
+              "같은 대사 질환인데 차이가 있습니다.",
+              "그 말년기에는 콜레스테롤이 높을수록 치매의 위험이 감소한다는 연구도 제가 이거 한 표현씩만 올린 거지 많아요."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=VPDEcWTZw9c",
+            "start_seconds": [
+              404,
+              496,
+              1810
+            ]
+          }
+        },
         {
           "title": "닥터조는 영양제를 무조건 권할까?",
           "url": "https://www.youtube.com/watch?v=_0cKKpGVJzs",
@@ -1500,8 +1532,13 @@
           "thumbnail": "https://i.ytimg.com/vi/_0cKKpGVJzs/hqdefault.jpg",
           "id": "_0cKKpGVJzs",
           "summary": {
-            "basis": "요약 자료 미확보",
-            "points": [],
+            "basis": "공개 자막 자동 요약",
+            "points": [
+              "영양제가 식사 대신 작용할 수 없다는 관점을 소개합니다."
+            ],
+            "start_seconds": [
+              9
+            ],
             "source_url": "https://www.youtube.com/watch?v=_0cKKpGVJzs"
           }
         },
@@ -1591,40 +1628,6 @@
               21
             ]
           }
-        },
-        {
-          "title": "밭에 뿌린 비료는 다 어디로 갈까?",
-          "url": "https://www.youtube.com/watch?v=F3EmvqtLuYI",
-          "published": "2026-12-19T04:00:09+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/F3EmvqtLuYI/hqdefault.jpg",
-          "id": "F3EmvqtLuYI",
-          "summary": {
-            "basis": "공개 자막 발췌 · FreeTranscriptAPI",
-            "points": [
-              "농작물에 뿌려진 비료가 모두 작물에 흡수되는 것도 아니에요."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=F3EmvqtLuYI",
-            "start_seconds": [
-              0
-            ]
-          }
-        },
-        {
-          "title": "예쁘고 오래 가는 과일, 영양도 좋을까?",
-          "url": "https://www.youtube.com/watch?v=c5Ixzsc56J4",
-          "published": "2026-12-18T02:30:06+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/c5Ixzsc56J4/hqdefault.jpg",
-          "id": "c5Ixzsc56J4",
-          "summary": {
-            "basis": "공개 자막 자동 요약",
-            "points": [
-              "상품성과 저장 기간을 우선시한다고 소개합니다."
-            ],
-            "start_seconds": [
-              3
-            ],
-            "source_url": "https://www.youtube.com/watch?v=c5Ixzsc56J4"
-          }
         }
       ]
     },
@@ -1634,7 +1637,7 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-24T01:31:31+00:00",
+      "verified_at": "2026-12-25T01:23:42+00:00",
       "videos": [
         {
           "title": "LDL 20까지 낮춰도 혈관 막힙니다. 50년째 속고 있는 동맥경화의 소름 돋는 진짜 원인 (이영훈, 닥터조 4부)",
@@ -1806,7 +1809,7 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-24T01:31:31+00:00",
+      "verified_at": "2026-12-25T01:23:42+00:00",
       "videos": [
         {
           "title": "동양인에서 이완기 혈압이 높아지는 이유",
@@ -1967,15 +1970,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-24T10:31:31+09:00"
+      "verified_at": "2026-12-25T10:23:42+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-24T01:31:31+00:00"
+      "verified_at": "2026-12-25T01:23:42+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-24T10:31:31+09:00"
+      "verified_at": "2026-12-25T10:23:42+09:00"
     }
   }
 }

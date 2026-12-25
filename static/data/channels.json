@@ -6,20 +6,65 @@
     "fullName": "닥터조의 건강이야기",
     "handle": "@drjoshuacho",
     "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
-    "checkedAt": "2026-12-24T01:31:31+00:00",
+    "checkedAt": "2026-12-25T01:23:42+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-24T01:31:31+00:00",
+    "lastSuccessAt": "2026-12-25T01:23:42+00:00",
     "videos": [
+      {
+        "id": "HbSbY7Y2QT4",
+        "title": "요산 낮추는 영양소, 뭐가 있을까?",
+        "url": "https://www.youtube.com/watch?v=HbSbY7Y2QT4",
+        "publishedAt": "2026-12-24T22:30:19+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/HbSbY7Y2QT4/hqdefault.jpg",
+        "model_checked_on": "2026-12-25",
+        "summary": {
+          "basis": "공개 자막 발췌",
+          "points": [
+            "비타민 C의 경우에는 요산을 배출시키고 케르세틴은 잔틴 옥시데이즈라고 하는 효소 활동을 억제합니다."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=HbSbY7Y2QT4",
+          "start_seconds": [
+            0
+          ]
+        }
+      },
+      {
+        "id": "VPDEcWTZw9c",
+        "title": "치매는 30대부터 시작됩니다. 못 고치니 예방밖에 없습니다 | 닥터조 강연",
+        "url": "https://www.youtube.com/watch?v=VPDEcWTZw9c",
+        "publishedAt": "2026-12-24T08:00:02+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/VPDEcWTZw9c/hqdefault.jpg",
+        "model_checked_on": "2026-12-25",
+        "summary": {
+          "basis": "공개 자막 발췌",
+          "points": [
+            "그리고 신경 신호는 전기 신호죠.",
+            "같은 대사 질환인데 차이가 있습니다.",
+            "그 말년기에는 콜레스테롤이 높을수록 치매의 위험이 감소한다는 연구도 제가 이거 한 표현씩만 올린 거지 많아요."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=VPDEcWTZw9c",
+          "start_seconds": [
+            404,
+            496,
+            1810
+          ]
+        }
+      },
       {
         "id": "_0cKKpGVJzs",
         "title": "닥터조는 영양제를 무조건 권할까?",
         "url": "https://www.youtube.com/watch?v=_0cKKpGVJzs",
         "publishedAt": "2026-12-23T02:30:35+00:00",
         "thumbnail": "https://i.ytimg.com/vi/_0cKKpGVJzs/hqdefault.jpg",
-        "model_checked_on": "2026-12-24",
+        "model_checked_on": "2026-12-25",
         "summary": {
-          "basis": "요약 자료 미확보",
-          "points": [],
+          "basis": "공개 자막 자동 요약",
+          "points": [
+            "영양제가 식사 대신 작용할 수 없다는 관점을 소개합니다."
+          ],
+          "start_seconds": [
+            9
+          ],
           "source_url": "https://www.youtube.com/watch?v=_0cKKpGVJzs"
         }
       },
@@ -114,42 +159,6 @@
             21
           ]
         }
-      },
-      {
-        "id": "F3EmvqtLuYI",
-        "title": "밭에 뿌린 비료는 다 어디로 갈까?",
-        "url": "https://www.youtube.com/watch?v=F3EmvqtLuYI",
-        "publishedAt": "2026-12-19T04:00:09+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/F3EmvqtLuYI/hqdefault.jpg",
-        "model_checked_on": "2026-12-19",
-        "summary": {
-          "basis": "공개 자막 발췌 · FreeTranscriptAPI",
-          "points": [
-            "농작물에 뿌려진 비료가 모두 작물에 흡수되는 것도 아니에요."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=F3EmvqtLuYI",
-          "start_seconds": [
-            0
-          ]
-        }
-      },
-      {
-        "id": "c5Ixzsc56J4",
-        "title": "예쁘고 오래 가는 과일, 영양도 좋을까?",
-        "url": "https://www.youtube.com/watch?v=c5Ixzsc56J4",
-        "publishedAt": "2026-12-18T02:30:06+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/c5Ixzsc56J4/hqdefault.jpg",
-        "model_checked_on": "2026-12-19",
-        "summary": {
-          "basis": "공개 자막 자동 요약",
-          "points": [
-            "상품성과 저장 기간을 우선시한다고 소개합니다."
-          ],
-          "start_seconds": [
-            3
-          ],
-          "source_url": "https://www.youtube.com/watch?v=c5Ixzsc56J4"
-        }
       }
     ]
   },
@@ -160,9 +169,9 @@
     "fullName": "닥터쓰리 - 한미일의사의 쉬운 의학",
     "handle": "@doctor333",
     "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
-    "checkedAt": "2026-12-24T01:31:31+00:00",
+    "checkedAt": "2026-12-25T01:23:42+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-24T01:31:31+00:00",
+    "lastSuccessAt": "2026-12-25T01:23:42+00:00",
     "videos": [
       {
         "id": "fuJiiwTgGX8",
@@ -336,9 +345,9 @@
     "fullName": "닥터덕 Dr Duk",
     "handle": "@DrDuk",
     "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
-    "checkedAt": "2026-12-24T01:31:31+00:00",
+    "checkedAt": "2026-12-25T01:23:42+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-24T01:31:31+00:00",
+    "lastSuccessAt": "2026-12-25T01:23:42+00:00",
     "videos": [
       {
         "id": "F6ZT3hXkYjw",
@@ -386,7 +395,7 @@
         "url": "https://www.youtube.com/watch?v=kiop8N4-V18",
         "publishedAt": "2026-12-14T15:00:11+00:00",
         "thumbnail": "https://i.ytimg.com/vi/kiop8N4-V18/hqdefault.jpg",
-        "model_checked_on": "2026-12-24",
+        "model_checked_on": "2026-12-25",
         "summary": {
           "basis": "요약 자료 미확보",
           "points": [],
