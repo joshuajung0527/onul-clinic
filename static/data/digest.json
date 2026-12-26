@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T10:23:42+09:00",
+  "checked_at": "2026-12-26T10:15:23+09:00",
   "articles": [
     {
       "id": "42139544",
@@ -1328,14 +1328,6 @@
   ],
   "tips": [
     {
-      "id": "weekly-activity",
-      "topic": "신체활동",
-      "title": "한 주 동안 걸을 시간을 미리 나눠 두세요",
-      "body": "세계보건기구가 성인에게 권하는 중강도 유산소 활동량은 주당 150~300분입니다. 평소 활동량이 적었다면 가벼운 산책부터 시작해 시간과 강도를 서서히 늘려 보세요.",
-      "source": "세계보건기구 · WHO",
-      "url": "https://www.who.int/europe/publications/i/item/9789240014886"
-    },
-    {
       "id": "sun-protective-clothing",
       "topic": "피부 건강",
       "title": "햇볕 아래 오래 걷는 날에는 모자도 챙기세요",
@@ -1382,6 +1374,14 @@
       "body": "세계보건기구는 성인에게 하루 과일과 채소를 합해 400g 이상 섭취하도록 권합니다. 평소 먹는 끼니에 채소 반찬을 더하거나 간식으로 과일을 골라 보세요.",
       "source": "세계보건기구 · WHO",
       "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+    },
+    {
+      "id": "weekly-activity",
+      "topic": "신체활동",
+      "title": "한 주 동안 걸을 시간을 미리 나눠 두세요",
+      "body": "세계보건기구가 성인에게 권하는 중강도 유산소 활동량은 주당 150~300분입니다. 평소 활동량이 적었다면 가벼운 산책부터 시작해 시간과 강도를 서서히 늘려 보세요.",
+      "source": "세계보건기구 · WHO",
+      "url": "https://www.who.int/europe/publications/i/item/9789240014886"
     }
   ],
   "health_readings": [
@@ -1485,8 +1485,27 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-25T01:23:42+00:00",
+      "verified_at": "2026-12-26T01:15:23+00:00",
       "videos": [
+        {
+          "title": "통풍은 왜 갑자기 터질까?",
+          "url": "https://www.youtube.com/watch?v=83CGeJRUR6Y",
+          "published": "2026-12-26T00:30:14+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/83CGeJRUR6Y/hqdefault.jpg",
+          "id": "83CGeJRUR6Y",
+          "summary": {
+            "basis": "공개 자막 발췌",
+            "points": [
+              "당뇨 고지혈절증 대사질환 비만 환자에게서 통풍이 더 많은 이유입니다.",
+              "혈중의 인슐린 증가가 요산을 증가시키기 때문에 그래요."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=83CGeJRUR6Y",
+            "start_seconds": [
+              24,
+              24
+            ]
+          }
+        },
         {
           "title": "요산 낮추는 영양소, 뭐가 있을까?",
           "url": "https://www.youtube.com/watch?v=HbSbY7Y2QT4",
@@ -1611,23 +1630,6 @@
               34
             ]
           }
-        },
-        {
-          "title": "건강해 보이면 영양제는 필요 없을까?",
-          "url": "https://www.youtube.com/watch?v=umlxT0SfUlo",
-          "published": "2026-12-20T00:30:04+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/umlxT0SfUlo/hqdefault.jpg",
-          "id": "umlxT0SfUlo",
-          "summary": {
-            "basis": "공개 자막 발췌 · FreeTranscriptAPI",
-            "points": [
-              "근데 병에 걸리는 순간에는 갑자기 영양소가 더 필요하다고 인정한다고 흥미로운 점은 병이 있는 환자일수록 약을 복용하고 있을 가능성이 높다는 건데 약물도 영양 상태에 영향을 줍니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=umlxT0SfUlo",
-            "start_seconds": [
-              21
-            ]
-          }
         }
       ]
     },
@@ -1637,7 +1639,7 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-25T01:23:42+00:00",
+      "verified_at": "2026-12-26T01:15:23+00:00",
       "videos": [
         {
           "title": "LDL 20까지 낮춰도 혈관 막힙니다. 50년째 속고 있는 동맥경화의 소름 돋는 진짜 원인 (이영훈, 닥터조 4부)",
@@ -1809,8 +1811,27 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-25T01:23:42+00:00",
+      "verified_at": "2026-12-26T01:15:23+00:00",
       "videos": [
+        {
+          "title": "대사 질환 #22: 인슐린 저항성이 혈압에 미치는 영향",
+          "url": "https://www.youtube.com/watch?v=WPtl4kCw1Fc",
+          "published": "2026-12-25T23:00:23+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/WPtl4kCw1Fc/hqdefault.jpg",
+          "id": "WPtl4kCw1Fc",
+          "summary": {
+            "basis": "공개 자막 발췌",
+            "points": [
+              "오늘도 대사질환 파트 혈압 관련된 내용으로 공부를 좀 시작할 건데요.",
+              "그래서 혈압이 단순하게 혈관에 관련된 얘기만 하지만 혈관 외에도 여러 가지 호르몬이 혈압에 영향되 있다."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=WPtl4kCw1Fc",
+            "start_seconds": [
+              12,
+              384
+            ]
+          }
+        },
         {
           "title": "동양인에서 이완기 혈압이 높아지는 이유",
           "url": "https://www.youtube.com/watch?v=F6ZT3hXkYjw",
@@ -1837,15 +1858,15 @@
           "thumbnail": "https://i.ytimg.com/vi/5VXEmK217Xg/hqdefault.jpg",
           "id": "5VXEmK217Xg",
           "summary": {
-            "basis": "공개 자막 발췌 · FreeTranscriptAPI",
+            "basis": "공개 자막 발췌",
             "points": [
-              "지금 계속 대사질환에 관련된 내용을 하고 있고 처음에는 당뇨, 콜레스테롤, 지금 혈압 얘기를 하고 있잖아요.",
-              "이완기 혈압이 높은 경우가 많다."
+              "뭐 쉬는 시간을 얘기하는 건데 이완기 혈압을 측정하는 거는 대표적으로 여러분이 알고 있는 혈관 리지스턴스예요.",
+              "첫 번째는 심박출량이 증가되고 말초 혈관의 리지스턴스가 좀 감소되게 나오거든요."
             ],
             "source_url": "https://www.youtube.com/watch?v=5VXEmK217Xg",
             "start_seconds": [
-              13,
-              32
+              199,
+              223
             ]
           }
         },
@@ -1942,27 +1963,6 @@
             "context": "질병관리청의 아침 가정혈압 측정 시점은 기상 후 1시간 이내입니다. 소변을 본 뒤, 식사와 혈압약 복용 전에 앉아서 안정을 취하고 두 번 이상 재어 평균을 냅니다.",
             "context_url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6765"
           }
-        },
-        {
-          "title": "대사 질환 #19: 건강검진 결과의 바른 해석법 - 콜레스테롤 관련",
-          "url": "https://www.youtube.com/watch?v=v77mRinHsYc",
-          "published": "2026-11-27T23:00:11+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/v77mRinHsYc/hqdefault.jpg",
-          "id": "v77mRinHsYc",
-          "summary": {
-            "basis": "공개 자막 요약",
-            "points": [
-              "닥터덕은 총콜레스테롤에서 HDL 콜레스테롤을 뺀 값이 비HDL 콜레스테롤이라고 설명하고, 중성지방이 높을 때 이 지표를 함께 봅니다.",
-              "기본 지질검사 수치는 양호해 보이지만 지단백(a)가 높았던 예를 들어, 심혈관질환 가족력이 검사 해석에 주는 의미를 설명합니다.",
-              "다른 사례에서는 갑상선기능저하가 지질 수치에 미칠 영향을 짚고, 갑상선 상태를 교정한 뒤 변화가 있는지 보자고 말합니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=v77mRinHsYc",
-            "start_seconds": [
-              380,
-              538,
-              664
-            ]
-          }
         }
       ]
     }
@@ -1970,15 +1970,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-25T10:23:42+09:00"
+      "verified_at": "2026-12-26T10:15:23+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-25T01:23:42+00:00"
+      "verified_at": "2026-12-26T01:15:23+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-25T10:23:42+09:00"
+      "verified_at": "2026-12-26T10:15:23+09:00"
     }
   }
 }
