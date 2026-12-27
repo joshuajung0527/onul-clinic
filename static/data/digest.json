@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T10:15:23+09:00",
+  "checked_at": "2026-12-27T09:53:34+09:00",
   "articles": [
     {
       "id": "42139544",
@@ -1328,14 +1328,6 @@
   ],
   "tips": [
     {
-      "id": "sun-protective-clothing",
-      "topic": "피부 건강",
-      "title": "햇볕 아래 오래 걷는 날에는 모자도 챙기세요",
-      "body": "챙이 넓은 모자와 가벼운 긴소매 옷을 준비하고, 야외에서는 그늘을 이용해 보세요. 미국피부과학회는 옷으로 가려지지 않는 피부에 자외선차단제를 함께 바르도록 권합니다.",
-      "source": "미국피부과학회 · AAD",
-      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels"
-    },
-    {
       "id": "walk-between-appointments",
       "topic": "신체활동",
       "title": "오래 앉았던 오전, 점심에는 한 바퀴 걸어요",
@@ -1382,6 +1374,14 @@
       "body": "세계보건기구가 성인에게 권하는 중강도 유산소 활동량은 주당 150~300분입니다. 평소 활동량이 적었다면 가벼운 산책부터 시작해 시간과 강도를 서서히 늘려 보세요.",
       "source": "세계보건기구 · WHO",
       "url": "https://www.who.int/europe/publications/i/item/9789240014886"
+    },
+    {
+      "id": "sun-protective-clothing",
+      "topic": "피부 건강",
+      "title": "햇볕 아래 오래 걷는 날에는 모자도 챙기세요",
+      "body": "챙이 넓은 모자와 가벼운 긴소매 옷을 준비하고, 야외에서는 그늘을 이용해 보세요. 미국피부과학회는 옷으로 가려지지 않는 피부에 자외선차단제를 함께 바르도록 권합니다.",
+      "source": "미국피부과학회 · AAD",
+      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels"
     }
   ],
   "health_readings": [
@@ -1485,8 +1485,71 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-26T01:15:23+00:00",
+      "verified_at": "2026-12-27T00:53:34+00:00",
       "videos": [
+        {
+          "title": "혈당만 재면 왜 모를까?",
+          "url": "https://www.youtube.com/watch?v=gZ9kJo60vRY",
+          "published": "2026-12-26T23:30:18+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/gZ9kJo60vRY/hqdefault.jpg",
+          "id": "gZ9kJo60vRY",
+          "summary": {
+            "basis": "요약 자료 미확보",
+            "points": [],
+            "source_url": "https://www.youtube.com/watch?v=gZ9kJo60vRY"
+          }
+        },
+        {
+          "title": "치매를 왜 제3의 당뇨라고 부를까?",
+          "url": "https://www.youtube.com/watch?v=-y2SmUo7rA0",
+          "published": "2026-12-26T10:30:24+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/-y2SmUo7rA0/hqdefault.jpg",
+          "id": "-y2SmUo7rA0",
+          "summary": {
+            "basis": "공개 자막 발췌",
+            "points": [
+              "포도당을 우리 뇌가 제일 좋아하는 에너지 원인데도 불구하고 알지 환 알하이머 환자는 포도당의 사용 능력이 45% 감소됐어요."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=-y2SmUo7rA0",
+            "start_seconds": [
+              26
+            ]
+          }
+        },
+        {
+          "title": "뇌는 에너지를 얼마나 쓸까?",
+          "url": "https://www.youtube.com/watch?v=HHboaMpnmAw",
+          "published": "2026-12-26T07:30:13+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/HHboaMpnmAw/hqdefault.jpg",
+          "id": "HHboaMpnmAw",
+          "summary": {
+            "basis": "공개 자막 자동 요약",
+            "points": [
+              "어떤 활동을 하든 뇌는 지속적으로 에너지를 소비한다고 소개합니다."
+            ],
+            "start_seconds": [
+              32
+            ],
+            "source_url": "https://www.youtube.com/watch?v=HHboaMpnmAw"
+          }
+        },
+        {
+          "title": "치매는 어느 날 갑자기 올까?",
+          "url": "https://www.youtube.com/watch?v=saH0l7fUvaY",
+          "published": "2026-12-26T02:17:39+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/saH0l7fUvaY/hqdefault.jpg",
+          "id": "saH0l7fUvaY",
+          "summary": {
+            "basis": "공개 자막 자동 요약",
+            "points": [
+              "치매가 갑자기 발생한다는 주장은 사실이 아니라고 설명합니다."
+            ],
+            "start_seconds": [
+              0
+            ],
+            "source_url": "https://www.youtube.com/watch?v=saH0l7fUvaY"
+          }
+        },
         {
           "title": "통풍은 왜 갑자기 터질까?",
           "url": "https://www.youtube.com/watch?v=83CGeJRUR6Y",
@@ -1560,76 +1623,6 @@
             ],
             "source_url": "https://www.youtube.com/watch?v=_0cKKpGVJzs"
           }
-        },
-        {
-          "title": "여성은 폐경 후 통풍이 늘어날까?",
-          "url": "https://www.youtube.com/watch?v=wPpA5nNkcrg",
-          "published": "2026-12-22T22:30:09+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/wPpA5nNkcrg/hqdefault.jpg",
-          "id": "wPpA5nNkcrg",
-          "summary": {
-            "basis": "공개 자막 발췌",
-            "points": [
-              "물론 호르몬 차이가 가장 큰데 여성의 에스트로겐이 소변 내에 칼슘을 배출시키고 결석을 억제하는 시트르산을 증가시키는 효과가 있어요."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=wPpA5nNkcrg",
-            "start_seconds": [
-              5
-            ]
-          }
-        },
-        {
-          "title": "매일 먹는 음식에 중금속이 들어 있을까?",
-          "url": "https://www.youtube.com/watch?v=aJDADhPzxmA",
-          "published": "2026-12-22T02:30:11+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/aJDADhPzxmA/hqdefault.jpg",
-          "id": "aJDADhPzxmA",
-          "summary": {
-            "basis": "공개 자막 자동 요약 · FreeTranscriptAPI",
-            "points": [
-              "식품 공급망에 존재하는 중금속이 몸으로 지속적으로 들어오고 있다는 점을 소개합니다.",
-              "식품이 산업용 화학 물질과 접촉할 수 있다는 점을 설명합니다."
-            ],
-            "start_seconds": [
-              0,
-              34
-            ],
-            "source_url": "https://www.youtube.com/watch?v=aJDADhPzxmA"
-          }
-        },
-        {
-          "title": "운동 많이 해도 통풍, 유전 때문일까?",
-          "url": "https://www.youtube.com/watch?v=1hUcgZM2cpc",
-          "published": "2026-12-21T22:30:03+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/1hUcgZM2cpc/hqdefault.jpg",
-          "id": "1hUcgZM2cpc",
-          "summary": {
-            "basis": "공개 자막 자동 요약 · FreeTranscriptAPI",
-            "points": [
-              "과한 운동이 탈수를 유발할 수 있음을 지적하며 통풍과의 관계를 제시합니다."
-            ],
-            "start_seconds": [
-              46
-            ],
-            "source_url": "https://www.youtube.com/watch?v=1hUcgZM2cpc"
-          }
-        },
-        {
-          "title": "하루 사과 한 개면 의사가 필요 없을까?",
-          "url": "https://www.youtube.com/watch?v=k-AQ-wyEllc",
-          "published": "2026-12-20T22:30:17+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/k-AQ-wyEllc/hqdefault.jpg",
-          "id": "k-AQ-wyEllc",
-          "summary": {
-            "basis": "공개 자막 발췌 · FreeTranscriptAPI",
-            "points": [
-              "그리고 특히 중년이 되면 우리 몸이 필요로 하는 영양소의 요구량은 서서히 증가합니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=k-AQ-wyEllc",
-            "start_seconds": [
-              34
-            ]
-          }
         }
       ]
     },
@@ -1639,7 +1632,7 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-26T01:15:23+00:00",
+      "verified_at": "2026-12-27T00:53:34+00:00",
       "videos": [
         {
           "title": "LDL 20까지 낮춰도 혈관 막힙니다. 50년째 속고 있는 동맥경화의 소름 돋는 진짜 원인 (이영훈, 닥터조 4부)",
@@ -1811,7 +1804,7 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-26T01:15:23+00:00",
+      "verified_at": "2026-12-27T00:53:34+00:00",
       "videos": [
         {
           "title": "대사 질환 #22: 인슐린 저항성이 혈압에 미치는 영향",
@@ -1970,15 +1963,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-26T10:15:23+09:00"
+      "verified_at": "2026-12-27T09:53:34+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-26T01:15:23+00:00"
+      "verified_at": "2026-12-27T00:53:34+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-26T10:15:23+09:00"
+      "verified_at": "2026-12-27T09:53:34+09:00"
     }
   }
 }
