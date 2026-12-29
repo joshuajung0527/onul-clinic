@@ -1,6 +1,88 @@
 {
-  "checked_at": "2026-12-28T10:14:20+09:00",
+  "checked_at": "2026-12-29T12:44:30+09:00",
   "articles": [
+    {
+      "id": "43250066",
+      "title": "Biomechanical stress in the retinal pigment epithelium surrounding laser scars in humans.",
+      "title_ko": "인간의 레이저 흉터 주변 망막 색소상피에서의 생체역학적 스트레스",
+      "topic": "레이저 치료",
+      "study_type": "학술논문",
+      "journal": "PLoS One",
+      "published": "2026-12-28",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43250066&rettype=abstract&retmode=text",
+      "reading_note": "추적 관찰 기간은 13개월에서 60개월 사이였습니다.",
+      "procedure_group": "레이저·IPL",
+      "title_type": "자동번역",
+      "note_type": "초록 발췌 · 자동번역",
+      "translation_key": "f3c2d444b70faa35782ea6425ab5713a56a29de73f56c190142ec78786827ce9",
+      "evidence": [
+        {
+          "label": "연구 결과",
+          "text": "추적 관찰 기간은 13개월에서 60개월 사이였습니다."
+        }
+      ],
+      "translation_checked": true
+    },
+    {
+      "id": "43244409",
+      "title": "Structured Clinician-Rated Assessment of Early Postoperative Cosmetic Appearance After Radiofrequency Ablation for Breast Cancer: A Single-Institution Preliminary Descriptive Case Series.",
+      "title_ko": "유방암에 대한 고주파 제거 후의 조기 수술 후 미용적 외관에 대한 의사 평가를 위한 구조화된 평가: 단일 기관의 예비 설명적 사례 시리즈",
+      "topic": "미용 시술",
+      "study_type": "증례 보고",
+      "journal": "Eur J Breast Health",
+      "published": "2026-12-28",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43244409&rettype=abstract&retmode=text",
+      "reading_note": "항목별 평균 점수는 4.82에서 5.00 사이였으며, 전체 평균은 4.96이었습니다.",
+      "procedure_group": "고주파·집속초음파",
+      "title_type": "자동번역",
+      "note_type": "초록 발췌 · 자동번역",
+      "translation_key": "95c8f31e55b95d5e4b52ed854bf6a7e0bc625d48fb07063bf3d1c5519670fc18",
+      "evidence": [
+        {
+          "label": "연구 결과",
+          "text": "항목별 평균 점수는 4.82에서 5.00 사이였으며, 전체 평균은 4.96이었습니다."
+        }
+      ],
+      "translation_checked": true
+    },
+    {
+      "id": "43244438",
+      "title": "Correlation Between Immediate Whitening Endpoints and Postinflammatory Hyperpigmentation After 755-nm Picosecond Alexandrite Laser Treatment of Benign Pigmented Lesions: Two Cohorts of 598 Patients.",
+      "title_ko": "양성 색소 침착 병변에 대한 755-nm 피코초 레이저 치료 후 즉각적인 색조 개선 종점과 염증 후 과다색소화 간의 상관관계: 598명의 환자를 대상으로 한 두 그룹 연구",
+      "topic": "레이저 치료",
+      "study_type": "학술논문",
+      "journal": "Lasers Surg Med",
+      "published": "2026-12-27",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43244438&rettype=abstract&retmode=text",
+      "reading_note": "95.6%와 98.4%에서 개선이 기록되었습니다.",
+      "procedure_group": "레이저·IPL",
+      "title_type": "자동번역",
+      "note_type": "초록 발췌 · 자동번역",
+      "translation_key": "489f8f8b38c7df0d9335e8dbca1fa4a52008683e9dd4e156bb5f82013c3eaa22",
+      "evidence": [
+        {
+          "label": "연구 결과",
+          "text": "95.6%와 98.4%에서 개선이 기록되었습니다."
+        }
+      ],
+      "translation_checked": true
+    },
+    {
+      "id": "43249240",
+      "title": "Radiofrequency and Hyaluronic Acid Fillers for Nasolabial Folds: A Narrative Review Informing Evidence-Based Clinical Decision-Making.",
+      "title_ko": "팔자주름을 위한 고주파 및 히알루론산 필러: 근거 기반 임상 결정에 도움이 되는 서술적 리뷰",
+      "topic": "미용 시술",
+      "study_type": "문헌고찰",
+      "journal": "Clin Cosmet Investig Dermatol",
+      "published": "2026-12-23",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43249240&rettype=abstract&retmode=text",
+      "reading_note": "검토한 연구의 범위와 각 결론의 근거가 되는 원 연구를 확인해 보세요.",
+      "procedure_group": "필러·콜라겐 자극제",
+      "title_type": "자동번역",
+      "note_type": "읽을 때 확인할 점",
+      "translation_key": "09c6d730b7c9f9a7524a09192199884ac0b48a80fa691402013dc114a85613c7",
+      "translation_checked": true
+    },
     {
       "id": "42139544",
       "title": "A Comparative Multimodal Approach to Post-Inflammatory Hyperpigmentation After Energy-Assisted Liposuction: Laser Therapy With or Without Hyperbaric Oxygen.",
@@ -380,60 +462,20 @@
       "note_type": "초록 요약"
     },
     {
-      "id": "43108280",
-      "title": "Laser-assisted scar healing using a three-dimensional 1550-nm non-ablative fractional laser: a retrospective case series.",
-      "title_ko": "수술 흉터에 비박피성 프랙셔널 레이저를 적용한 10례",
-      "topic": "레이저 치료",
-      "study_type": "후향적 증례군",
-      "journal": "Lasers Med Sci",
-      "published": "2026-11-30",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43108280&rettype=abstract&retmode=text",
-      "reading_note": "수술 후 레이저 치료를 받은 성인 10명의 기록에서 3개월 뒤 흉터 평가 점수가 낮아졌습니다. 자연 치유와 치료의 영향을 구분할 대조군이 없는 후향적 증례군입니다.",
-      "procedure_group": "레이저·IPL",
-      "evidence": [
-        {
-          "label": "연구 대상",
-          "text": "서로 다른 수술을 받은 성인 10명의 흉터를 조사했습니다. 6명은 수술 후 2~6주에, 4명은 3개월 이후에 비박피성 프랙셔널 레이저 치료를 받았습니다."
-        },
-        {
-          "label": "연구 결과",
-          "text": "치료 3개월 뒤 10명 모두 밴쿠버 흉터 척도 점수가 낮아졌습니다. 이 표본에서는 조기 치료군의 감소 폭이 더 컸습니다."
-        },
-        {
-          "label": "읽을 때 유의할 점",
-          "text": "대조군이 없어 자연 치유와 시술 효과를 구분하기 어렵습니다. 늦게 치료한 군에는 흉터 통증을 주된 이유로 치료받은 한 명도 포함됐습니다."
-        }
-      ],
-      "title_type": "편집 제목",
-      "note_type": "초록 요약"
-    },
-    {
-      "id": "43108254",
-      "title": "Long-term course of 202 mature burn scars managed with dual-step CO₂ laser therapy and adjuncts: a retrospective case series.",
-      "title_ko": "오래된 화상 흉터의 장기 관리 결과",
-      "topic": "레이저 치료",
-      "study_type": "후향적 증례군",
-      "journal": "Lasers Med Sci",
-      "published": "2026-11-30",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43108254&rettype=abstract&retmode=text",
-      "reading_note": "202명의 치료 전후 사진에서 흉터 점수가 낮아졌습니다. 대부분 스테로이드 치료를 병용했고 평가자가 치료 사실을 알고 있어, 변화에서 이산화탄소 레이저의 기여만 따로 판단하기 어렵습니다.",
-      "procedure_group": "레이저·IPL",
-      "evidence": [
-        {
-          "label": "연구 대상",
-          "text": "화상 흉터가 생긴 지 평균 24.9년이 지난 환자 202명의 치료 전후 사진을 후향적으로 평가했습니다."
-        },
-        {
-          "label": "연구 결과",
-          "text": "이산화탄소 레이저와 보조 치료를 포함한 전체 관리 기간의 중앙값은 40개월이었습니다. 사진에서 평가한 밴쿠버 흉터 척도 점수는 평균 6.83점에서 1.36점으로 낮아졌습니다."
-        },
-        {
-          "label": "읽을 때 유의할 점",
-          "text": "환자의 93.6%가 스테로이드를 병용했습니다. 대조군이 없고 치료법 개발자가 전후 사진을 구분해 평가해, 레이저 단독 효과를 가려내기 어렵습니다."
-        }
-      ],
-      "title_type": "편집 제목",
-      "note_type": "초록 요약"
+      "id": "43249462",
+      "title": "A Comparative Evaluation of the Efficacy of Intradermal Injection of Tranexamic Acid Versus Topical 35% Glycolic Acid Peel in the Management of Melasma.",
+      "title_ko": "기미 치료에서 트라네삭산 액제의 피부내 주사와 35% 글리콜산 펄의 국소 사용의 유효성에 대한 비교 평가",
+      "topic": "미용 시술",
+      "study_type": "학술논문",
+      "journal": "Cureus",
+      "published": "2026-11-27",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43249462&rettype=abstract&retmode=text",
+      "reading_note": "원문에서 연구 설계와 대상, 평가 지표와 한계를 살펴보세요.",
+      "procedure_group": "박피·마이크로니들링",
+      "title_type": "자동번역",
+      "note_type": "읽을 때 확인할 점",
+      "translation_key": "b44139ef61070450e6cbf478a326f226b171c90ff9553151d9f127336e21ce7b",
+      "translation_checked": true
     },
     {
       "id": "43239419",
@@ -762,34 +804,6 @@
       "note_type": "초록 요약"
     },
     {
-      "id": "43075101",
-      "title": "Calcium hydroxylapatite for décolleté rejuvenation: a prospective study of structural and aesthetic outcomes.",
-      "title_ko": "칼슘 하이드록실아파타이트 시술 후 목 아래 가슴 피부 두께 변화",
-      "topic": "미용 시술",
-      "study_type": "전향적 단일군 연구",
-      "journal": "Front Surg",
-      "published": "2026-11-09",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43075101&rettype=abstract&retmode=text",
-      "reading_note": "두 검사 모두 평균 두께 증가를 보였으나 개인별 변화량의 일치도는 낮았습니다. 임상 종합 점수는 22명 중 21명에서 개선됐습니다. 대조군이 없고 관찰 기간이 짧습니다. 두께 증가만으로 콜라겐 생성 정도를 판단하기 어렵습니다.",
-      "procedure_group": "필러·콜라겐 자극제",
-      "evidence": [
-        {
-          "label": "연구 대상",
-          "text": "여성 22명의 목 아래 가슴 피부를 120일까지 추적하고 두 가지 초음파 검사로 두께를 측정했습니다."
-        },
-        {
-          "label": "연구 결과",
-          "text": "두 검사 모두 평균 두께 증가를 보였으나 개인별 변화량의 일치도는 낮았습니다. 임상 종합 점수는 22명 중 21명에서 개선됐습니다."
-        },
-        {
-          "label": "읽을 때 유의할 점",
-          "text": "대조군이 없고 관찰 기간이 짧습니다. 두께 증가만으로 콜라겐 생성 정도를 판단하기 어렵습니다."
-        }
-      ],
-      "title_type": "편집 제목",
-      "note_type": "초록 요약"
-    },
-    {
       "id": "43003974",
       "title": "Combined Acupotomy Subcision and Botulinum Toxin Type A: A Synergistic Approach for Sustained Improvement in Moderate-to-severe Glabellar Frown Lines.",
       "title_ko": "미간 주름에 톡신과 피하절개를 병용한 세 군 비교",
@@ -980,34 +994,6 @@
       "note_type": "초록 요약"
     },
     {
-      "id": "43045406",
-      "title": "Next-Level Facial Rejuvenation with Helium Radiofrequency Plasma: Subdermal Tissue Contraction and Skin Resurfacing.",
-      "title_ko": "헬륨 플라스마 고주파의 얼굴·목 미용 적용 범위",
-      "topic": "미용 시술",
-      "study_type": "기술 문헌고찰",
-      "journal": "Facial Plast Surg Clin North Am",
-      "published": "2026-10-23",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43045406&rettype=abstract&retmode=text",
-      "reading_note": "얼굴·목의 피하 조직 수축과 피부 표면 재생술을 나누어 기술한 문헌고찰입니다. 시술별 효과 크기나 합병증 빈도를 비교할 수 있는 수치는 초록에 제시되지 않았습니다.",
-      "procedure_group": "고주파·집속초음파",
-      "evidence": [
-        {
-          "label": "연구 대상",
-          "text": "얼굴·목의 회춘 시술에서 헬륨 플라스마 고주파를 사용한 두 가지 적용 분야를 다룬 문헌고찰입니다. 피부 표면 재생술은 피츠패트릭 피부 유형 I~III을 중심으로 설명합니다."
-        },
-        {
-          "label": "연구 결과",
-          "text": "저자들은 피하 조직을 수축시키는 접근과 피부 표면을 재생시키는 접근의 표적 조직과 작용 원리를 구분했습니다."
-        },
-        {
-          "label": "읽을 때 유의할 점",
-          "text": "초록에는 환자 수, 비교군, 효과 및 이상반응의 빈도가 제시되지 않았습니다. 임상 효과의 크기를 가늠할 때는 별도의 비교 연구를 함께 확인해야 합니다."
-        }
-      ],
-      "title_type": "편집 제목",
-      "note_type": "초록 요약"
-    },
-    {
       "id": "43028318",
       "title": "Application of High-Frequency Ultrasound (48 MHz) in Imaging and Evaluating the Effectiveness of Microneedling in Reducing Striae Distensae-A Pilot Study.",
       "title_ko": "복부 튼살 미세침 연구, 사진과 초음파 결과는 같았을까?",
@@ -1114,34 +1100,6 @@
         {
           "label": "읽을 때 유의할 점",
           "text": "진료 현장에서 치료법을 선택한 후향적 연구라 두 군의 출발점이 다를 수 있습니다. 시술 직후 이상사례는 마지막 시술 후 1주 범위에서 조사했습니다."
-        }
-      ],
-      "title_type": "편집 제목",
-      "note_type": "초록 요약"
-    },
-    {
-      "id": "43042366",
-      "title": "Microneedling-Assisted Delivery of Topical Adapalene vs Trichloroacetic Acid for the Treatment of Atrophic Postacne Scars: Randomized Controlled Clinical Trial.",
-      "title_ko": "위축성 여드름 흉터에서 미세침 단독과 두 병용 요법 비교",
-      "topic": "미용 시술",
-      "study_type": "무작위 3군 비교 시험",
-      "journal": "J Clin Aesthet Dermatol",
-      "published": "2026-10",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43042366&rettype=abstract&retmode=text",
-      "reading_note": "60명을 대상으로 한 연구에서 미세침에 트리클로로아세트산을 병용한 군의 개선이 아다팔렌 병용군과 미세침 단독군보다 컸습니다.",
-      "procedure_group": "박피·마이크로니들링",
-      "evidence": [
-        {
-          "label": "연구 대상",
-          "text": "위축성 여드름 흉터 환자를 트리클로로아세트산 병용, 아다팔렌 병용, 미세침 단독군으로 각 20명씩 무작위 배정했습니다."
-        },
-        {
-          "label": "연구 결과",
-          "text": "두 병용군은 모두 단독군보다 개선이 컸으며, 병용군끼리의 비교에서는 트리클로로아세트산군이 더 좋은 임상 결과를 보였습니다."
-        },
-        {
-          "label": "읽을 때 유의할 점",
-          "text": "군별 대상자가 20명이고 추적 기간이 짧았습니다. 장기적인 효과와 드문 이상사례를 평가하기에는 제한이 있습니다."
         }
       ],
       "title_type": "편집 제목",
@@ -1328,14 +1286,6 @@
   ],
   "tips": [
     {
-      "id": "sunscreen-label",
-      "topic": "피부 건강",
-      "title": "외출 전, 자외선차단제의 세 가지 표시를 확인하세요",
-      "body": "미국피부과학회는 UVA와 UVB를 모두 차단하는 광범위 차단, SPF 30 이상, 내수성을 선택 기준으로 제시합니다. 땀을 흘리거나 물에 들어갈 때는 제품에 표시된 내수 지속 시간도 확인하세요.",
-      "source": "미국피부과학회 · AAD",
-      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen"
-    },
-    {
       "id": "consistent-sleep",
       "topic": "수면",
       "title": "내일 아침을 위해 잠드는 시간을 정해 보세요",
@@ -1382,6 +1332,14 @@
       "body": "점심을 먹고 잠깐 산책하거나 가까운 곳에 걸어 다녀와 보세요. 질병관리청은 앉아서 보내는 시간을 줄이고 일상에서 움직이는 시간을 늘리도록 권합니다.",
       "source": "질병관리청 국가건강정보포털",
       "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6251"
+    },
+    {
+      "id": "sunscreen-label",
+      "topic": "피부 건강",
+      "title": "외출 전, 자외선차단제의 세 가지 표시를 확인하세요",
+      "body": "미국피부과학회는 UVA와 UVB를 모두 차단하는 광범위 차단, SPF 30 이상, 내수성을 선택 기준으로 제시합니다. 땀을 흘리거나 물에 들어갈 때는 제품에 표시된 내수 지속 시간도 확인하세요.",
+      "source": "미국피부과학회 · AAD",
+      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen"
     }
   ],
   "health_readings": [
@@ -1484,7 +1442,7 @@
       "name": "닥터조",
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
-      "status": "ok",
+      "status": "stale",
       "verified_at": "2026-12-28T01:14:20+00:00",
       "videos": [
         {
@@ -1609,7 +1567,7 @@
       "name": "닥터쓰리",
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
-      "status": "ok",
+      "status": "stale",
       "verified_at": "2026-12-28T01:14:20+00:00",
       "videos": [
         {
@@ -1781,7 +1739,7 @@
       "name": "닥터덕",
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
-      "status": "ok",
+      "status": "stale",
       "verified_at": "2026-12-28T01:14:20+00:00",
       "videos": [
         {
@@ -1941,15 +1899,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-28T10:14:20+09:00"
+      "verified_at": "2026-12-29T12:44:30+09:00"
     },
     "videos": {
-      "state": "ok",
+      "state": "stale",
       "verified_at": "2026-12-28T01:14:20+00:00"
     },
     "health_readings": {
-      "state": "stale",
-      "verified_at": "2026-12-27T09:53:34+09:00"
+      "state": "ok",
+      "verified_at": "2026-12-29T12:44:30+09:00"
     }
   }
 }
