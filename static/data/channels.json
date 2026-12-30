@@ -6,10 +6,129 @@
     "fullName": "닥터조의 건강이야기",
     "handle": "@drjoshuacho",
     "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
-    "checkedAt": "2026-12-29T03:44:30+00:00",
-    "status": "stale",
-    "lastSuccessAt": "2026-12-28T01:14:20+00:00",
+    "checkedAt": "2026-12-30T01:54:03+00:00",
+    "status": "ok",
+    "lastSuccessAt": "2026-12-30T01:54:03+00:00",
     "videos": [
+      {
+        "id": "SHbg-r2crcA",
+        "title": "항산화제, 많이 먹을수록 좋을까?",
+        "url": "https://www.youtube.com/watch?v=SHbg-r2crcA",
+        "publishedAt": "2026-12-29T22:30:36+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/SHbg-r2crcA/hqdefault.jpg",
+        "model_checked_on": "2026-12-30",
+        "summary": {
+          "basis": "공개 자막 발췌",
+          "points": [
+            "산하가 일어나야 세포 신호도 전달이 돼요."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=SHbg-r2crcA",
+          "start_seconds": [
+            16
+          ]
+        }
+      },
+      {
+        "id": "f6ox3IwZ7LM",
+        "title": "포도당을 못 쓰는 뇌, 대체 연료가 있을까?",
+        "url": "https://www.youtube.com/watch?v=f6ox3IwZ7LM",
+        "publishedAt": "2026-12-29T10:30:26+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/f6ox3IwZ7LM/hqdefault.jpg",
+        "model_checked_on": "2026-12-30",
+        "summary": {
+          "basis": "공개 자막 자동 요약",
+          "points": [
+            "뇌의 에너지 공급을 위한 대체 연료로서 키톤의 효과가 실험적으로 검증된다고 소개합니다."
+          ],
+          "start_seconds": [
+            28
+          ],
+          "source_url": "https://www.youtube.com/watch?v=f6ox3IwZ7LM"
+        }
+      },
+      {
+        "id": "yXyX_51cuKQ",
+        "title": "베타아밀로이드만 없애면 치매가 끝날까?",
+        "url": "https://www.youtube.com/watch?v=yXyX_51cuKQ",
+        "publishedAt": "2026-12-29T02:30:07+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/yXyX_51cuKQ/hqdefault.jpg",
+        "model_checked_on": "2026-12-30",
+        "summary": {
+          "basis": "공개 자막 자동 요약",
+          "points": [
+            "치매와 베타아밀로이드 플라크 간의 인과관계가 명확하지 않다고 소개합니다."
+          ],
+          "start_seconds": [
+            7
+          ],
+          "source_url": "https://www.youtube.com/watch?v=yXyX_51cuKQ"
+        }
+      },
+      {
+        "id": "ziRU4AO_oqQ",
+        "title": "건망증과 치매, 어떻게 다를까?",
+        "url": "https://www.youtube.com/watch?v=ziRU4AO_oqQ",
+        "publishedAt": "2026-12-28T22:30:26+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/ziRU4AO_oqQ/hqdefault.jpg",
+        "model_checked_on": "2026-12-30",
+        "summary": {
+          "basis": "공개 자막 자동 요약",
+          "points": [
+            "약속 시간과 장소를 기억하지 못한다고 소개합니다."
+          ],
+          "start_seconds": [
+            9
+          ],
+          "source_url": "https://www.youtube.com/watch?v=ziRU4AO_oqQ"
+        }
+      },
+      {
+        "id": "j5Fri5-KyhU",
+        "title": "당뇨 진단 전이면 안심해도 될까?",
+        "url": "https://www.youtube.com/watch?v=j5Fri5-KyhU",
+        "publishedAt": "2026-12-28T10:30:36+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/j5Fri5-KyhU/hqdefault.jpg",
+        "summary": {
+          "basis": "요약 자료 미확보",
+          "points": [],
+          "source_url": "https://www.youtube.com/watch?v=j5Fri5-KyhU"
+        }
+      },
+      {
+        "id": "0xStiatCauU",
+        "title": "병원 환자 70%는 이것 하나로 해결됩니다. 당뇨·LDL·치매·암의 뿌리, 인슐린 저항성 | 닥터조 강연",
+        "url": "https://www.youtube.com/watch?v=0xStiatCauU",
+        "publishedAt": "2026-12-28T09:00:24+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/0xStiatCauU/hqdefault.jpg",
+        "summary": {
+          "basis": "제작자 챕터 발췌",
+          "points": [
+            "이 강연의 핵심 장면",
+            "오늘 강연, 다섯 가지",
+            "1. 인슐린 저항성이 만드는 병들"
+          ],
+          "source_url": "https://www.youtube.com/watch?v=0xStiatCauU",
+          "start_seconds": [
+            0,
+            30,
+            34
+          ]
+        }
+      },
+      {
+        "id": "zrHa3Vuqp4k",
+        "title": "치매는 유전일까?",
+        "url": "https://www.youtube.com/watch?v=zrHa3Vuqp4k",
+        "publishedAt": "2026-12-28T02:30:10+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/zrHa3Vuqp4k/hqdefault.jpg",
+        "summary": {
+          "basis": "제작자 설명 발췌",
+          "points": [
+            "\"치매가 유전질환이 아니라 대사질환이잖아요.\" 닥터조가 아포E 유전자를 어떻게 봐야 하는지 말하는 대목입니다."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=zrHa3Vuqp4k"
+        }
+      },
       {
         "id": "E1vINHVa6j8",
         "title": "유전자가 있으면 다 걸릴까?",
@@ -22,116 +141,6 @@
           "points": [],
           "source_url": "https://www.youtube.com/watch?v=E1vINHVa6j8"
         }
-      },
-      {
-        "id": "hIGe0yHUbTA",
-        "title": "위산억제제, 오래 먹어도 될까?",
-        "url": "https://www.youtube.com/watch?v=hIGe0yHUbTA",
-        "publishedAt": "2026-12-27T10:30:09+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/hIGe0yHUbTA/hqdefault.jpg",
-        "model_checked_on": "2026-12-28",
-        "summary": {
-          "basis": "제작자 설명 발췌",
-          "points": [
-            "\"위산억제제는 원래 오래 먹으면 안 되는 약이에요.\" 닥터조가 위산억제제와 비타민 B12 흡수를 이야기하는 대목입니다."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=hIGe0yHUbTA"
-        }
-      },
-      {
-        "id": "FJksdq89iO0",
-        "title": "우리는 왜 꿈을 꿀까?",
-        "url": "https://www.youtube.com/watch?v=FJksdq89iO0",
-        "publishedAt": "2026-12-27T07:30:31+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/FJksdq89iO0/hqdefault.jpg",
-        "model_checked_on": "2026-12-28",
-        "summary": {
-          "basis": "제작자 설명 발췌",
-          "points": [
-            "\"잠자는 시간이 너무 위험한 시간이거든요."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=FJksdq89iO0"
-        }
-      },
-      {
-        "id": "FxUyy66Fihw",
-        "title": "치매, 고칠 수 있을까?",
-        "url": "https://www.youtube.com/watch?v=FxUyy66Fihw",
-        "publishedAt": "2026-12-27T02:30:39+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/FxUyy66Fihw/hqdefault.jpg",
-        "model_checked_on": "2026-12-28",
-        "summary": {
-          "basis": "요약 자료 미확보",
-          "points": [],
-          "source_url": "https://www.youtube.com/watch?v=FxUyy66Fihw"
-        }
-      },
-      {
-        "id": "gZ9kJo60vRY",
-        "title": "혈당만 재면 왜 모를까?",
-        "url": "https://www.youtube.com/watch?v=gZ9kJo60vRY",
-        "publishedAt": "2026-12-26T23:30:18+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/gZ9kJo60vRY/hqdefault.jpg",
-        "model_checked_on": "2026-12-28",
-        "summary": {
-          "basis": "요약 자료 미확보",
-          "points": [],
-          "source_url": "https://www.youtube.com/watch?v=gZ9kJo60vRY"
-        }
-      },
-      {
-        "id": "-y2SmUo7rA0",
-        "title": "치매를 왜 제3의 당뇨라고 부를까?",
-        "url": "https://www.youtube.com/watch?v=-y2SmUo7rA0",
-        "publishedAt": "2026-12-26T10:30:24+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/-y2SmUo7rA0/hqdefault.jpg",
-        "model_checked_on": "2026-12-27",
-        "summary": {
-          "basis": "공개 자막 발췌",
-          "points": [
-            "포도당을 우리 뇌가 제일 좋아하는 에너지 원인데도 불구하고 알지 환 알하이머 환자는 포도당의 사용 능력이 45% 감소됐어요."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=-y2SmUo7rA0",
-          "start_seconds": [
-            26
-          ]
-        }
-      },
-      {
-        "id": "HHboaMpnmAw",
-        "title": "뇌는 에너지를 얼마나 쓸까?",
-        "url": "https://www.youtube.com/watch?v=HHboaMpnmAw",
-        "publishedAt": "2026-12-26T07:30:13+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/HHboaMpnmAw/hqdefault.jpg",
-        "model_checked_on": "2026-12-27",
-        "summary": {
-          "basis": "공개 자막 자동 요약",
-          "points": [
-            "어떤 활동을 하든 뇌는 지속적으로 에너지를 소비한다고 소개합니다."
-          ],
-          "start_seconds": [
-            32
-          ],
-          "source_url": "https://www.youtube.com/watch?v=HHboaMpnmAw"
-        }
-      },
-      {
-        "id": "saH0l7fUvaY",
-        "title": "치매는 어느 날 갑자기 올까?",
-        "url": "https://www.youtube.com/watch?v=saH0l7fUvaY",
-        "publishedAt": "2026-12-26T02:17:39+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/saH0l7fUvaY/hqdefault.jpg",
-        "model_checked_on": "2026-12-27",
-        "summary": {
-          "basis": "공개 자막 자동 요약",
-          "points": [
-            "치매가 갑자기 발생한다는 주장은 사실이 아니라고 설명합니다."
-          ],
-          "start_seconds": [
-            0
-          ],
-          "source_url": "https://www.youtube.com/watch?v=saH0l7fUvaY"
-        }
       }
     ]
   },
@@ -142,9 +151,9 @@
     "fullName": "닥터쓰리 - 한미일의사의 쉬운 의학",
     "handle": "@doctor333",
     "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
-    "checkedAt": "2026-12-29T03:44:30+00:00",
-    "status": "stale",
-    "lastSuccessAt": "2026-12-28T01:14:20+00:00",
+    "checkedAt": "2026-12-30T01:54:03+00:00",
+    "status": "ok",
+    "lastSuccessAt": "2026-12-30T01:54:03+00:00",
     "videos": [
       {
         "id": "fuJiiwTgGX8",
@@ -318,9 +327,9 @@
     "fullName": "닥터덕 Dr Duk",
     "handle": "@DrDuk",
     "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
-    "checkedAt": "2026-12-29T03:44:30+00:00",
-    "status": "stale",
-    "lastSuccessAt": "2026-12-28T01:14:20+00:00",
+    "checkedAt": "2026-12-30T01:54:03+00:00",
+    "status": "ok",
+    "lastSuccessAt": "2026-12-30T01:54:03+00:00",
     "videos": [
       {
         "id": "WPtl4kCw1Fc",
@@ -388,7 +397,7 @@
         "url": "https://www.youtube.com/watch?v=kiop8N4-V18",
         "publishedAt": "2026-12-14T15:00:11+00:00",
         "thumbnail": "https://i.ytimg.com/vi/kiop8N4-V18/hqdefault.jpg",
-        "model_checked_on": "2026-12-28",
+        "model_checked_on": "2026-12-30",
         "summary": {
           "basis": "요약 자료 미확보",
           "points": [],
