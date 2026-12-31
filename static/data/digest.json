@@ -1,6 +1,28 @@
 {
-  "checked_at": "2026-12-30T10:54:03+09:00",
+  "checked_at": "2026-12-31T10:45:04+09:00",
   "articles": [
+    {
+      "id": "43258093",
+      "title": "Laser and Light-Based Therapies for Pseudofolliculitis Barbae in Skin of Color: A Systematic Review.",
+      "title_ko": "색소 피부의 거품성 모낭염에 대한 레이저 및 빛 기반 치료: 체계적 리뷰",
+      "topic": "레이저 치료",
+      "study_type": "체계적 문헌고찰",
+      "journal": "Lasers Surg Med",
+      "published": "2026-12-30",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43258093&rettype=abstract&retmode=text",
+      "reading_note": "국소적으로 적용된 에플로니틴과의 병용 치료가 가장 큰 치료 반응을 보였으며, 발진의 96.1%와 머리카락 밀도의 91.7% 감소를 유발했습니다.",
+      "procedure_group": "레이저·IPL",
+      "title_type": "자동번역",
+      "note_type": "초록 발췌 · 자동번역",
+      "translation_key": "35b178c405698d79851bf0cbc5cb9b77c908d5a5fe67833b209dfb026ff31274",
+      "evidence": [
+        {
+          "label": "연구 결과",
+          "text": "국소적으로 적용된 에플로니틴과의 병용 치료가 가장 큰 치료 반응을 보였으며, 발진의 96.1%와 머리카락 밀도의 91.7% 감소를 유발했습니다."
+        }
+      ],
+      "translation_checked": true
+    },
     {
       "id": "43250066",
       "title": "Biomechanical stress in the retinal pigment epithelium surrounding laser scars in humans.",
@@ -418,13 +440,13 @@
       "procedure_group": "필러·콜라겐 자극제",
       "title_type": "자동번역",
       "note_type": "초록 발췌 · 자동번역",
-      "translation_key": "bed851bc38612a6ace90adf11a341d4ec42efd3e4ff81cdb301e3c0c4f12dc97",
       "evidence": [
         {
           "label": "연구 결과",
           "text": "히알루론산 필러는 그 역전 가능성과 비교적 안정적인 안전성 증거 때문에 선호되었지만, 생체 자극제 및 영구적인 필러는 더 큰 주의가 필요했습니다."
         }
       ],
+      "translation_key": "bed851bc38612a6ace90adf11a341d4ec42efd3e4ff81cdb301e3c0c4f12dc97",
       "translation_checked": true
     },
     {
@@ -854,34 +876,6 @@
       "note_type": "초록 요약"
     },
     {
-      "id": "43047214",
-      "title": "Radiofrequency Microneedling Versus Fractional Laser for the Treatment of Atrophic Acne Scars: A Systematic Review and Meta-Analysis.",
-      "title_ko": "위축성 여드름 흉터에서 고주파 마이크로니들링과 프랙셔널 레이저 비교",
-      "topic": "레이저 치료",
-      "study_type": "체계적 문헌고찰·메타분석",
-      "journal": "J Cosmet Dermatol",
-      "published": "2026-11-04",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43047214&rettype=abstract&retmode=text",
-      "reading_note": "두 방식 모두 흉터 점수가 개선됐습니다. 여러 연구에서 개선 정도는 비슷했고 고주파 마이크로니들링 쪽에서 색소 이상과 회복 부담이 적게 보고됐습니다. 여러 평가 지표가 사용됐고 연구 수가 적습니다. 특정 흉터 유형에서 어느 방법이 더 효과적인지는 추가 비교가 필요합니다.",
-      "procedure_group": "레이저·IPL",
-      "evidence": [
-        {
-          "label": "연구 대상",
-          "text": "위축성 여드름 흉터를 두 방식으로 치료한 무작위 또는 전향적 비교 연구 8편을 검토했습니다."
-        },
-        {
-          "label": "연구 결과",
-          "text": "두 방식 모두 흉터 점수가 개선됐습니다. 여러 연구에서 개선 정도는 비슷했고 고주파 마이크로니들링 쪽에서 색소 이상과 회복 부담이 적게 보고됐습니다."
-        },
-        {
-          "label": "읽을 때 유의할 점",
-          "text": "여러 평가 지표가 사용됐고 연구 수가 적습니다. 특정 흉터 유형에서 어느 방법이 더 효과적인지는 추가 비교가 필요합니다."
-        }
-      ],
-      "title_type": "편집 제목",
-      "note_type": "초록 요약"
-    },
-    {
       "id": "42975541",
       "title": "Clinical Outcomes and Patient-Centered Benefits of Fractional Microneedling Radiofrequency for Atrophic Acne Scars: A Retrospective Study.",
       "title_ko": "위축성 여드름 흉터의 미세침 고주파와 환자 삶의 질",
@@ -1166,6 +1160,28 @@
       "translation_checked": true
     },
     {
+      "id": "42429955",
+      "title": "Laser, Microneedling, and Combination Therapies for Moderate to Severe Acne Atrophic Scars: A Systematic Review and Network Meta-Analysis.",
+      "title_ko": "중등도에서 심한 여드름 위축성 흉터를 위한 레이저, 마이크로니들링 및 병합 치료: 체계적 리뷰 및 네트워크 메타분석.",
+      "topic": "미용 시술",
+      "study_type": "메타분석",
+      "journal": "Aesthetic Plast Surg",
+      "published": "2026-07-10",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42429955&rettype=abstract&retmode=text",
+      "reading_note": "통계적으로 유의한 개선율을 보였으며, CO2 레이저 + 국소 인슐린, CO2 레이저 + PRP, 그리고 마이크로니들링 + PRP가 가장 유리한 순위를 보였습니다.",
+      "procedure_group": "박피·마이크로니들링",
+      "title_type": "자동번역",
+      "note_type": "초록 발췌 · 자동번역",
+      "translation_key": "3fb864baf20130b680dbc9eed2b73c2c2cd083a235aad4cfce9bd191f15988de",
+      "evidence": [
+        {
+          "label": "연구 결과",
+          "text": "통계적으로 유의한 개선율을 보였으며, CO2 레이저 + 국소 인슐린, CO2 레이저 + PRP, 그리고 마이크로니들링 + PRP가 가장 유리한 순위를 보였습니다."
+        }
+      ],
+      "translation_checked": true
+    },
+    {
       "id": "42324392",
       "title": "Microneedling with Topical Insulin Versus Microneedling with Platelet-rich Plasma for Post-Acne Scars: A Systematic Review and Meta-Analysis with Trial Sequential Analysis.",
       "title_ko": "여드름 흉터 미세침 병용 요법, 반응률과 흉터 점수의 차이",
@@ -1222,34 +1238,6 @@
       "note_type": "초록 요약"
     },
     {
-      "id": "42602406",
-      "title": "Efficacy and safety of microneedling with tranexamic acid versus microneedling with vitamin C in the treatment of melasma: a systematic review and meta-analysis.",
-      "title_ko": "기미 미세침 병용 성분, 트라넥삼산과 비타민 C 비교",
-      "topic": "미용 시술",
-      "study_type": "체계적 문헌고찰·메타분석",
-      "journal": "J Med Life",
-      "published": "2026-06",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42602406&rettype=abstract&retmode=text",
-      "reading_note": "연구 8건을 종합했을 때 기미 중증도 개선에서 두 병용 성분 간 유의한 차이는 확인되지 않았습니다. 두 치료가 동등하다는 결론을 뒷받침하는 설계는 아니었습니다.",
-      "procedure_group": "박피·마이크로니들링",
-      "evidence": [
-        {
-          "label": "연구 대상",
-          "text": "기미 환자 232명이 참여한 연구에서 미세침과 트라넥삼산 또는 비타민 C를 병용한 결과를 비교했습니다."
-        },
-        {
-          "label": "연구 결과",
-          "text": "중증도 변화의 표준화 효과크기는 −0.123이었고 95% 신뢰구간은 −0.311~0.065로 0을 포함했습니다. 6~16주의 추적 기간에 보고된 이상사례는 주로 가볍고 일시적이었습니다."
-        },
-        {
-          "label": "읽을 때 유의할 점",
-          "text": "추적이 짧아 재발과 뒤늦은 색소 변화는 판단하기 어렵습니다. 통계적으로 차이가 없었다는 결과만으로 두 치료의 효과가 같다고 할 수 없습니다."
-        }
-      ],
-      "title_type": "편집 제목",
-      "note_type": "초록 요약"
-    },
-    {
       "id": "41978687",
       "title": "Injectable Fillers for Atrophic Acne Scars: A Systematic Review of Mechanisms, Evidence, and Clinical Algorithms.",
       "title_ko": "위축성 여드름 흉터에 필러를 사용한 연구의 결과와 이상반응",
@@ -1279,14 +1267,6 @@
     }
   ],
   "tips": [
-    {
-      "id": "compare-sodium",
-      "topic": "식생활",
-      "title": "장을 볼 때 같은 식품의 나트륨을 비교해 보세요",
-      "body": "가공식품을 고를 때는 같은 양을 기준으로 나트륨 함량을 비교해 보세요. 국이나 찌개를 먹을 때 건더기 위주로 먹는 것도 평소 염분을 줄이는 방법입니다.",
-      "source": "질병관리청 국가건강정보포털",
-      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6855"
-    },
     {
       "id": "fruit-and-vegetables",
       "topic": "식생활",
@@ -1334,9 +1314,23 @@
       "body": "미국 질병통제예방센터는 매일 비슷한 시간에 잠들고 일어나는 습관을 권합니다. 취침 30분 전에는 휴대전화와 TV를 끄고, 침실을 조용하고 시원하게 정리해 보세요.",
       "source": "미국 질병통제예방센터 · CDC",
       "url": "https://www.cdc.gov/sleep/about/"
+    },
+    {
+      "id": "compare-sodium",
+      "topic": "식생활",
+      "title": "장을 볼 때 같은 식품의 나트륨을 비교해 보세요",
+      "body": "가공식품을 고를 때는 같은 양을 기준으로 나트륨 함량을 비교해 보세요. 국이나 찌개를 먹을 때 건더기 위주로 먹는 것도 평소 염분을 줄이는 방법입니다.",
+      "source": "질병관리청 국가건강정보포털",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6855"
     }
   ],
   "health_readings": [
+    {
+      "title": "청소년 건강 지키기, 디지털 과의존과 전자담배 바로 알기!",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=216",
+      "published": "2026-12",
+      "source": "질병관리청 국가건강정보포털"
+    },
     {
       "title": "빙판길뿐 아니라 집 안에서도 조심! 겨울철 낙상 예방법",
       "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=214",
@@ -1347,12 +1341,6 @@
       "title": "눈이 뻑뻑하고 침침한가요? 안구건조증 관리법",
       "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=212",
       "published": "2026-10",
-      "source": "질병관리청 국가건강정보포털"
-    },
-    {
-      "title": "건강하게 나이 들기, 오늘부터 준비하세요!",
-      "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=179",
-      "published": "2026-09",
       "source": "질병관리청 국가건강정보포털"
     }
   ],
@@ -1437,8 +1425,46 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-30T01:54:03+00:00",
+      "verified_at": "2026-12-31T01:45:04+00:00",
       "videos": [
+        {
+          "title": "치매를 한 줄로 정리하면?",
+          "url": "https://www.youtube.com/watch?v=SaeXUE_7fIk",
+          "published": "2026-12-30T22:30:36+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/SaeXUE_7fIk/hqdefault.jpg",
+          "id": "SaeXUE_7fIk",
+          "summary": {
+            "basis": "제작자 설명 발췌",
+            "points": [
+              "\"치매도 대사질환입니다.\" 닥터조가 치매를 한 줄로 정리하는 대목입니다."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=SaeXUE_7fIk"
+          }
+        },
+        {
+          "title": "인슐린이 너무 많으면 뇌에 무슨 일이 생길까?",
+          "url": "https://www.youtube.com/watch?v=_XvhuRKolks",
+          "published": "2026-12-30T10:30:08+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/_XvhuRKolks/hqdefault.jpg",
+          "id": "_XvhuRKolks",
+          "summary": {
+            "basis": "요약 자료 미확보",
+            "points": [],
+            "source_url": "https://www.youtube.com/watch?v=_XvhuRKolks"
+          }
+        },
+        {
+          "title": "뇌를 가장 젊게 유지하는 방법은?",
+          "url": "https://www.youtube.com/watch?v=v_94W5Y1yxQ",
+          "published": "2026-12-30T02:30:05+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/v_94W5Y1yxQ/hqdefault.jpg",
+          "id": "v_94W5Y1yxQ",
+          "summary": {
+            "basis": "요약 자료 미확보",
+            "points": [],
+            "source_url": "https://www.youtube.com/watch?v=v_94W5Y1yxQ"
+          }
+        },
         {
           "title": "항산화제, 많이 먹을수록 좋을까?",
           "url": "https://www.youtube.com/watch?v=SHbg-r2crcA",
@@ -1518,53 +1544,6 @@
             "points": [],
             "source_url": "https://www.youtube.com/watch?v=j5Fri5-KyhU"
           }
-        },
-        {
-          "title": "병원 환자 70%는 이것 하나로 해결됩니다. 당뇨·LDL·치매·암의 뿌리, 인슐린 저항성 | 닥터조 강연",
-          "url": "https://www.youtube.com/watch?v=0xStiatCauU",
-          "published": "2026-12-28T09:00:24+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/0xStiatCauU/hqdefault.jpg",
-          "id": "0xStiatCauU",
-          "summary": {
-            "basis": "제작자 챕터 발췌",
-            "points": [
-              "이 강연의 핵심 장면",
-              "오늘 강연, 다섯 가지",
-              "1. 인슐린 저항성이 만드는 병들"
-            ],
-            "source_url": "https://www.youtube.com/watch?v=0xStiatCauU",
-            "start_seconds": [
-              0,
-              30,
-              34
-            ]
-          }
-        },
-        {
-          "title": "치매는 유전일까?",
-          "url": "https://www.youtube.com/watch?v=zrHa3Vuqp4k",
-          "published": "2026-12-28T02:30:10+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/zrHa3Vuqp4k/hqdefault.jpg",
-          "id": "zrHa3Vuqp4k",
-          "summary": {
-            "basis": "제작자 설명 발췌",
-            "points": [
-              "\"치매가 유전질환이 아니라 대사질환이잖아요.\" 닥터조가 아포E 유전자를 어떻게 봐야 하는지 말하는 대목입니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=zrHa3Vuqp4k"
-          }
-        },
-        {
-          "title": "유전자가 있으면 다 걸릴까?",
-          "url": "https://www.youtube.com/watch?v=E1vINHVa6j8",
-          "published": "2026-12-27T22:30:00+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/E1vINHVa6j8/hqdefault.jpg",
-          "id": "E1vINHVa6j8",
-          "summary": {
-            "basis": "요약 자료 미확보",
-            "points": [],
-            "source_url": "https://www.youtube.com/watch?v=E1vINHVa6j8"
-          }
         }
       ]
     },
@@ -1574,7 +1553,7 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-30T01:54:03+00:00",
+      "verified_at": "2026-12-31T01:45:04+00:00",
       "videos": [
         {
           "title": "LDL 20까지 낮춰도 혈관 막힙니다. 50년째 속고 있는 동맥경화의 소름 돋는 진짜 원인 (이영훈, 닥터조 4부)",
@@ -1746,7 +1725,7 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-30T01:54:03+00:00",
+      "verified_at": "2026-12-31T01:45:04+00:00",
       "videos": [
         {
           "title": "대사 질환 #22: 인슐린 저항성이 혈압에 미치는 영향",
@@ -1905,15 +1884,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-30T10:54:03+09:00"
+      "verified_at": "2026-12-31T10:45:04+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-30T01:54:03+00:00"
+      "verified_at": "2026-12-31T01:45:04+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-30T10:54:03+09:00"
+      "verified_at": "2026-12-31T10:45:04+09:00"
     }
   }
 }
