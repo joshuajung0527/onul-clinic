@@ -6,10 +6,77 @@
     "fullName": "닥터조의 건강이야기",
     "handle": "@drjoshuacho",
     "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
-    "checkedAt": "2026-12-31T01:45:04+00:00",
+    "checkedAt": "2027-01-01T01:57:11+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-31T01:45:04+00:00",
+    "lastSuccessAt": "2027-01-01T01:57:11+00:00",
     "videos": [
+      {
+        "id": "LClFLUH-2qc",
+        "title": "아포E 유전자, 치매 발병률은 몇 배일까?",
+        "url": "https://www.youtube.com/watch?v=LClFLUH-2qc",
+        "publishedAt": "2026-12-31T22:30:32+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/LClFLUH-2qc/hqdefault.jpg",
+        "model_checked_on": "2027-01-01",
+        "summary": {
+          "basis": "제작자 설명 발췌",
+          "points": [
+            "닥터조가 아포E 유전자를 한쪽 부모에게 받은 경우와 양쪽에서 받은 경우를 나눠 설명합니다."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=LClFLUH-2qc"
+        }
+      },
+      {
+        "id": "yoEtBb5KW88",
+        "title": "신경을 감싸는 피복은 무엇으로 만들어질까?",
+        "url": "https://www.youtube.com/watch?v=yoEtBb5KW88",
+        "publishedAt": "2026-12-31T10:30:17+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/yoEtBb5KW88/hqdefault.jpg",
+        "model_checked_on": "2027-01-01",
+        "summary": {
+          "basis": "공개 자막 자동 요약",
+          "points": [
+            "피복이 손상되면 전기 신호가 외부로 퍼지면서 말초신경 증상이 나타난다고 소개합니다."
+          ],
+          "start_seconds": [
+            43
+          ],
+          "source_url": "https://www.youtube.com/watch?v=yoEtBb5KW88"
+        }
+      },
+      {
+        "id": "p0mr5tus9hk",
+        "title": "단백질 섭취 기준과 흡수율 차이, 월마트 전해질 성분까지 확인했습니다 | 닥터조 Q&A #01",
+        "url": "https://www.youtube.com/watch?v=p0mr5tus9hk",
+        "publishedAt": "2026-12-31T09:20:37+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/p0mr5tus9hk/hqdefault.jpg",
+        "model_checked_on": "2027-01-01",
+        "summary": {
+          "basis": "공개 자막 발췌",
+          "points": [
+            "반면에 식물성 단백질 같은 경우는 40에서 65% 정도만 흡수가 됩니다.",
+            "근데 똑같이 30g의 단백질이지만 그 단백질의 흡수율이 다르고 스테이크가 더 유리하죠."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=p0mr5tus9hk",
+          "start_seconds": [
+            267,
+            349
+          ]
+        }
+      },
+      {
+        "id": "VsqDI9Vl-_Q",
+        "title": "치매를 예측하는 전조 증상은?",
+        "url": "https://www.youtube.com/watch?v=VsqDI9Vl-_Q",
+        "publishedAt": "2026-12-31T02:30:00+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/VsqDI9Vl-_Q/hqdefault.jpg",
+        "summary": {
+          "basis": "제작자 설명 발췌",
+          "points": [
+            "닥터조는 치매를 예측할 수 있는 가장 정확한 전조 증상 중 하나로 인슐린 저항성을 꼽습니다."
+          ],
+          "source_url": "https://www.youtube.com/watch?v=VsqDI9Vl-_Q"
+        }
+      },
       {
         "id": "SaeXUE_7fIk",
         "title": "치매를 한 줄로 정리하면?",
@@ -68,73 +135,6 @@
             16
           ]
         }
-      },
-      {
-        "id": "f6ox3IwZ7LM",
-        "title": "포도당을 못 쓰는 뇌, 대체 연료가 있을까?",
-        "url": "https://www.youtube.com/watch?v=f6ox3IwZ7LM",
-        "publishedAt": "2026-12-29T10:30:26+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/f6ox3IwZ7LM/hqdefault.jpg",
-        "model_checked_on": "2026-12-30",
-        "summary": {
-          "basis": "공개 자막 자동 요약",
-          "points": [
-            "뇌의 에너지 공급을 위한 대체 연료로서 키톤의 효과가 실험적으로 검증된다고 소개합니다."
-          ],
-          "start_seconds": [
-            28
-          ],
-          "source_url": "https://www.youtube.com/watch?v=f6ox3IwZ7LM"
-        }
-      },
-      {
-        "id": "yXyX_51cuKQ",
-        "title": "베타아밀로이드만 없애면 치매가 끝날까?",
-        "url": "https://www.youtube.com/watch?v=yXyX_51cuKQ",
-        "publishedAt": "2026-12-29T02:30:07+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/yXyX_51cuKQ/hqdefault.jpg",
-        "model_checked_on": "2026-12-30",
-        "summary": {
-          "basis": "공개 자막 자동 요약",
-          "points": [
-            "치매와 베타아밀로이드 플라크 간의 인과관계가 명확하지 않다고 소개합니다."
-          ],
-          "start_seconds": [
-            7
-          ],
-          "source_url": "https://www.youtube.com/watch?v=yXyX_51cuKQ"
-        }
-      },
-      {
-        "id": "ziRU4AO_oqQ",
-        "title": "건망증과 치매, 어떻게 다를까?",
-        "url": "https://www.youtube.com/watch?v=ziRU4AO_oqQ",
-        "publishedAt": "2026-12-28T22:30:26+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/ziRU4AO_oqQ/hqdefault.jpg",
-        "model_checked_on": "2026-12-30",
-        "summary": {
-          "basis": "공개 자막 자동 요약",
-          "points": [
-            "약속 시간과 장소를 기억하지 못한다고 소개합니다."
-          ],
-          "start_seconds": [
-            9
-          ],
-          "source_url": "https://www.youtube.com/watch?v=ziRU4AO_oqQ"
-        }
-      },
-      {
-        "id": "j5Fri5-KyhU",
-        "title": "당뇨 진단 전이면 안심해도 될까?",
-        "url": "https://www.youtube.com/watch?v=j5Fri5-KyhU",
-        "publishedAt": "2026-12-28T10:30:36+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/j5Fri5-KyhU/hqdefault.jpg",
-        "model_checked_on": "2026-12-31",
-        "summary": {
-          "basis": "요약 자료 미확보",
-          "points": [],
-          "source_url": "https://www.youtube.com/watch?v=j5Fri5-KyhU"
-        }
       }
     ]
   },
@@ -145,10 +145,23 @@
     "fullName": "닥터쓰리 - 한미일의사의 쉬운 의학",
     "handle": "@doctor333",
     "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
-    "checkedAt": "2026-12-31T01:45:04+00:00",
+    "checkedAt": "2027-01-01T01:57:11+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-31T01:45:04+00:00",
+    "lastSuccessAt": "2027-01-01T01:57:11+00:00",
     "videos": [
+      {
+        "id": "fBvy_E5rD7Q",
+        "title": "\"그럼 뇌가 죽어야죠!\" 1년 넘게 탄수화물 0g 먹은 남자의 충격적 결과 (이영훈, 닥터조 5부)",
+        "url": "https://www.youtube.com/watch?v=fBvy_E5rD7Q",
+        "publishedAt": "2026-12-31T07:00:29+00:00",
+        "thumbnail": "https://i.ytimg.com/vi/fBvy_E5rD7Q/hqdefault.jpg",
+        "model_checked_on": "2027-01-01",
+        "summary": {
+          "basis": "요약 자료 미확보",
+          "points": [],
+          "source_url": "https://www.youtube.com/watch?v=fBvy_E5rD7Q"
+        }
+      },
       {
         "id": "fuJiiwTgGX8",
         "title": "LDL 20까지 낮춰도 혈관 막힙니다. 50년째 속고 있는 동맥경화의 소름 돋는 진짜 원인 (이영훈, 닥터조 4부)",
@@ -290,27 +303,6 @@
           "context": "2026년 미국 심장학계 지침은 LDL과 중성지방 등을 함께 평가합니다. 위험도에 따라 스타틴 등 LDL 저하 치료로 심혈관 사건을 예방하도록 권고합니다.",
           "context_url": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
         }
-      },
-      {
-        "id": "hRP8cYNwW0s",
-        "title": "식품 카르텔의 추악한 세뇌 공작. 식용유 먹이는 세력이 대중을 개돼지로 보는 이유 (이영훈 9부)",
-        "url": "https://www.youtube.com/watch?v=hRP8cYNwW0s",
-        "publishedAt": "2026-10-24T05:00:29+00:00",
-        "thumbnail": "https://i.ytimg.com/vi/hRP8cYNwW0s/hqdefault.jpg",
-        "summary": {
-          "basis": "공개 자막 요약",
-          "points": [
-            "출연자들은 단 디저트에 버터와 설탕이 함께 들어간다는 예를 들어, 섭취 설문만으로 한 재료의 영향을 분리하기 어렵다고 설명합니다.",
-            "블루베리를 자주 먹는 사람이 다른 건강 습관도 가질 수 있다는 사례로, 생활 습관의 차이가 관찰연구 결과에 섞일 가능성을 이야기합니다."
-          ],
-          "source_url": "https://www.youtube.com/watch?v=hRP8cYNwW0s",
-          "start_seconds": [
-            690,
-            854
-          ],
-          "context": "미국심장협회는 심혈관 건강을 위해 포화지방 일부를 불포화지방으로 바꾸도록 권고합니다. 영상의 연구 방법 비판과 식품 선택에 관한 공식 권고를 함께 볼 수 있습니다.",
-          "context_url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/saturated-fats"
-        }
       }
     ]
   },
@@ -321,9 +313,9 @@
     "fullName": "닥터덕 Dr Duk",
     "handle": "@DrDuk",
     "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
-    "checkedAt": "2026-12-31T01:45:04+00:00",
+    "checkedAt": "2027-01-01T01:57:11+00:00",
     "status": "ok",
-    "lastSuccessAt": "2026-12-31T01:45:04+00:00",
+    "lastSuccessAt": "2027-01-01T01:57:11+00:00",
     "videos": [
       {
         "id": "WPtl4kCw1Fc",
@@ -391,7 +383,7 @@
         "url": "https://www.youtube.com/watch?v=kiop8N4-V18",
         "publishedAt": "2026-12-14T15:00:11+00:00",
         "thumbnail": "https://i.ytimg.com/vi/kiop8N4-V18/hqdefault.jpg",
-        "model_checked_on": "2026-12-31",
+        "model_checked_on": "2027-01-01",
         "summary": {
           "basis": "요약 자료 미확보",
           "points": [],

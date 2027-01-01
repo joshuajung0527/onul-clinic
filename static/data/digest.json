@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T10:45:04+09:00",
+  "checked_at": "2027-01-01T10:57:11+09:00",
   "articles": [
     {
       "id": "43258093",
@@ -14,13 +14,13 @@
       "procedure_group": "레이저·IPL",
       "title_type": "자동번역",
       "note_type": "초록 발췌 · 자동번역",
-      "translation_key": "35b178c405698d79851bf0cbc5cb9b77c908d5a5fe67833b209dfb026ff31274",
       "evidence": [
         {
           "label": "연구 결과",
           "text": "국소적으로 적용된 에플로니틴과의 병용 치료가 가장 큰 치료 반응을 보였으며, 발진의 96.1%와 머리카락 밀도의 91.7% 감소를 유발했습니다."
         }
       ],
+      "translation_key": "35b178c405698d79851bf0cbc5cb9b77c908d5a5fe67833b209dfb026ff31274",
       "translation_checked": true
     },
     {
@@ -1172,13 +1172,13 @@
       "procedure_group": "박피·마이크로니들링",
       "title_type": "자동번역",
       "note_type": "초록 발췌 · 자동번역",
-      "translation_key": "3fb864baf20130b680dbc9eed2b73c2c2cd083a235aad4cfce9bd191f15988de",
       "evidence": [
         {
           "label": "연구 결과",
           "text": "통계적으로 유의한 개선율을 보였으며, CO2 레이저 + 국소 인슐린, CO2 레이저 + PRP, 그리고 마이크로니들링 + PRP가 가장 유리한 순위를 보였습니다."
         }
       ],
+      "translation_key": "3fb864baf20130b680dbc9eed2b73c2c2cd083a235aad4cfce9bd191f15988de",
       "translation_checked": true
     },
     {
@@ -1268,14 +1268,6 @@
   ],
   "tips": [
     {
-      "id": "fruit-and-vegetables",
-      "topic": "식생활",
-      "title": "오늘 식탁에 채소 한 접시를 더해 보세요",
-      "body": "세계보건기구는 성인에게 하루 과일과 채소를 합해 400g 이상 섭취하도록 권합니다. 평소 먹는 끼니에 채소 반찬을 더하거나 간식으로 과일을 골라 보세요.",
-      "source": "세계보건기구 · WHO",
-      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
-    },
-    {
       "id": "weekly-activity",
       "topic": "신체활동",
       "title": "한 주 동안 걸을 시간을 미리 나눠 두세요",
@@ -1322,6 +1314,14 @@
       "body": "가공식품을 고를 때는 같은 양을 기준으로 나트륨 함량을 비교해 보세요. 국이나 찌개를 먹을 때 건더기 위주로 먹는 것도 평소 염분을 줄이는 방법입니다.",
       "source": "질병관리청 국가건강정보포털",
       "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6855"
+    },
+    {
+      "id": "fruit-and-vegetables",
+      "topic": "식생활",
+      "title": "오늘 식탁에 채소 한 접시를 더해 보세요",
+      "body": "세계보건기구는 성인에게 하루 과일과 채소를 합해 400g 이상 섭취하도록 권합니다. 평소 먹는 끼니에 채소 반찬을 더하거나 간식으로 과일을 골라 보세요.",
+      "source": "세계보건기구 · WHO",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
     }
   ],
   "health_readings": [
@@ -1425,8 +1425,72 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2026-12-31T01:45:04+00:00",
+      "verified_at": "2027-01-01T01:57:11+00:00",
       "videos": [
+        {
+          "title": "아포E 유전자, 치매 발병률은 몇 배일까?",
+          "url": "https://www.youtube.com/watch?v=LClFLUH-2qc",
+          "published": "2026-12-31T22:30:32+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/LClFLUH-2qc/hqdefault.jpg",
+          "id": "LClFLUH-2qc",
+          "summary": {
+            "basis": "제작자 설명 발췌",
+            "points": [
+              "닥터조가 아포E 유전자를 한쪽 부모에게 받은 경우와 양쪽에서 받은 경우를 나눠 설명합니다."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=LClFLUH-2qc"
+          }
+        },
+        {
+          "title": "신경을 감싸는 피복은 무엇으로 만들어질까?",
+          "url": "https://www.youtube.com/watch?v=yoEtBb5KW88",
+          "published": "2026-12-31T10:30:17+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/yoEtBb5KW88/hqdefault.jpg",
+          "id": "yoEtBb5KW88",
+          "summary": {
+            "basis": "공개 자막 자동 요약",
+            "points": [
+              "피복이 손상되면 전기 신호가 외부로 퍼지면서 말초신경 증상이 나타난다고 소개합니다."
+            ],
+            "start_seconds": [
+              43
+            ],
+            "source_url": "https://www.youtube.com/watch?v=yoEtBb5KW88"
+          }
+        },
+        {
+          "title": "단백질 섭취 기준과 흡수율 차이, 월마트 전해질 성분까지 확인했습니다 | 닥터조 Q&A #01",
+          "url": "https://www.youtube.com/watch?v=p0mr5tus9hk",
+          "published": "2026-12-31T09:20:37+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/p0mr5tus9hk/hqdefault.jpg",
+          "id": "p0mr5tus9hk",
+          "summary": {
+            "basis": "공개 자막 발췌",
+            "points": [
+              "반면에 식물성 단백질 같은 경우는 40에서 65% 정도만 흡수가 됩니다.",
+              "근데 똑같이 30g의 단백질이지만 그 단백질의 흡수율이 다르고 스테이크가 더 유리하죠."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=p0mr5tus9hk",
+            "start_seconds": [
+              267,
+              349
+            ]
+          }
+        },
+        {
+          "title": "치매를 예측하는 전조 증상은?",
+          "url": "https://www.youtube.com/watch?v=VsqDI9Vl-_Q",
+          "published": "2026-12-31T02:30:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/VsqDI9Vl-_Q/hqdefault.jpg",
+          "id": "VsqDI9Vl-_Q",
+          "summary": {
+            "basis": "제작자 설명 발췌",
+            "points": [
+              "닥터조는 치매를 예측할 수 있는 가장 정확한 전조 증상 중 하나로 인슐린 저항성을 꼽습니다."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=VsqDI9Vl-_Q"
+          }
+        },
         {
           "title": "치매를 한 줄로 정리하면?",
           "url": "https://www.youtube.com/watch?v=SaeXUE_7fIk",
@@ -1481,69 +1545,6 @@
               16
             ]
           }
-        },
-        {
-          "title": "포도당을 못 쓰는 뇌, 대체 연료가 있을까?",
-          "url": "https://www.youtube.com/watch?v=f6ox3IwZ7LM",
-          "published": "2026-12-29T10:30:26+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/f6ox3IwZ7LM/hqdefault.jpg",
-          "id": "f6ox3IwZ7LM",
-          "summary": {
-            "basis": "공개 자막 자동 요약",
-            "points": [
-              "뇌의 에너지 공급을 위한 대체 연료로서 키톤의 효과가 실험적으로 검증된다고 소개합니다."
-            ],
-            "start_seconds": [
-              28
-            ],
-            "source_url": "https://www.youtube.com/watch?v=f6ox3IwZ7LM"
-          }
-        },
-        {
-          "title": "베타아밀로이드만 없애면 치매가 끝날까?",
-          "url": "https://www.youtube.com/watch?v=yXyX_51cuKQ",
-          "published": "2026-12-29T02:30:07+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/yXyX_51cuKQ/hqdefault.jpg",
-          "id": "yXyX_51cuKQ",
-          "summary": {
-            "basis": "공개 자막 자동 요약",
-            "points": [
-              "치매와 베타아밀로이드 플라크 간의 인과관계가 명확하지 않다고 소개합니다."
-            ],
-            "start_seconds": [
-              7
-            ],
-            "source_url": "https://www.youtube.com/watch?v=yXyX_51cuKQ"
-          }
-        },
-        {
-          "title": "건망증과 치매, 어떻게 다를까?",
-          "url": "https://www.youtube.com/watch?v=ziRU4AO_oqQ",
-          "published": "2026-12-28T22:30:26+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/ziRU4AO_oqQ/hqdefault.jpg",
-          "id": "ziRU4AO_oqQ",
-          "summary": {
-            "basis": "공개 자막 자동 요약",
-            "points": [
-              "약속 시간과 장소를 기억하지 못한다고 소개합니다."
-            ],
-            "start_seconds": [
-              9
-            ],
-            "source_url": "https://www.youtube.com/watch?v=ziRU4AO_oqQ"
-          }
-        },
-        {
-          "title": "당뇨 진단 전이면 안심해도 될까?",
-          "url": "https://www.youtube.com/watch?v=j5Fri5-KyhU",
-          "published": "2026-12-28T10:30:36+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/j5Fri5-KyhU/hqdefault.jpg",
-          "id": "j5Fri5-KyhU",
-          "summary": {
-            "basis": "요약 자료 미확보",
-            "points": [],
-            "source_url": "https://www.youtube.com/watch?v=j5Fri5-KyhU"
-          }
         }
       ]
     },
@@ -1553,8 +1554,20 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2026-12-31T01:45:04+00:00",
+      "verified_at": "2027-01-01T01:57:11+00:00",
       "videos": [
+        {
+          "title": "\"그럼 뇌가 죽어야죠!\" 1년 넘게 탄수화물 0g 먹은 남자의 충격적 결과 (이영훈, 닥터조 5부)",
+          "url": "https://www.youtube.com/watch?v=fBvy_E5rD7Q",
+          "published": "2026-12-31T07:00:29+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/fBvy_E5rD7Q/hqdefault.jpg",
+          "id": "fBvy_E5rD7Q",
+          "summary": {
+            "basis": "요약 자료 미확보",
+            "points": [],
+            "source_url": "https://www.youtube.com/watch?v=fBvy_E5rD7Q"
+          }
+        },
         {
           "title": "LDL 20까지 낮춰도 혈관 막힙니다. 50년째 속고 있는 동맥경화의 소름 돋는 진짜 원인 (이영훈, 닥터조 4부)",
           "url": "https://www.youtube.com/watch?v=fuJiiwTgGX8",
@@ -1695,27 +1708,6 @@
             "context": "2026년 미국 심장학계 지침은 LDL과 중성지방 등을 함께 평가합니다. 위험도에 따라 스타틴 등 LDL 저하 치료로 심혈관 사건을 예방하도록 권고합니다.",
             "context_url": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
           }
-        },
-        {
-          "title": "식품 카르텔의 추악한 세뇌 공작. 식용유 먹이는 세력이 대중을 개돼지로 보는 이유 (이영훈 9부)",
-          "url": "https://www.youtube.com/watch?v=hRP8cYNwW0s",
-          "published": "2026-10-24T05:00:29+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/hRP8cYNwW0s/hqdefault.jpg",
-          "id": "hRP8cYNwW0s",
-          "summary": {
-            "basis": "공개 자막 요약",
-            "points": [
-              "출연자들은 단 디저트에 버터와 설탕이 함께 들어간다는 예를 들어, 섭취 설문만으로 한 재료의 영향을 분리하기 어렵다고 설명합니다.",
-              "블루베리를 자주 먹는 사람이 다른 건강 습관도 가질 수 있다는 사례로, 생활 습관의 차이가 관찰연구 결과에 섞일 가능성을 이야기합니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=hRP8cYNwW0s",
-            "start_seconds": [
-              690,
-              854
-            ],
-            "context": "미국심장협회는 심혈관 건강을 위해 포화지방 일부를 불포화지방으로 바꾸도록 권고합니다. 영상의 연구 방법 비판과 식품 선택에 관한 공식 권고를 함께 볼 수 있습니다.",
-            "context_url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/saturated-fats"
-          }
         }
       ]
     },
@@ -1725,7 +1717,7 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2026-12-31T01:45:04+00:00",
+      "verified_at": "2027-01-01T01:57:11+00:00",
       "videos": [
         {
           "title": "대사 질환 #22: 인슐린 저항성이 혈압에 미치는 영향",
@@ -1884,15 +1876,15 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2026-12-31T10:45:04+09:00"
+      "verified_at": "2027-01-01T10:57:11+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2026-12-31T01:45:04+00:00"
+      "verified_at": "2027-01-01T01:57:11+00:00"
     },
     "health_readings": {
       "state": "ok",
-      "verified_at": "2026-12-31T10:45:04+09:00"
+      "verified_at": "2027-01-01T10:57:11+09:00"
     }
   }
 }
