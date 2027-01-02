@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T10:57:11+09:00",
+  "checked_at": "2027-01-02T11:01:20+09:00",
   "articles": [
     {
       "id": "43258093",
@@ -147,6 +147,28 @@
         }
       ],
       "translation_key": "589999ac35e6dc07801afb94406a03f6e940503bc576a06f8fcb8f375e4568fc",
+      "translation_checked": true
+    },
+    {
+      "id": "43264868",
+      "title": "Hyaluronic acid fillers for infraorbital hollowing: a systematic review and meta-analysis.",
+      "title_ko": "안와 구멍 형성을 위한 히알루론산 필러: 체계적 리뷰 및 메타 분석",
+      "topic": "미용 시술",
+      "study_type": "메타분석",
+      "journal": "JPRAS Open",
+      "published": "2026-12-17",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43264868&rettype=abstract&retmode=text",
+      "reading_note": "Merz Infraorbital Hollowing Assessment Scale (MIHAS) 점수는 필러를 지지했습니다 (RR 5.22, 95% CI 3.11-8.76, p < 0.001).",
+      "procedure_group": "필러·콜라겐 자극제",
+      "title_type": "자동번역",
+      "note_type": "초록 발췌 · 자동번역",
+      "translation_key": "3547879b398e8a64306952cca52b3cf8b70aa6a525e852c930521b1db077dcbd",
+      "evidence": [
+        {
+          "label": "연구 결과",
+          "text": "Merz Infraorbital Hollowing Assessment Scale (MIHAS) 점수는 필러를 지지했습니다 (RR 5.22, 95% CI 3.11-8.76, p < 0.001)."
+        }
+      ],
       "translation_checked": true
     },
     {
@@ -1236,45 +1258,9 @@
       ],
       "title_type": "편집 제목",
       "note_type": "초록 요약"
-    },
-    {
-      "id": "41978687",
-      "title": "Injectable Fillers for Atrophic Acne Scars: A Systematic Review of Mechanisms, Evidence, and Clinical Algorithms.",
-      "title_ko": "위축성 여드름 흉터에 필러를 사용한 연구의 결과와 이상반응",
-      "topic": "미용 시술",
-      "study_type": "체계적 문헌고찰",
-      "journal": "Clin Cosmet Investig Dermatol",
-      "published": "2026-04-08",
-      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41978687&rettype=abstract&retmode=text",
-      "reading_note": "포함 연구에서 흉터 개선이 보고됐습니다. 홍반·부종·멍이 흔한 국소 반응이었고 결절이나 색소침착도 보고됐습니다. 제품과 치료 조합이 다양합니다. 포함 연구에서 중증 합병증 보고가 없었다는 사실만으로 드문 위험의 크기를 추정하기 어렵습니다.",
-      "procedure_group": "필러·콜라겐 자극제",
-      "evidence": [
-        {
-          "label": "연구 대상",
-          "text": "최근 10년간 발표된 위축성 여드름 흉터용 필러 임상 연구 24편을 검토했습니다."
-        },
-        {
-          "label": "연구 결과",
-          "text": "포함 연구에서 흉터 개선이 보고됐습니다. 홍반·부종·멍이 흔한 국소 반응이었고 결절이나 색소침착도 보고됐습니다."
-        },
-        {
-          "label": "읽을 때 유의할 점",
-          "text": "제품과 치료 조합이 다양합니다. 포함 연구에서 중증 합병증 보고가 없었다는 사실만으로 드문 위험의 크기를 추정하기 어렵습니다."
-        }
-      ],
-      "title_type": "편집 제목",
-      "note_type": "초록 요약"
     }
   ],
   "tips": [
-    {
-      "id": "weekly-activity",
-      "topic": "신체활동",
-      "title": "한 주 동안 걸을 시간을 미리 나눠 두세요",
-      "body": "세계보건기구가 성인에게 권하는 중강도 유산소 활동량은 주당 150~300분입니다. 평소 활동량이 적었다면 가벼운 산책부터 시작해 시간과 강도를 서서히 늘려 보세요.",
-      "source": "세계보건기구 · WHO",
-      "url": "https://www.who.int/europe/publications/i/item/9789240014886"
-    },
     {
       "id": "sun-protective-clothing",
       "topic": "피부 건강",
@@ -1322,6 +1308,14 @@
       "body": "세계보건기구는 성인에게 하루 과일과 채소를 합해 400g 이상 섭취하도록 권합니다. 평소 먹는 끼니에 채소 반찬을 더하거나 간식으로 과일을 골라 보세요.",
       "source": "세계보건기구 · WHO",
       "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+    },
+    {
+      "id": "weekly-activity",
+      "topic": "신체활동",
+      "title": "한 주 동안 걸을 시간을 미리 나눠 두세요",
+      "body": "세계보건기구가 성인에게 권하는 중강도 유산소 활동량은 주당 150~300분입니다. 평소 활동량이 적었다면 가벼운 산책부터 시작해 시간과 강도를 서서히 늘려 보세요.",
+      "source": "세계보건기구 · WHO",
+      "url": "https://www.who.int/europe/publications/i/item/9789240014886"
     }
   ],
   "health_readings": [
@@ -1425,8 +1419,51 @@
       "description": "닥터조의 건강이야기",
       "url": "https://www.youtube.com/channel/UCvJweEBlMAB4DrcxJYZHXAA",
       "status": "ok",
-      "verified_at": "2027-01-01T01:57:11+00:00",
+      "verified_at": "2027-01-02T02:01:20+00:00",
       "videos": [
+        {
+          "title": "치매, 나와는 상관없는 병일까?",
+          "url": "https://www.youtube.com/watch?v=5r5qmb1iZsc",
+          "published": "2027-01-01T23:30:15+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/5r5qmb1iZsc/hqdefault.jpg",
+          "id": "5r5qmb1iZsc",
+          "summary": {
+            "basis": "제작자 설명 발췌",
+            "points": [
+              "\"이미 진행되고 있기 때문에 집중해서 들으셔야 돼요.\" 닥터조가 강연에서 청중에게 한 말입니다."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=5r5qmb1iZsc"
+          }
+        },
+        {
+          "title": "스타틴 라벨에 추가된 정보는?",
+          "url": "https://www.youtube.com/watch?v=AhLWA34ioV0",
+          "published": "2027-01-01T10:30:07+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/AhLWA34ioV0/hqdefault.jpg",
+          "id": "AhLWA34ioV0",
+          "summary": {
+            "basis": "제작자 설명 발췌",
+            "points": [
+              "닥터조가 미국 FDA의 스타틴 관련 안내를 읽어 주는 대목입니다.",
+              "FDA는 여전히 심혈관계의 이점이 더 크다고 판단하고 있다는 문장도 함께 나옵니다."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=AhLWA34ioV0"
+          }
+        },
+        {
+          "title": "베타아밀로이드는 정말 악당일까?",
+          "url": "https://www.youtube.com/watch?v=QBgRMKKvBpo",
+          "published": "2027-01-01T02:30:13+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/QBgRMKKvBpo/hqdefault.jpg",
+          "id": "QBgRMKKvBpo",
+          "summary": {
+            "basis": "제작자 설명 발췌",
+            "points": [
+              "\"악당이 아니라 뇌를 보호하는 기능을 갖고 있는 거거든요.\" 닥터조가 베타아밀로이드의 원래 역할을 이야기합니다."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=QBgRMKKvBpo"
+          }
+        },
         {
           "title": "아포E 유전자, 치매 발병률은 몇 배일까?",
           "url": "https://www.youtube.com/watch?v=LClFLUH-2qc",
@@ -1504,47 +1541,6 @@
             ],
             "source_url": "https://www.youtube.com/watch?v=SaeXUE_7fIk"
           }
-        },
-        {
-          "title": "인슐린이 너무 많으면 뇌에 무슨 일이 생길까?",
-          "url": "https://www.youtube.com/watch?v=_XvhuRKolks",
-          "published": "2026-12-30T10:30:08+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/_XvhuRKolks/hqdefault.jpg",
-          "id": "_XvhuRKolks",
-          "summary": {
-            "basis": "요약 자료 미확보",
-            "points": [],
-            "source_url": "https://www.youtube.com/watch?v=_XvhuRKolks"
-          }
-        },
-        {
-          "title": "뇌를 가장 젊게 유지하는 방법은?",
-          "url": "https://www.youtube.com/watch?v=v_94W5Y1yxQ",
-          "published": "2026-12-30T02:30:05+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/v_94W5Y1yxQ/hqdefault.jpg",
-          "id": "v_94W5Y1yxQ",
-          "summary": {
-            "basis": "요약 자료 미확보",
-            "points": [],
-            "source_url": "https://www.youtube.com/watch?v=v_94W5Y1yxQ"
-          }
-        },
-        {
-          "title": "항산화제, 많이 먹을수록 좋을까?",
-          "url": "https://www.youtube.com/watch?v=SHbg-r2crcA",
-          "published": "2026-12-29T22:30:36+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/SHbg-r2crcA/hqdefault.jpg",
-          "id": "SHbg-r2crcA",
-          "summary": {
-            "basis": "공개 자막 발췌",
-            "points": [
-              "산하가 일어나야 세포 신호도 전달이 돼요."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=SHbg-r2crcA",
-            "start_seconds": [
-              16
-            ]
-          }
         }
       ]
     },
@@ -1554,7 +1550,7 @@
       "description": "닥터쓰리 - 한미일의사의 쉬운 의학",
       "url": "https://www.youtube.com/channel/UCkpAw1Z13syiCKj_igxK_xA",
       "status": "ok",
-      "verified_at": "2027-01-01T01:57:11+00:00",
+      "verified_at": "2027-01-02T02:01:20+00:00",
       "videos": [
         {
           "title": "\"그럼 뇌가 죽어야죠!\" 1년 넘게 탄수화물 0g 먹은 남자의 충격적 결과 (이영훈, 닥터조 5부)",
@@ -1717,8 +1713,27 @@
       "description": "닥터덕 Dr Duk",
       "url": "https://www.youtube.com/channel/UC9NCnL0ZJmx33uL5GtkvsyQ",
       "status": "ok",
-      "verified_at": "2027-01-01T01:57:11+00:00",
+      "verified_at": "2027-01-02T02:01:20+00:00",
       "videos": [
+        {
+          "title": "대사 질환 #23: 자율신경이 혈압에 미치는 영향 (HRV2검사의미)",
+          "url": "https://www.youtube.com/watch?v=jLtwKKsJu38",
+          "published": "2027-01-01T23:00:12+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/jLtwKKsJu38/hqdefault.jpg",
+          "id": "jLtwKKsJu38",
+          "summary": {
+            "basis": "공개 자막 발췌",
+            "points": [
+              "오늘은 여러분께 대사질환 파트의 혈압 지금 얘기하고 있는데 혈압에 관련된 자율신경과의 연관성에 대한 얘기를 좀 드릴 거고요.",
+              "그래서 고혈압 및 혈압 변동성의 증가가 이루어진다라는 얘기예요."
+            ],
+            "source_url": "https://www.youtube.com/watch?v=jLtwKKsJu38",
+            "start_seconds": [
+              12,
+              616
+            ]
+          }
+        },
         {
           "title": "대사 질환 #22: 인슐린 저항성이 혈압에 미치는 영향",
           "url": "https://www.youtube.com/watch?v=WPtl4kCw1Fc",
@@ -1848,27 +1863,6 @@
             "context": "미국심장협회는 집에서 잰 혈압이 좋아져도 혈압약을 중단하기 전에 담당 의료진과 상의하도록 안내합니다.",
             "context_url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home"
           }
-        },
-        {
-          "title": "병원에서 혈압이 높아지는 이유~~~^^!!",
-          "url": "https://www.youtube.com/watch?v=1mq5-uVQQG4",
-          "published": "2026-11-30T15:00:33+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/1mq5-uVQQG4/hqdefault.jpg",
-          "id": "1mq5-uVQQG4",
-          "summary": {
-            "basis": "공개 자막 요약",
-            "points": [
-              "닥터덕은 집에서 잰 혈압보다 진료실 수치가 높아지는 백의 효과를 소개하고, 긴장할 때 교감신경이 활성화되는 현상과 연결합니다.",
-              "진료실 측정값만으로 결론을 내리기 어려운 사례에서는 아침에 집에서 편안히 혈압을 재 보도록 한다고 말합니다."
-            ],
-            "source_url": "https://www.youtube.com/watch?v=1mq5-uVQQG4",
-            "start_seconds": [
-              0,
-              46
-            ],
-            "context": "질병관리청의 아침 가정혈압 측정 시점은 기상 후 1시간 이내입니다. 소변을 본 뒤, 식사와 혈압약 복용 전에 앉아서 안정을 취하고 두 번 이상 재어 평균을 냅니다.",
-            "context_url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6765"
-          }
         }
       ]
     }
@@ -1876,14 +1870,14 @@
   "status": {
     "clinical": {
       "state": "ok",
-      "verified_at": "2027-01-01T10:57:11+09:00"
+      "verified_at": "2027-01-02T11:01:20+09:00"
     },
     "videos": {
       "state": "ok",
-      "verified_at": "2027-01-01T01:57:11+00:00"
+      "verified_at": "2027-01-02T02:01:20+00:00"
     },
     "health_readings": {
-      "state": "ok",
+      "state": "stale",
       "verified_at": "2027-01-01T10:57:11+09:00"
     }
   }
